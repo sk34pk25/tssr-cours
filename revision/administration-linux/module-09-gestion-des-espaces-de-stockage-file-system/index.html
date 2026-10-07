@@ -9746,10 +9746,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#methode-express" class="md-nav__link">
+  <a href="#montage-persistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Méthode express
+        Montage persistant
       
     </span>
   </a>
@@ -9757,10 +9757,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pieges-frequents" class="md-nav__link">
+  <a href="#sequence-du-tp-m09" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pièges fréquents
+        Séquence du TP M09
       
     </span>
   </a>
@@ -9772,17 +9772,6 @@
     <span class="md-ellipsis">
       
         Checklist de maîtrise
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#questions-flash" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Questions flash
       
     </span>
   </a>
@@ -11405,10 +11394,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#methode-express" class="md-nav__link">
+  <a href="#montage-persistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Méthode express
+        Montage persistant
       
     </span>
   </a>
@@ -11416,10 +11405,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pieges-frequents" class="md-nav__link">
+  <a href="#sequence-du-tp-m09" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pièges fréquents
+        Séquence du TP M09
       
     </span>
   </a>
@@ -11431,17 +11420,6 @@
     <span class="md-ellipsis">
       
         Checklist de maîtrise
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#questions-flash" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Questions flash
       
     </span>
   </a>
@@ -11536,43 +11514,31 @@
 
 
 <h1 id="fiche-de-revision-module-09-gestion-des-espaces-de-stockage-file-system">Fiche de révision — Module 09 — Gestion des espaces de stockage — File System<a class="headerlink" href="#fiche-de-revision-module-09-gestion-des-espaces-de-stockage-file-system" title="Permanent link">¶</a></h1>
+<p><strong>Sources originales (A) :</strong> support, énoncé et solution M09TP01 Drive. <strong>Fiche (B) :</strong> synthèse reformulée.</p>
 <h2 id="a-connaitre-absolument">À connaître absolument<a class="headerlink" href="#a-connaitre-absolument" title="Permanent link">¶</a></h2>
 <ul>
-<li>Créer et identifier un système de fichiers.</li>
-<li>Monter temporairement puis durablement un volume.</li>
-<li>Utiliser UUID dans /etc/fstab.</li>
-<li>Tester mount -a avant tout redémarrage.</li>
+<li>Un système de fichiers Unix contient notamment superbloc, inodes, blocs d’indirection et blocs de données ; le nom d’un fichier se trouve dans son répertoire, pas dans l’inode.</li>
+<li><code>mkfs.ext4</code> prépare un système de fichiers ext4 ; <code>tune2fs</code> modifie des options ext et peut afficher le superbloc.</li>
+<li><code>blkid</code> et <code>lsblk -f</code> permettent de relever type, UUID et étiquette ; <code>findmnt</code> rend les montages lisibles.</li>
+<li><code>mount</code> rend un système de fichiers accessible à un point de montage ; <code>umount</code> le détache lorsqu’il n’est plus utilisé.</li>
 </ul>
-<h2 id="methode-express">Méthode express<a class="headerlink" href="#methode-express" title="Permanent link">¶</a></h2>
+<h2 id="montage-persistant">Montage persistant<a class="headerlink" href="#montage-persistant" title="Permanent link">¶</a></h2>
+<p><code>/etc/fstab</code> déclare les montages du démarrage. La source privilégie un UUID pour une partition, un LABEL lorsqu’il est suffisamment distinct, et le chemin du périphérique pour les LV. Elle déconseille <code>/dev/sdb1</code> pour une partition persistante, car son nom peut changer.</p>
+<h2 id="sequence-du-tp-m09">Séquence du TP M09<a class="headerlink" href="#sequence-du-tp-m09" title="Permanent link">¶</a></h2>
 <ol>
-<li>Identifier le besoin ou le symptôme.</li>
-<li>Relever l’état actuel sans le modifier.</li>
-<li>Appliquer une seule action contrôlée.</li>
-<li>Mesurer le résultat.</li>
-<li>Documenter et, si nécessaire, revenir en arrière.</li>
+<li>Préparer ext4 sur <code>lvvar</code>, avec le LABEL <code>VAR</code>, puis vérifier avec <code>blkid</code>.</li>
+<li>Étendre le système de fichiers de <code>lvhome</code> seulement après la vérification de son volume logique.</li>
+<li>Prendre un snapshot, limiter les écritures dans <code>/var</code>, copier les données depuis un montage temporaire et contrôler le résultat.</li>
+<li>Déclarer le montage de <code>/var</code> dans <code>fstab</code>, tester la configuration et redémarrer seulement après un test concluant.</li>
 </ol>
-<h2 id="pieges-frequents">Pièges fréquents<a class="headerlink" href="#pieges-frequents" title="Permanent link">¶</a></h2>
-<ul>
-<li>Confondre l’objectif attendu avec l’action réalisée.</li>
-<li>Modifier plusieurs paramètres avant d’effectuer un test.</li>
-<li>Oublier les différences de version ou de droits.</li>
-<li>Valider uniquement à l’écran sans test fonctionnel.</li>
-</ul>
 <h2 id="checklist-de-maitrise">Checklist de maîtrise<a class="headerlink" href="#checklist-de-maitrise" title="Permanent link">¶</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Créer et identifier un système de fichiers.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Monter temporairement puis durablement un volume.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Utiliser UUID dans /etc/fstab.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Tester mount -a avant tout redémarrage.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Je sais expliquer la vérification et le retour arrière.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Expliquer la différence entre formatage, montage et montage persistant.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Relever l’UUID, le type et le LABEL d’un volume.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Identifier les risques spécifiques de la migration de <code>/var</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled=""><span class="task-list-indicator"></span></label> Relier une entrée <code>fstab</code> au point de montage constaté par <code>findmnt</code>.</li>
 </ul>
-<h2 id="questions-flash">Questions flash<a class="headerlink" href="#questions-flash" title="Permanent link">¶</a></h2>
-<ol>
-<li>Quels sont les concepts indispensables de « Gestion des espaces de stockage — File System » ?</li>
-<li>Quelle preuve technique montre que le résultat est conforme ?</li>
-<li>Quelle action serait risquée sans sauvegarde ou instantané ?</li>
-</ol>
-<p>Pour approfondir : <a href="../../../modules/05-administration-debian-gnu-linux/module-09-gestion-des-espaces-de-stockage-file-system/">cours complet</a>.</p>
+<p>Pour approfondir : <a href="../../../modules/05-administration-debian-gnu-linux/module-09-gestion-des-espaces-de-stockage-file-system/">cours complet</a> · <a href="../../../tp/administration-linux/module-09/">TP</a> · <a href="../../../memo/file-systems-debian/">mémo</a>.</p>
 
 
 
