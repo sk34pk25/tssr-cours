@@ -103,10 +103,12 @@ les refus ne bloquent pas les lignes suivantes. Retour `next_cursor` à réutili
 Un sweep est borné à 50 pages (500 candidats) et 15 minutes ; dépassement =
 diagnostic et continuation explicite `after_id`, jamais validation forcée.
 
-Le workflow `Reconcile attested publications` se déclenche après Pages, toutes
-les 30 minutes et manuellement. Aucun checkout/artifact/code pédagogique dans
-ce job porteur du secret ; permissions GitHub vides ; aucune écriture GitHub.
-Il reste désactivé tant que `PUBLICATION_RECONCILIATION_ENABLED` n'est pas `true`.
+Le workflow `Reconcile attested publications` ne part plus tout seul : ni après
+Pages, ni sur planification. Il reste lançable à la main (`workflow_dispatch`).
+Aucun checkout/artifact/code pédagogique dans ce job porteur du secret ;
+permissions GitHub vides ; aucune écriture GitHub.
+Il reste désactivé tant que `PUBLICATION_RECONCILIATION_ENABLED` n'est pas `true`,
+sauf un essai manuel en lecture seule.
 
 Les événements `publication_callback` et `publication_reconciliation` contiennent
 uniquement UUID/SHA/run/méthode/résultat, jamais contenus, noms ou secrets. Les
@@ -137,8 +139,8 @@ ne pas supprimer leurs audits ou rejouer un UPDATE manuel pour le rollback.
 Limites fail-closed : API/permissions GitHub indisponibles, historique Actions
 effacé, jobs tronqués/renommés, déploiement d'un ancien SHA par dispatch dont
 `run.head_sha` diffère du SHA publié, ou dernier essai de build échoué : diagnostic
-et revue, pas d'inférence optimiste. Les planifications GitHub peuvent être
-retardées ; il n'y a pas de garantie de délai de 30 minutes. La fin de callback
+et revue, pas d'inférence optimiste. Il n'y a plus de planification automatique.
+La fin de callback
 et GitHub ne peuvent pas partager une transaction distribuée ; le reçu conserve
 la preuve immutable observée, même si un déploiement ultérieur survient ensuite.
 
