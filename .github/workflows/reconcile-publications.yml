@@ -1,11 +1,6 @@
 name: Reconcile attested publications
 
 on:
-  workflow_run:
-    workflows: [pages build and deployment]
-    types: [completed]
-  schedule:
-    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:

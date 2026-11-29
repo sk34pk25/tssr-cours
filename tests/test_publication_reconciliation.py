@@ -42,8 +42,9 @@ class ReconciliationWorkflowTests(unittest.TestCase):
     def test_disabled_until_reviewed_cutover_and_no_untrusted_code(self):
         self.assertIn("vars.PUBLICATION_RECONCILIATION_ENABLED == 'true'", WORKFLOW)
         self.assertIn("github.ref == 'refs/heads/main'", WORKFLOW)
-        self.assertIn("schedule:", WORKFLOW)
-        self.assertIn("workflow_run:", WORKFLOW)
+        self.assertIn("workflow_dispatch:", WORKFLOW)
+        self.assertNotIn("schedule:", WORKFLOW)
+        self.assertNotIn("workflow_run:", WORKFLOW)
         self.assertIn("cancel-in-progress: false", WORKFLOW)
         for forbidden in ["uses:", "contents: write", "actions: write", "pull_request_target:", "git push", "workflow run"]:
             self.assertNotIn(forbidden, WORKFLOW)
