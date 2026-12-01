@@ -8,6 +8,7 @@ import re
 import textwrap
 import unittest
 from unittest import mock
+import urllib.error
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = (ROOT / ".github/workflows/reconcile-publications.yml").read_text()
@@ -72,6 +73,52 @@ class ReconciliationWorkflowTests(unittest.TestCase):
     def test_http_failure_never_prints_body_or_retries(self):
         with self.assertRaisesRegex(SystemExit, "RECONCILIATION_CHECK_FAILED_NO_RETRY"):
             self.run_client([], error=RuntimeError("sensitive body must not be echoed"))
+
+    def failure_message(self, error=None, results=()):
+        with self.assertRaises(SystemExit) as raised:
+            self.run_client(list(results), error=error)
+        return str(raised.exception)
+
+    def http_error(self, status, body):
+        return urllib.error.HTTPError("https://example.invalid/status", status, "synthetic-only", {},
+                                      io.BytesIO(body.encode()))
+
+    def test_http_failure_prints_status_and_allowlisted_code_only(self):
+        for status, body, code in [
+            (401, {"error": "Signature de publication invalide."}, "PUBLICATION_SIGNATURE_INVALID"),
+            (400, {"error": "CANDIDATES_UNAVAILABLE"}, "CANDIDATES_UNAVAILABLE"),
+            (400, {"error": "Bad credentials"}, "GITHUB_BAD_CREDENTIALS"),
+            (503, {"error": "texte", "code": "COLLABORATION_MAINTENANCE"}, "COLLABORATION_MAINTENANCE"),
+            (404, {"code": "NOT_FOUND", "message": "synthetic-only"}, "NOT_FOUND"),
+            (400, {"error": "synthetic-only https://example.invalid/status"}, "UNKNOWN"),
+            (400, {"error": "SYNTHETIC_UNLISTED_CODE"}, "UNKNOWN"),
+            (500, {"code": ["synthetic-only"]}, "UNKNOWN"),
+        ]:
+            with self.subTest(status=status, code=code):
+                self.assertEqual(self.failure_message(self.http_error(status, json.dumps(body))),
+                                 f"RECONCILIATION_CHECK_FAILED_NO_RETRY http={status} code={code}")
+        for body in ["<html>synthetic-only</html>", "", "[1]"]:
+            with self.subTest(body=body):
+                self.assertEqual(self.failure_message(self.http_error(502, body)),
+                                 "RECONCILIATION_CHECK_FAILED_NO_RETRY http=502 code=UNKNOWN")
+
+    def test_transport_failure_never_prints_exception_text(self):
+        for error in [urllib.error.URLError("https://example.invalid/status"), TimeoutError("synthetic-only")]:
+            with self.subTest(error=type(error).__name__):
+                self.assertEqual(self.failure_message(error),
+                                 "RECONCILIATION_CHECK_FAILED_NO_RETRY http=none code=NO_RESPONSE")
+
+    def test_rejected_success_response_is_not_echoed(self):
+        self.assertRegex(self.failure_message(results=[{"ok": False, "error": "synthetic-only"}]),
+                         r"^RECONCILIATION_CHECK_FAILED_NO_RETRY http=\S+ code=(INVALID_RESPONSE|NO_RESPONSE)$")
+
+    def test_every_server_proof_code_is_reportable(self):
+        server = (ROOT / "supabase/functions/_shared/reconciliation.ts").read_text()
+        proof_part = server.split("const results:")[0]  # later codes stay in per-row results
+        codes = set(re.findall(r'requireProof\([\s\S]*?"([A-Z][A-Z_]+)"\);', proof_part))
+        self.assertIn("CANDIDATES_UNAVAILABLE", codes)
+        for code in codes:
+            self.assertIn(code, SCRIPT)
 
     def test_duplicate_cursor_stops(self):
         with self.assertRaisesRegex(SystemExit, "INVALID_CONTINUATION"):
