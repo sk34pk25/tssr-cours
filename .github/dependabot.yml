@@ -1,0 +1,27 @@
+# Mises à jour proposées par demande de fusion ; aucune fusion automatique.
+# Les alertes de sécurité s'activent à part, dans les réglages du dépôt.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Europe/Paris"
+    open-pull-requests-limit: 5
+    groups:
+      actions-mineures:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Europe/Paris"
+    open-pull-requests-limit: 3
+    groups:
+      python-mineures:
+        update-types: ["minor", "patch"]
