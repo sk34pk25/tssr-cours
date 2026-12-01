@@ -44,6 +44,33 @@ jobs:
           url, secret = os.environ['WEBHOOK_URL'], os.environ['WEBHOOK_SECRET']
           if not url.startswith('https://') or not secret:
               raise SystemExit('RECONCILIATION_NOT_CONFIGURED')
+          # Only these fixed identifiers may reach the log: never a received value.
+          safe_codes = {code: code for code in '''
+              ANCHOR_IDENTITY_MISMATCH BUILD_IDENTITY_AMBIGUOUS BUILD_SOURCE_MISMATCH
+              CANDIDATES_UNAVAILABLE DEPLOYMENT_FAILED DEPLOYMENT_SOURCE_MISMATCH DRY_RUN_INVALID
+              GH_PAGES_SOURCE_UNPROVEN JOBS_INCOMPLETE JOB_NOT_SUCCESSFUL_OR_AMBIGUOUS
+              NOT_DEPLOYED_ANCESTOR PAGES_RUN_MISSING PAGES_SOURCE_MISMATCH RUN_ID_INVALID
+              RUN_NOT_SUCCESSFUL_OR_WRONG_REPOSITORY SUCCESSFUL_DEPLOYMENT_RUN_MISSING
+              TECHNICAL_DEPLOYMENT_IDENTITY_INVALID COLLABORATION_MAINTENANCE
+              COLLABORATION_PROTOCOL_NOT_READY NOT_FOUND BOOT_ERROR WORKER_ERROR WORKER_LIMIT
+          '''.split()}
+          safe_codes.update({
+              'Signature de publication invalide.': 'PUBLICATION_SIGNATURE_INVALID',
+              'Configuration GitHub serveur incomplète.': 'GITHUB_CONFIG_INCOMPLETE',
+              'Bad credentials': 'GITHUB_BAD_CREDENTIALS',
+              'Resource not accessible by personal access token': 'GITHUB_ACCESS_DENIED',
+          })
+          def error_code(error):
+              try:
+                  body = json.loads(error.read(10000))
+                  for key in ('code', 'error'):
+                      if body.get(key) in safe_codes:
+                          return safe_codes[body[key]]
+              except Exception:
+                  pass
+              return 'UNKNOWN'
+          def failure(status, code):
+              return SystemExit(f'RECONCILIATION_CHECK_FAILED_NO_RETRY http={status} code={code}')
           for _ in range(50):
               if cursor is not None and not re.fullmatch(r'[0-9a-f-]{36}', cursor):
                   raise SystemExit('INVALID_CONTINUATION')
@@ -51,13 +78,17 @@ jobs:
                   'content-type': 'application/json', 'x-publication-secret': secret,
               }, data=json.dumps({'action': 'reconcile', 'dry_run': os.environ['DRY_RUN'] == 'true',
                                   'after_id': cursor}).encode())
+              status = 'none'
               try:
                   with urllib.request.urlopen(request, timeout=60) as response:
+                      status = getattr(response, 'status', 'none')
                       result = json.load(response)
                   if result.get('ok') is not True:
                       raise ValueError('rejected')
+              except urllib.error.HTTPError as error:
+                  raise failure(int(error.code), error_code(error)) from None
               except Exception:
-                  raise SystemExit('RECONCILIATION_CHECK_FAILED_NO_RETRY') from None
+                  raise failure(status, 'NO_RESPONSE' if status == 'none' else 'INVALID_RESPONSE') from None
               for row in result.get('results', []):
                   print(json.dumps({key: row.get(key) for key in ('id', 'result', 'reason')}))
               next_cursor = result.get('next_cursor')
