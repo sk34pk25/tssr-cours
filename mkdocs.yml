@@ -611,6 +611,11 @@ nav:
           - Module 05: kahoot/18-services-transverses-microsoft-module-05.md
           - Module 06: kahoot/18-services-transverses-microsoft-module-06.md
   - Modifications: collaboration/index.md
+  - Révision express:
+      - Accueil: revision-express/index.md
+      - Bases des réseaux: revision-express/reseaux.md
+      - Utilisation de GNU/Linux: revision-express/linux.md
+      - Initiation à PowerShell: revision-express/powershell.md
   - Révisions:
       - Présentation: revision/index.md
       - Bases des réseaux:
