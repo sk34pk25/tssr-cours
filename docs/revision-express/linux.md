@@ -5,7 +5,6 @@
 ```mermaid
 flowchart LR
   F["📄 edition1.txt"] --> I[("inode : le contenu")]
-  F --> I
   H["🔗 lien physique"] --> I
   S["↪️ lien symbolique"] -->|"chemin"| F
 ```

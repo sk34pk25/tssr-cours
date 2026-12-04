@@ -616,6 +616,21 @@ nav:
       - Bases des réseaux: revision-express/reseaux.md
       - Utilisation de GNU/Linux: revision-express/linux.md
       - Initiation à PowerShell: revision-express/powershell.md
+      - Systèmes clients Microsoft: revision-express/systemes-clients.md
+      - Microsoft 365: revision-express/microsoft-365.md
+      - Administration Debian: revision-express/administration-debian.md
+      - ITIL et gestion de parc: revision-express/itil.md
+      - Administration GLPI: revision-express/glpi.md
+      - MSP Systèmes clients: revision-express/msp-systemes-clients.md
+      - Services réseau Microsoft: revision-express/services-reseau-microsoft.md
+      - Services réseau Linux: revision-express/services-reseau-linux.md
+      - MSP Services réseau: revision-express/msp-services-reseau.md
+      - Scripting Bash: revision-express/scripting-bash.md
+      - Virtualisation de serveurs: revision-express/virtualisation.md
+      - Messagerie Cloud: revision-express/messagerie-cloud.md
+      - Sauvegarde et Restauration: revision-express/sauvegarde-restauration.md
+      - Réseau et Sécurité: revision-express/reseau-securite.md
+      - Services transverses Microsoft: revision-express/services-transverses.md
   - Révisions:
       - Présentation: revision/index.md
       - Bases des réseaux:
