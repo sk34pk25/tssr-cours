@@ -17,7 +17,7 @@ Renseigner les champs suivants :
 - Le nom que vous souhaitez voir associé à cette connexion
 - L’adresse de la passerelle : `vpnssl.exemple.lab`
 - Cocher la case **Port personnalisé**
-- Renseigner le numéro de port : `[port-masque]`
+- Renseigner le numéro de port : fourni par l’école
 
 Et cliquer sur **Sauvegarder**.
 
@@ -25,7 +25,7 @@ Et cliquer sur **Sauvegarder**.
 
 Pour vous connecter au VPN, renseignez les informations suivantes :
 
-- Nom d’utilisateur : renseigner votre identifiant de compte AD du domaine (format `[format-masque]` : p = première lettre de votre prénom, nom = votre nom de famille, AAAA = l’année de votre entrée en formation). Le format indiqué correspond à un compte apprenant (différent pour les formateurs).
+- Nom d’utilisateur : renseigner votre identifiant de compte AD du domaine (format fourni par l’école).
 - Mot de passe : indiquer le mot de passe de votre compte.
 
 Et cliquer sur le bouton : **Connecter**. Cliquer sur « Yes » pour accepter le certificat.

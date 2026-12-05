@@ -47,7 +47,7 @@ flowchart LR
 | LVM : créer | `pvcreate` · `vgcreate` · `lvcreate` |
 | LVM : agrandir | `vgextend` · `lvextend` |
 | LVM : observer | `pvs` · `vgs` · `lvs` |
-| Journaux | `journalctl -u cron.service` · `journalctl -p err` · `journalctl -k` |
+| Journaux | `journalctl -u cron.service` · `journalctl -p err` |
 | Groupes | `usermod -aG` |
 
 ---

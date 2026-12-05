@@ -227,9 +227,21 @@ Visuel isolé — Module 01 - Support de cours
 !!! note "À retenir"
     Visuel isolé — Module 01 - Support de cours
 
+```
 # apt install mariadb-server mariadb-client
 
-# mysql_secure_installation Change the root password? [Y/n] n # mot de passe pour l’utilisateur root dans MySQL Remove anonymous users? [Y/n] Y # ne permettre l’accès à mariadb que pour root Disallow root login remotely? [Y/n] Y # empêcher un accès distant à mariadb Remove test database and access to it? [Y/n] Y # supprimer la base de données de test Reload privilege tables now? [Y/n] Y # recharger mariadb avec cette nouvelle configuration
+# mysql_secure_installation
+```
+
+Affichage et réponses (ne pas coller) :
+
+```text
+Change the root password? [Y/n] n # mot de passe pour l’utilisateur root dans MySQL
+Remove anonymous users? [Y/n] Y # ne permettre l’accès à mariadb que pour root
+Disallow root login remotely? [Y/n] Y # empêcher un accès distant à mariadb
+Remove test database and access to it? [Y/n] Y # supprimer la base de données de test
+Reload privilege tables now? [Y/n] Y # recharger mariadb avec cette nouvelle configuration
+```
 
 ![Visuel isolé — Module 01 - Support de cours](../../assets/course-sources/isolated/df88c0f8aa505b17/g07-d18-p06-i1.webp)
 
