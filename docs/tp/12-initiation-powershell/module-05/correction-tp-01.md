@@ -1,121 +1,56 @@
-# Correction — Outils pour le scripting
+# Correction expliquée — TP — Outils pour le scripting
 
-La solution fournie est reprise dans son ordre. Les valeurs observées concernent la maquette du document. Les valeurs d’accès du laboratoire sont indiquées comme « fourni par le formateur ». Les adresses de messagerie personnelles utilisent example.com.
+À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans **Cours Original**.
 
-## Outils pour le scripting
+## Tester un service sans afficher d’erreur
 
-TP du Module 05
-
-Avant de démarrer ce TP, il convient d’avoir suivi les vidéos du module 5 de ce cours.
-
-Durée estimée
-
-1 heure
-
-## Énoncé
-
-Objectifs :
-
-- Comprendre les fonctions, modules et la gestion des erreurs
-
-Consignes :
-
-Les manipulations sont à réaliser sur la machine CLI01
-
-- Pour réaliser le TP, utilisez un IDE comme ISE ou Visual Studio Code.
-
-Réalisez un script permettant de tester la présence d’un service. Le nom du service sera variable. Dans le cas où le service n’est pas existant, aucun message ne sera affiché mais il sera consigné dans une variable. Un message sera affiché lorsque tous les services seront testés.
-
-Indiquez les lignes de commandes de votre script.
-
-### Script de la capture
-
-```text
-$service = read-host "Indiquez le service tester"
-try {
-    get-service -name $service -erroraction stop -errorvariable erreur
+```powershell
+function Test-Service {
+    param($Service)
+    try   { Get-Service -Name $Service -ErrorAction Stop -ErrorVariable erreur }
+    catch { Write-Host "Ce service n'existe pas" }
+    finally { $erreur }
 }
-catch {
-    write-host "Ce service n'existe pas"
-}
-finally{
-$erreur
-}
+Test-Service wsearch
 ```
 
-- Transformez ce script en fonction ; le nom du service sera un paramètre.
-- Ouvrez une session depuis votre machine client vers votre serveur CD01.
+L’erreur est conservée dans `$erreur` (`-ErrorVariable`).
 
-Stocker votre session dans une variable
+## Sessions distantes
 
-- Créer un script permettant de trouver les ordinateurs stockés dans l’AD, puis à condition que la machine ne soit pas un contrôleur de domaine, le script lancera l’extinction de la machine.
-
-Indiquez les commandes utilisées.
-
-### Script de la capture
-
-```text
-function service {
-param ($service)
-try {
-    get-service -name $service -erroraction stop -errorvariable erreur
-}
-catch {
-    write-host "Ce service n'existe pas"
-}
-finally{
-}
-}
-service wsearch
-
-Enter-PSSession -ComputerName CD01
-$session = new-pssession -computername CD01
+```powershell
+Enter-PSSession -ComputerName CD01      # interactif ; Exit-PSSession
+$session = New-PSSession -ComputerName CD01
 $session
-
-$computers = get-adcomputer -filter * -properties *
-foreach ($i in $computers) {
-if ($i.distinguishedname -notlike "*domain controllers*"){
-    invoke-command -computer $i.dnshostname `
-    -scriptblock{stop-computer -force}
-}
-}
 ```
 
-- Transformez le script en fonction ; le nom de domaine sera indiqué en paramètre.
+## Éteindre les machines qui ne sont pas contrôleurs de domaine
 
-Indiquez les commandes utilisées.
-
-- Modifiez durablement le comportement de votre Ise pour que les erreurs des commandes soient stockées dans une variable. Puis modifiez le comportement de la console pour que les messages d’erreur ne soient pas affichés.
-
-### Script de la capture
-
-```text
-function stop{
-param($domain)
-$computers = get-adcomputer -filter * -properties * `
--searchbase "cn=computers,dc=$domain,dc=lcl"
-foreach ($i in $computers) {
-if ($i.distinguishedname -notlike "*domain controllers*"){
-    invoke-command -computer $i.dnshostname `
-    -scriptblock{stop-computer -force}
+```powershell
+function Stop-DomainComputer {
+    param($Domain)
+    Get-ADComputer -Filter * -SearchBase "CN=Computers,DC=$Domain,DC=lcl" |
+      ForEach-Object { Invoke-Command -ComputerName $_.DNSHostName { Stop-Computer -Force } }
 }
-}
-}
-stop ad01
+Stop-DomainComputer ad01
+```
 
+!!! danger "Extinction réelle"
+    Maquette seulement. Tester d’abord avec `Stop-Computer -Force -WhatIf` dans le bloc.
+
+Le conteneur `Computers` exclut les contrôleurs (rangés dans `Domain Controllers`).
+
+## Préférence d’erreur durable
+
+```powershell
 $ErrorActionPreference = "SilentlyContinue"
 $ErrorActionPreference
 ```
-## Contrôler le service, les cibles et la portée des erreurs
 
-Tester la fonction avec un service présent et un nom absent. `-ErrorVariable erreur` renseigne `$erreur`. `-ErrorAction Stop` rend l’erreur interceptable dans `catch`. Le bloc `finally` du premier exemple affiche le contenu d’erreur. Le second exemple le laisse vide.
+!!! note "Complément externe au cours, à vérifier"
+    Pour que ce soit durable, écrire la ligne dans le profil (`$PROFILE`) d’ISE et de la console. Pour ranger les erreurs d’ISE dans une variable : `$PSDefaultParameterValues['*:ErrorVariable']='mesErreurs'`.
 
-Dans la capture, l’invite passe à `[CD01]` après `Enter-PSSession` et `$session` affiche l’état `Opened`. Ces observations sont propres à la maquette. Le test pédagogique consiste à lire le nom de la machine distante et à fermer les sessions créées une fois le travail terminé.
-
-La correction d’arrêt filtre les noms distinctifs contenant `domain controllers`. Le nom de l’OU peut varier. Pour vérifier la sélection, comparer la liste d’ordinateurs à celle obtenue avec `Get-ADDomainController` et contrôler séparément les machines autorisées avant l’action. Le code Original montre l’arrêt forcé demandé par l’exercice.
-
-L’affectation de `$ErrorActionPreference` s’applique à sa portée. Le profil de l’hôte permet de retrouver un réglage au prochain démarrage si cet effet persistant est demandé. Vérifier avec une nouvelle console et une commande de test. [Gestion des erreurs PowerShell](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_error_handling).
-
+## Liens
 
 - [Retour à l’énoncé](tp-01-outils-pour-le-scripting.md)
 - [Cours du module](../../../modules/12-initiation-powershell/module-05.md)
