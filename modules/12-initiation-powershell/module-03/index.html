@@ -23802,7 +23802,7 @@ $PSItem.Name –eq « Administrator » )</code></pre>
 <ul><li>Les valeurs contenues dans les objets sont exportables dans des formats utilisables dans les applications métiers. Les formats pris en charge nativement sont : le CSV, le CLIXML, le JSON, le HTML.</li></ul>
 <pre><code>PS &gt; Get-AdUser –filter * | Export-CSVC:\LAB\ExportCSV.csv–Délimiter «;»
 PS &gt; Get-AdUser –filter * | Export-CSVC:\LAB\ExportCSV.csv–Delimiter «;»
-NoTypeInformation</code></pre>
+NoTypeInformation</code></pre><p><strong>⚠️ Commande du support erronée, version corrigée à venir après test.</strong></p>
 <ul><li>Le type d’objet ne sera plus exporté dans le fichier CSV.</li></ul>
 <figure><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/course-sources/isolated/05fe89244edfff8f/ps-p10-i1-1.webp" data-desc-position="bottom"><img src="../../../assets/course-sources/isolated/05fe89244edfff8f/ps-p10-i1-1.webp" alt="Capture du support « Module 03 - Support de cours »" loading="lazy"></a><figcaption>Capture du support « Module 03 - Support de cours »</figcaption></figure>
 <figure><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/course-sources/isolated/05fe89244edfff8f/ps-p10-i2-1.webp" data-desc-position="bottom"><img src="../../../assets/course-sources/isolated/05fe89244edfff8f/ps-p10-i2-1.webp" alt="Capture du support « Module 03 - Support de cours »" loading="lazy"></a><figcaption>Capture du support « Module 03 - Support de cours »</figcaption></figure>
@@ -24322,6 +24322,7 @@ e={ '{0:N2}' -f ($PSItem.SizeRemaining / 1GB)}
 </span><span id="__span-35-2"><a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>PS &gt; Get-AdUser –filter * | Export-CSVC:\LAB\ExportCSV.csv–Delimiter «;»
 </span><span id="__span-35-3"><a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a>NoTypeInformation
 </span></code></pre></div>
+<p><strong>⚠️ Commande du support erronée, version corrigée à venir après test.</strong></p>
 <ul>
 <li>Le type d’objet ne sera plus exporté dans le fichier CSV.</li>
 </ul>

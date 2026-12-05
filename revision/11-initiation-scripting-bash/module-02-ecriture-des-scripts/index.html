@@ -22963,10 +22963,6 @@
 <td>Permission d’exécution du propriétaire</td>
 </tr>
 <tr>
-<td><code>bash -n monscript.sh</code></td>
-<td>Contrôle de la syntaxe</td>
-</tr>
-<tr>
 <td><code>bash -x monscript.sh</code></td>
 <td>Exécution avec trace des commandes développées</td>
 </tr>
@@ -22976,7 +22972,7 @@
 </tr>
 </tbody>
 </table>
-<p>Enregistrez le script en LF. Après un contrôle de syntaxe, comparez le résultat attendu avec la trace du laboratoire. Un message de diagnostic utile peut afficher le contexte vers la sortie d’erreur avec <code>&gt;&amp;2</code>. Une pause <code>read</code> est utile pendant le diagnostic interactif.</p>
+<p>Enregistrez le script en LF. Comparez le résultat attendu avec la trace du laboratoire. Un message de diagnostic utile peut afficher le contexte vers la sortie d’erreur avec <code>&gt;&amp;2</code>. Une pause <code>read</code> est utile pendant le diagnostic interactif.</p>
 <p><strong>TP 02.</strong> Les actions couvrent <code>ls -l *.sh</code>, <code>ls -l *.bash</code>, <code>bash --version</code>, <code>whereis bash</code> et la consultation des mises à jour connues par APT. Prévoyez le cas où aucun fichier ne correspond à un motif.</p>
 <h2 id="questions-flash">Questions flash<a class="headerlink" href="#questions-flash" title="Permanent link">¶</a></h2>
 <ol>
@@ -22986,7 +22982,7 @@
 <details class="success">
 <summary>Réponses commentées</summary>
 <ol>
-<li>Lancer d’abord <code>bash -n monscript.sh</code>. Si la syntaxe passe mais que <code>./monscript.sh</code> est refusé, vérifier le droit d’exécution, le shebang et les fins de ligne.</li>
+<li>Si <code>./monscript.sh</code> est refusé, vérifier le droit d’exécution, le shebang et les fins de ligne.</li>
 <li>Regarder la liste de départ et la fraîcheur des informations locales. Un filtre vide ne dit pas à lui seul pourquoi aucune ligne ne correspond.</li>
 </ol>
 </details>
