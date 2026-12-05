@@ -26,17 +26,15 @@ flowchart LR
 - Une boucle alimentée par un tube s’exécute dans un sous-shell : les variables sont perdues.
 - Enregistrer le script avec des fins de ligne LF.
 
-## ❓ 5 questions flash
+## ❓ 4 questions flash
 
-??? question "1. Vérifier la syntaxe sans exécuter ?"
-    `bash -n monscript.sh`
-??? question "2. Voir les commandes exécutées ?"
+??? question "1. Voir les commandes exécutées ?"
     `bash -x monscript.sh`
-??? question "3. Différence entre -n et -z ?"
+??? question "2. Différence entre -n et -z ?"
     `-n` chaîne non vide, `-z` chaîne vide.
-??? question "4. Où placer le motif * dans un case ?"
+??? question "3. Où placer le motif * dans un case ?"
     En dernier.
-??? question "5. Comment une fonction renvoie du texte ?"
+??? question "4. Comment une fonction renvoie du texte ?"
     Sur la sortie standard.
 
 ## ⌨️ Commandes et repères clés

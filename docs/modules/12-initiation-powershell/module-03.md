@@ -419,6 +419,8 @@ PS > Get-AdUser –filter * | Export-CSVC:\LAB\ExportCSV.csv–Delimiter «;»
 NoTypeInformation
 ```
 
+**⚠️ Commande du support erronée, version corrigée à venir après test.**
+
 - Le type d’objet ne sera plus exporté dans le fichier CSV.
 
 ![Capture du support « Module 03 - Support de cours »](../../assets/course-sources/isolated/05fe89244edfff8f/ps-p10-i1-1.webp)

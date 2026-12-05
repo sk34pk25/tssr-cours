@@ -89,8 +89,15 @@
 
 <h4 class="tssr-source-paragraph">Sécurisation - Serveur de bases de données</h4>
 <h4 class="tssr-source-paragraph">Sécurisation du serveur de base de données MariaDB</h4>
-<p class="tssr-source-paragraph"># apt install mariadb-server mariadb-client</p>
-<p class="tssr-source-paragraph"># mysql_secure_installation Change the root password? [Y/n] n # mot de passe pour l’utilisateur root dans MySQL Remove anonymous users? [Y/n] Y # ne permettre l’accès à mariadb que pour root Disallow root login remotely? [Y/n] Y # empêcher un accès distant à mariadb Remove test database and access to it? [Y/n] Y # supprimer la base de données de test Reload privilege tables now? [Y/n] Y # recharger mariadb avec cette nouvelle configuration</p>
+<pre class="tssr-source-code"># apt install mariadb-server mariadb-client
+
+# mysql_secure_installation</pre>
+<p class="tssr-source-paragraph">Affichage et réponses (ne pas coller) :</p>
+<pre class="tssr-source-code">Change the root password? [Y/n] n # mot de passe pour l’utilisateur root dans MySQL
+Remove anonymous users? [Y/n] Y # ne permettre l’accès à mariadb que pour root
+Disallow root login remotely? [Y/n] Y # empêcher un accès distant à mariadb
+Remove test database and access to it? [Y/n] Y # supprimer la base de données de test
+Reload privilege tables now? [Y/n] Y # recharger mariadb avec cette nouvelle configuration</pre>
 
 
 

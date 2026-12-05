@@ -16,7 +16,6 @@
 | Filtrer un PID | `journalctl _PID=1` |
 | Filtrer un programme | `journalctl /usr/sbin/sshd` |
 | Erreurs et niveaux plus graves | `journalctl -p err` |
-| Messages du noyau | `journalctl -k` |
 
 ## Se tester sans regarder
 

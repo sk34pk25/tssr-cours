@@ -42,7 +42,7 @@ La compétence visée est de construire une maquette cohérente et d’expliquer
 | Permissions | icacls, accès effectif, ls -ld, su - utilisateur | Création permise dans son service et refusée ailleurs |
 | Partage | Get-SmbShare, net share, net use, New-PSDrive | U: persistant et création d’un fichier avec le bon compte |
 | Impression | Gestion de l’impression, ports TCP/IP, sécurité, paramètres avancés | Ports, pool, horaires, droits et priorité ; test matériel seulement si possible |
-| RDP | netstat -an, Test-NetConnection, Remmina | Écoute de 3389 puis session NLA du binôme |
+| RDP | netstat -an, Remmina | Écoute de 3389 puis session NLA du binôme |
 | Sauvegarde | crontab -l, journal, tar -tf, scp, wbadmin get versions | Archive locale, copie distante et restauration d’un témoin |
 | LVM | pvs, vgs, lvs, findmnt /opt | Deux PV, un VG, un LV de 32 Go, contenu /opt conservé |
 
