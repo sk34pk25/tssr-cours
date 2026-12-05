@@ -22,7 +22,7 @@
     
     
       
-        <title>Correction — L’objet - TSSR · PAK</title>
+        <title>Correction expliquée — TP — L’objet - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#correction-lobjet" class="md-skip">
+        <a href="#correction-expliquee-tp-lobjet" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Correction — L’objet
+              Correction expliquée — TP — L’objet
             
           </span>
         </div>
@@ -22774,10 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#lobjet" class="md-nav__link">
+  <a href="#bonus-expiration-dans-au-moins-48-h" class="md-nav__link">
     <span class="md-ellipsis">
       
-        L’objet
+        Bonus — expiration dans au moins 48 h
       
     </span>
   </a>
@@ -22785,21 +22785,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#enonce" class="md-nav__link">
+  <a href="#liens" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Énoncé
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#controler-les-objets-avant-et-apres-laction" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Contrôler les objets avant et après l’action
+        Liens
       
     </span>
   </a>
@@ -22835,7 +22824,7 @@
 
 
 
-<h1 id="correction-lobjet">Correction — L’objet<a class="headerlink" href="#correction-lobjet" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-tp-lobjet">Correction expliquée — TP — L’objet<a class="headerlink" href="#correction-expliquee-tp-lobjet" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22924,95 +22913,43 @@ Set-LocalUser -Name "adara mcintyre"| select *</code></pre>
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p>La solution fournie est reprise dans son ordre. Les valeurs observées concernent la maquette du document. Les valeurs d’accès du laboratoire sont indiquées comme « fourni par le formateur ». Les adresses de messagerie personnelles utilisent example.com.</p>
-<h2 id="lobjet">L’objet<a class="headerlink" href="#lobjet" title="Permanent link">¶</a></h2>
-<p>TP du Module 02</p>
-<p>Avant de démarrer ce TP, il convient d’avoir suivi les vidéos du module 2 de ce cours.</p>
-<p>Durée estimée</p>
-<p>30 minutes</p>
-<h2 id="enonce">Énoncé<a class="headerlink" href="#enonce" title="Permanent link">¶</a></h2>
-<p>Objectifs :</p>
-<ul>
-<li>Comprendre le langage objet.</li>
-<li>Utiliser les commandes de gestion de l’objet.</li>
-</ul>
-<p>Consignes :</p>
-<p>Depuis la machine CLI01 :</p>
-<ul>
-<li>Utilisez la commande Get-Member pour afficher les propriétés et méthodes de l’objet System.ServiceProcess.ServiceController</li>
-</ul>
-<p>Quelle commande avez-vous utilisée ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Get-Service | Get-Member
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">Get-Service</span> <span class="p">|</span> <span class="nb">Get-Member</span>
 </span></code></pre></div>
-<ul>
-<li>Indiquez deux propriétés de type String</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>DisplayName               Property      string DisplayName {get;set;}
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>MachineName               Property      string MachineName {get;set;}
+<table>
+<thead>
+<tr>
+<th>Demande</th>
+<th>Réponse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deux propriétés <code>string</code></td>
+<td><code>DisplayName</code>, <code>MachineName</code></td>
+</tr>
+<tr>
+<td>Méthode <code>bool</code> / <code>int</code></td>
+<td><code>Equals</code> / <code>GetHashCode</code></td>
+</tr>
+</tbody>
+</table>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="n">Spooler</span> <span class="p">|</span> <span class="nb">Get-Member</span> <span class="n">-MemberType</span> <span class="n">Property</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="n">Spooler</span>                <span class="c"># Running, Spooler, Print Spooler</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nb">Get-LocalUser</span> <span class="n">-Name</span> <span class="s2">"Adara Mcintyre"</span>     <span class="c"># activé, description Technician</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nb">Set-LocalUser</span> <span class="n">-Name</span> <span class="s2">"Adara Mcintyre"</span> <span class="n">-Description</span> <span class="s2">"Administrateur"</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">(</span><span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="n">Spooler</span><span class="p">).</span><span class="n">Stop</span><span class="p">()</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="n">Spooler</span>                <span class="c"># vérifier l'état</span>
 </span></code></pre></div>
-<ul>
-<li>Indiquez une méthode de type Bool et une de type int.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Equals                    Method        bool Equals(System.Object obj)
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>GetHashCode               Method        int GetHashCode()
+<h2 id="bonus-expiration-dans-au-moins-48-h">Bonus — expiration dans au moins 48 h<a class="headerlink" href="#bonus-expiration-dans-au-moins-48-h" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">Set-LocalUser</span> <span class="n">-Name</span> <span class="s2">"Axel Rios"</span> <span class="n">-AccountExpires</span> <span class="p">(</span><span class="nb">Get-Date</span><span class="p">).</span><span class="n">AddDays</span><span class="p">(</span><span class="n">2</span><span class="p">)</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">Get-LocalUser</span> <span class="n">-Name</span> <span class="s2">"Axel Rios"</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="p">*</span>
 </span></code></pre></div>
-<p>La méthode de type Bool est Equals la méthode de type Int est GetHashCode</p>
-<ul>
-<li>Affichez les propriétés du service Spooler.</li>
-</ul>
-<p>Quelle commande avez-vous utilisée ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>get-service -name spooler | get-member -MemberType Property
-</span></code></pre></div>
-<p>Quelles propriétés avez-vous affichées ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Get-Service -Name Spooler
-</span></code></pre></div>
-<p>Les propriétés affichées par défaut sont :</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Status Name DisplayName
-</span></code></pre></div>
-<ul>
-<li>Indiquez les valeurs de chaque propriété.</li>
-</ul>
-<p>Running Spooler Print Spooler</p>
-<ul>
-<li>Affichez les propriétés de l’utilisateur local Adara Mcintyre.</li>
-</ul>
-<p>Quelle commande avez-vous utilisée ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Get-LocalUser -Name
-</span></code></pre></div>
-<p>Quelles propriétés avez-vous affichées ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Name Enabled Description
-</span></code></pre></div>
-<p>Indiquez les valeurs de chaque propriété.</p>
-<p>Adara Mcintyre True Technician</p>
-<p>Modifiez la valeur de la propriété de Description en Administrateur. Quelle commande avez-vous utilisée ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Set-LocalUser -Name "adara mcintyre"-Description "Administrateur"
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>Get-LocalUser -Name "adara mcintyre"
-</span></code></pre></div>
-<ul>
-<li>Affichez le statut du service Spooler.</li>
-</ul>
-<p>Utilisez la Cmdlet pour arrêter le service Spooler. Quelle commande avez-vous utilisée ?</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>(Get-Service -Name Spooler).stop()
-</span></code></pre></div>
-<p>Vérifier à nouveau le statut du service.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Get-Service -Name Spooler
-</span></code></pre></div>
-<p>Bonus</p>
-<p>Utilisez la méthode de l’objet Get-Date pour renseigner la valeur de la propriété AccountExpires du compte de l’utilisateur Axel Rios.</p>
-<ul>
-<li>Testez la mise à jour de la propriété avec la commande Get-LocalUser «Axel Rios » | select *</li>
-</ul>
-<p>La valeur de la propriété AccountExpires doit être, au minimum, de 48 heures supérieure à la date actuelle.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Set-LocalUser -Name "adara mcintyre"-AccountExpires (get-date).adddays(2)
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>Set-LocalUser -Name "adara mcintyre"| select *
-</span></code></pre></div>
-<h2 id="controler-les-objets-avant-et-apres-laction">Contrôler les objets avant et après l’action<a class="headerlink" href="#controler-les-objets-avant-et-apres-laction" title="Permanent link">¶</a></h2>
-<p><code>Get-Member -MemberType Property</code> montre les propriétés. La syntaxe peut également accepter une abréviation de paramètre non ambiguë. Retenir le nom complet dans une procédure. Les noms et descriptions du compte local sont des valeurs de la maquette. Le bonus et la correction emploient des identités différentes. Relire le nom demandé dans l’énoncé avant de choisir le compte.</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nv">$service</span> <span class="p">=</span> <span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="n">Spooler</span>
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="nv">$service</span> <span class="p">|</span> <span class="nb">Get-Member</span> <span class="n">-MemberType</span> <span class="n">Property</span>
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="nv">$service</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">Name</span><span class="p">,</span><span class="n">Status</span><span class="p">,</span><span class="n">DisplayName</span>
-</span></code></pre></div>
-<p>Le corrigé appelle <code>Stop()</code> sur le spouleur. Interroger de nouveau le service après l’action pour vérifier son état. La capture du bonus utilise <code>(Get-Date).AddDays(2)</code> pour <code>AccountExpires</code>. Vérifier la propriété après la modification et distinguer l’expiration du compte de celle du mot de passe.</p>
+<div class="admonition warning">
+<p class="admonition-title">Écart de la source, à vérifier</p>
+<p>L’énoncé du bonus vise <strong>Axel Rios</strong>, la solution agit sur Adara Mcintyre et vérifie avec <code>Set-LocalUser</code> au lieu de <code>Get-LocalUser</code>. Les commandes ci-dessus sont adaptées.</p>
+</div>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../tp-01-objet/">Retour à l’énoncé</a></li>
 <li><a href="../../../../modules/12-initiation-powershell/module-02/">Cours du module</a></li>

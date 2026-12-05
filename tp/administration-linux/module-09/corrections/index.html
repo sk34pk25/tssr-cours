@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 09 — Gestion des espaces de stockage — File System - TSSR · PAK</title>
+        <title>Correction expliquée — Module 09 — Systèmes de fichiers - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-09-gestion-des-espaces-de-stockage-file-system" class="md-skip">
+        <a href="#correction-expliquee-module-09-systemes-de-fichiers" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 09 — Gestion des espaces de stockage — File System
+              Correction expliquée — Module 09 — Systèmes de fichiers
             
           </span>
         </div>
@@ -22774,71 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#m09tp01-solution-preparation-des-systemes-de-fichiers" class="md-nav__link">
+  <a href="#i-systemes-de-fichiers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        M09TP01 - Solution - Préparation des systèmes de fichiers
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="M09TP01 - Solution - Préparation des systèmes de fichiers">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#preparation-des-systemes-de-fichiers" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Préparation des systèmes de fichiers
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#i-gestion-des-systemes-de-fichier" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        I. Gestion des systèmes de fichier
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#ii-migration-du-repertoire-var" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        II. Migration du répertoire /var
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#iii-automatisation-du-montage-au-demarrage-sur-la-station-avec-environnement-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        III. Automatisation du montage au démarrage : sur la station avec environnement graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Clarifications et contrôles — complément pédagogique
+        I — Systèmes de fichiers
       
     </span>
   </a>
@@ -22846,10 +22785,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#demarche-verifiable-complement-pedagogique" class="md-nav__link">
+  <a href="#ii-migrer-var" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Démarche vérifiable — complément pédagogique
+        II — Migrer /var
       
     </span>
   </a>
@@ -22857,10 +22796,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#iii-montage-au-demarrage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        III — Montage au démarrage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22896,7 +22846,7 @@
 
 
 
-<h1 id="corriges-commentes-module-09-gestion-des-espaces-de-stockage-file-system">Corrigés commentés — Module 09 — Gestion des espaces de stockage — File System<a class="headerlink" href="#corriges-commentes-module-09-gestion-des-espaces-de-stockage-file-system" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-09-systemes-de-fichiers">Correction expliquée — Module 09 — Systèmes de fichiers<a class="headerlink" href="#correction-expliquee-module-09-systemes-de-fichiers" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22928,144 +22878,46 @@ lsof | grep /var</code></pre></details></figure><figure><a class="glightbox" dat
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="m09tp01-solution-preparation-des-systemes-de-fichiers">M09TP01 - Solution - Préparation des systèmes de fichiers<a class="headerlink" href="#m09tp01-solution-preparation-des-systemes-de-fichiers" title="Permanent link">¶</a></h2>
-<h3 id="preparation-des-systemes-de-fichiers">Préparation des systèmes de fichiers<a class="headerlink" href="#preparation-des-systemes-de-fichiers" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>30 à 45 minutes</p>
-<h3 id="i-gestion-des-systemes-de-fichier">I. Gestion des systèmes de fichier<a class="headerlink" href="#i-gestion-des-systemes-de-fichier" title="Permanent link">¶</a></h3>
-<p>A partir du volume logique var, configurer un système de fichier ext4 avec une étiquette VAR</p>
-<p>La commande mkfs permet de préciser directement le type avec .ext4.</p>
-<p>l’option -L affecte le label au FS. NB : il est aussi possible de modifier l’étiquette d’un FS existant avec tune2fs</p>
-<p>Vérifier avec blkid</p>
-<p>Agrandir le système de fichier présent dans le volume logique home afin qu’il utilise toute la place du volume logique.</p>
-<p>resize2fs permet d’étendre le FS existant après avoir étendu le LV lors du précèdent TP</p>
-<p>NB : il est possible que le FS soit déjà à la taille maximale si l’option -r avait été utilisé avec lvextend</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p1-1.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>mkfs.ext4 -L VAR /dev/vgsystem/lvvar
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Avant de migrer <code>/var</code></p>
+<p>Prendre un <strong>instantané</strong> de la VM.</p>
+</div>
+<h2 id="i-systemes-de-fichiers">I — Systèmes de fichiers<a class="headerlink" href="#i-systemes-de-fichiers" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>mkfs.ext4<span class="w"> </span>-L<span class="w"> </span>VAR<span class="w"> </span>/dev/vgsystem/lvvar
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>resize2fs<span class="w"> </span>/dev/vgsystem/lvhome<span class="w">     </span><span class="c1"># « Nothing to do » si déjà agrandi</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>blkid<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>VAR
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p1-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p1-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>resize2fs /dev/vgsystem/lvhome
+<h2 id="ii-migrer-var">II — Migrer <code>/var</code><a class="headerlink" href="#ii-migrer-var" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>lsof<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>/var<span class="w">                   </span><span class="c1"># fichiers en cours d'utilisation</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>systemctl<span class="w"> </span>isolate<span class="w"> </span>rescue.target
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>systemctl<span class="w"> </span>stop<span class="w"> </span>systemd-j*<span class="w">          </span><span class="c1"># si le journal écrit encore</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>mkdir<span class="w"> </span>/mnt/var
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>mount<span class="w"> </span>-t<span class="w"> </span>ext4<span class="w"> </span>/dev/vgsystem/lvvar<span class="w"> </span>/mnt/var
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>cp<span class="w"> </span>-rpv<span class="w"> </span>/var/*<span class="w"> </span>/mnt/var/.
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>umount<span class="w"> </span>/mnt/var
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>mount<span class="w"> </span>-t<span class="w"> </span>ext4<span class="w"> </span>/dev/vgsystem/lvvar<span class="w"> </span>/var
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>findmnt<span class="w">                            </span><span class="c1"># /var sur vgsystem-lvvar</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>systemctl<span class="w"> </span>isolate<span class="w"> </span>graphical
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>tail<span class="w"> </span>-n<span class="w"> </span><span class="m">4</span><span class="w"> </span>/var/log/auth.log
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p1-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p1-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>blkid | grep VAR
+<div class="admonition note">
+<p class="admonition-title">Complément externe au cours, à vérifier</p>
+<p><code>cp -a /var/. /mnt/var/</code> conserve aussi les liens symboliques et les fichiers cachés.</p>
+</div>
+<h2 id="iii-montage-au-demarrage">III — Montage au démarrage<a class="headerlink" href="#iii-montage-au-demarrage" title="Permanent link">¶</a></h2>
+<p>Dernière ligne de <code>/etc/fstab</code> (appel par étiquette ; ligne proposée, à vérifier) :</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>LABEL=VAR  /var  ext4  defaults  0  2
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p1-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p1-5.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>resize2fs /dev/vgsystem/lvhome
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>The filesystem is already 9136128 (4k) blocks long. Nothing to do!
+<p>Tester <strong>avant</strong> de redémarrer :</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>systemctl<span class="w"> </span>isolate<span class="w"> </span>rescue.target
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>lsof<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>/var
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>umount<span class="w"> </span>/var
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>mount<span class="w"> </span>/var<span class="w">                         </span><span class="c1"># lit /etc/fstab</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>findmnt<span class="w"> </span>/var
 </span></code></pre></div>
-<h3 id="ii-migration-du-repertoire-var">II. Migration du répertoire /var<a class="headerlink" href="#ii-migration-du-repertoire-var" title="Permanent link">¶</a></h3>
-<p>Migrer le répertoire /var vers le volume logique var tout en préservant les données existantes.</p>
-<p>Conseils de mise en œuvre :</p>
-<ul>
-<li>Faites un snapshot de votre VM</li>
-</ul>
-<p>→  Ce snapshot permettra un retour arrière en cas d'erreur</p>
-<ul>
-<li>Vérifier l'utilisation de /var avant de copier les fichiers (lsof).</li>
-</ul>
-<p>La commande lsof (List Open Files) permet de dénombrer les fichiers en cours d'utilisation par des processus.</p>
-<p>En filtrant (grep) sur le répertoire /var, on dénombre plusieurs centaines de lignes</p>
-<ul>
-<li>Prendre toutes les précautions nécessaires pour éviter l’écriture dans l’arborescence de /var afin de pouvoir copier correctement les fichiers</li>
-</ul>
-<p>→  La méthode la plus simple pour stopper les nombreux processus utilisant des fichiers présents sous /var est de passer en mode rescue.</p>
-<p>Si un service tel systemd-journald utilise encore des fichiers, vous pouvez le stopper avec la commande adéquat</p>
-<ul>
-<li>Utiliser un montage temporaire pour pouvoir copier les données de l'ancien vers le nouveau volume</li>
-</ul>
-<p>La création d'un sous dossier dans /mnt est optionnelle La commande mount permet ensuite d’effectuer le montage temporaire</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p2-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>lsof | grep /var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-7.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-7.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-8.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-8.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>systemctl stop systemd-j*
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>lsof | grep /var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-9.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p2-9.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>mkdir /mnt/var
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>mount -t ext4 /dev/vgsystem/lvvar /mnt/var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p2-18.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p2-18.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>systemctl isolate rescue.target
-</span></code></pre></div>
-<p>La commande findmnt affiche bien l'utilisation de /mnt/var comme point de montage pour lvvar</p>
-<ul>
-<li>Copier les données en préservant les permissions</li>
-</ul>
-<p>Les options utiles de la commande cp ici sont : -p : préserver les permissions et groups et utilisateurs propriétaires des fichiers</p>
-<p>-r : la récursivité permet de copier tous les sous-dossiers et leurs contenus</p>
-<p>-v pour avoir un affichage verbeux.</p>
-<p>Une fois l'opération achevée on peut démonter le LV</p>
-<p>Une fois cela fait, on remonte le volume logique immédiatement sur /var</p>
-<p>Puis relancer la cible graphique pour verifier le bon fonctionnement du système.</p>
-<p>On s’assure que le LV est bien monté sur /var</p>
-<p>Il est possible de vérifier le bon fonctionnement par exemple avec les fichiers journaux dans /var/log</p>
-<h3 id="iii-automatisation-du-montage-au-demarrage-sur-la-station-avec-environnement-graphique">III. Automatisation du montage au démarrage : sur la station avec environnement graphique<a class="headerlink" href="#iii-automatisation-du-montage-au-demarrage-sur-la-station-avec-environnement-graphique" title="Permanent link">¶</a></h3>
-<p>Activer le montage automatique au démarrage du volume logique lvvar vers /var</p>
-<p>Editer le fichier /etc/fstab En dernière ligne, le LV est appelé par le LABEL apposé sur le file-system</p>
-<p>→ On repasse en mode rescue pour tester AVANT de redémarrer</p>
-<p>Ne pas oublier de stopper les éventuels process encore consommateurs de fichiers sur /var</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p3-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-p3-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>findmnt
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>/mnt/var /dev/mapper/vgsystem-lvvar ext4 rw,relatime
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-7.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-7.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>systemctl isolate graphical
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-8.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-8.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>/var /dev/mapper/vgsystem-lvvar ext4 rw,relatime
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-9.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-9.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>tail -n 4 /var/log/auth.log
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-11.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-11.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>systemctl isolate rescue.target
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-12.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-small-p3-12.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>systemctl stop systemd-j*
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>lsof | grep /var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-19.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-19.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>cp -rpv /var/* /mnt/var/.
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-20.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-20.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>umount /mnt/var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-21.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p3-21.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>mount -t ext4 /dev/vgsystem/lvvar /var
-</span></code></pre></div>
-<p>On défait le montage manuel qui avait été fait sur /var</p>
-<p>On relance le montage de /var, mais ce coup-ci sans options ni autre argument, ce qui implique la lecture des informations du fichier /etc/fstab</p>
-<p>Si tout cela fonctionne bien, on peut enfin redémarrer le système en guise de dernière vérification.</p>
-<p>En cas d’erreur, reprendre ces étapes, avec retour sur le snapshot préalablement pris si besoin.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p4-22.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p4-22.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>umount /var
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p4-23.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/875c895cdf2ad435/deb-detail-p4-23.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>mount /var
-</span></code></pre></div>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>Le montage masque le contenu précédent ; il ne le migre pas. Confirmer l’arrêt des écritures avant la copie, préserver les métadonnées nécessaires et conserver un retour arrière. Tester l’entrée fstab avec un montage réellement lu depuis ce fichier, puis contrôler findmnt avant de redémarrer.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-09-gestion-des-espaces-de-stockage-file-system/">cours optimisé</a>.</p>
-<h2 id="demarche-verifiable-complement-pedagogique">Démarche vérifiable — complément pédagogique<a class="headerlink" href="#demarche-verifiable-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>La commande source <code>cp -rpv /var/* /mnt/var/.</code> n’inclut pas les entrées cachées situées directement sous <code>/var</code> et ses options ne promettent pas de conserver toutes les métadonnées possibles. Après avoir arrêté les écritures et vérifié la destination montée, une copie GNU <code>cp -a /var/. /mnt/var/</code> est une variante à étudier pour préserver l’arborescence complète. Contrôler les droits, liens, ACL et attributs nécessaires aux services, puis comparer les contenus ; ne pas remplacer ces contrôles par le seul code retour d’une copie.</p>
-<p>Laisser les anciennes données disponibles pour le retour arrière jusqu’à validation. Le montage de <code>/var</code> et l’entrée persistante doivent viser le même système de fichiers, identifié par les valeurs effectivement relevées sur la VM.</p>
-<p>Référence externe : <a href="https://manpages.debian.org/trixie/coreutils/cp.1.en.html">cp(1)</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<p>Puis redémarrer. En cas d’erreur : revenir à l’instantané.</p>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>

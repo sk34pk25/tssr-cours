@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 03 — Démarrage d’une distribution Debian - TSSR · PAK</title>
+        <title>Correction expliquée — Module 03 — Démarrage et services - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-03-demarrage-dune-distribution-debian" class="md-skip">
+        <a href="#correction-expliquee-module-03-demarrage-et-services" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 03 — Démarrage d’une distribution Debian
+              Correction expliquée — Module 03 — Démarrage et services
             
           </span>
         </div>
@@ -22774,110 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#m03tp01-solution-demarrer-et-arreter-debian" class="md-nav__link">
+  <a href="#tp-1-cibles-systemd" class="md-nav__link">
     <span class="md-ellipsis">
       
-        M03TP01 - Solution - Démarrer et arrêter Debian
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="M03TP01 - Solution - Démarrer et arrêter Debian">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#demarrer-et-arreter-debian" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Démarrer et arrêter Debian
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#solution-identification-modification-de-la-cible-par-defaut-sur-la-station-avec-environnement-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Solution : Identification &amp; modification de la cible par défaut : sur la station avec environnement graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#m03tp02-solution-gerer-les-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        M03TP02 - Solution - Gérer les services
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="M03TP02 - Solution - Gérer les services">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#gerer-les-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Gérer les services
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#solution-gestion-des-services-sur-le-serveur-sans-environnement-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Solution : Gestion des services : sur le serveur sans environnement graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#i-gestion-du-service-sshd-connexions-ssh" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        I. Gestion du service SSHD (connexions SSH)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#ii-gestion-du-service-cron-planification-de-taches" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        II. Gestion du service CRON (planification de tâches)
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Clarifications et contrôles — complément pédagogique
+        TP 1 — Cibles systemd
       
     </span>
   </a>
@@ -22885,10 +22785,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#tp-2-services-ssh-et-cron" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        TP 2 — Services SSH et cron
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22924,7 +22835,7 @@
 
 
 
-<h1 id="corriges-commentes-module-03-demarrage-dune-distribution-debian">Corrigés commentés — Module 03 — Démarrage d’une distribution Debian<a class="headerlink" href="#corriges-commentes-module-03-demarrage-dune-distribution-debian" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-03-demarrage-et-services">Correction expliquée — Module 03 — Démarrage et services<a class="headerlink" href="#correction-expliquee-module-03-demarrage-et-services" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22969,134 +22880,49 @@ systemctl status cron.service</code></pre></details></figure><figure><a class="g
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="m03tp01-solution-demarrer-et-arreter-debian">M03TP01 - Solution - Démarrer et arrêter Debian<a class="headerlink" href="#m03tp01-solution-demarrer-et-arreter-debian" title="Permanent link">¶</a></h2>
-<p>Administration Debian GNU/Linux</p>
-<h3 id="demarrer-et-arreter-debian">Démarrer et arrêter Debian<a class="headerlink" href="#demarrer-et-arreter-debian" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>15 à 30 minutes</p>
-<h3 id="solution-identification-modification-de-la-cible-par-defaut-sur-la-station-avec-environnement-graphique">Solution : Identification &amp; modification de la cible par défaut : sur la station avec environnement graphique<a class="headerlink" href="#solution-identification-modification-de-la-cible-par-defaut-sur-la-station-avec-environnement-graphique" title="Permanent link">¶</a></h3>
-<ul>
-<li>Démarrer le système, ouvrez une session avec votre utilisateur</li>
-</ul>
-<p>Cliquez sur votre nom puis saisissez votre mot de passe</p>
-<ul>
-<li>Quelle est la cible systemd qui sera atteinte par défaut au démarrage de la machine ?</li>
-</ul>
-<p>→  Ouvrir une fenêtre de terminal puis saisir la commande attendue</p>
-<ul>
-<li>Dans le manuel de la commande systemd, rechercher le nom de la cible identifiée au point précédent. Lire le paragraphe correspondant et en déduire le nom de la cible permettant un démarrage normal SANS ENVIRONNEMENT GRAPHIQUE</li>
-</ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p1-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>systemctl get-default
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>graphical.target
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<h2 id="tp-1-cibles-systemd">TP 1 — Cibles systemd<a class="headerlink" href="#tp-1-cibles-systemd" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>systemctl<span class="w"> </span>get-default<span class="w">                  </span><span class="c1"># graphical.target</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>man<span class="w"> </span>systemd<span class="w">                            </span><span class="c1"># chercher /graphical.target</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>su<span class="w"> </span>-
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>systemctl<span class="w"> </span>set-default<span class="w"> </span>multi-user.target
 </span></code></pre></div>
-<p>Administration Debian GNU/Linux</p>
-<p>→  man systemd   puis recherche  /graphical.target . Le résultat de cette recherche nous permet de remarquer le choix entre graphical.target et multi-user.target</p>
-<ul>
-<li>Définir comme cible par défaut la cible trouvée au point précédent.</li>
-</ul>
-<p>Faire une élévation de droit puis saisir la commande systemctl avec ces paramètres</p>
-<ul>
-<li>Redémarrer le poste avec environnement graphique. A l’issue du redémarrage, l’environnement graphique a-t-il été chargé ? Est-ce normal ?</li>
-</ul>
-<p>Après redémarrage, le mode multi-user par défaut nous offre un mode console</p>
-<ul>
-<li>Exécuter la commande systemctl appropriée afin de charger l’environnement graphique.</li>
-</ul>
-<p>→  Ouvrir une session avec l'utilisateur root,  saisir la commande systemctl isolate graphical.target</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>su -
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>systemctl set-default multi-user.target
+<p>Après redémarrage : <strong>console, pas de bureau</strong>. C’est normal, <code>multi-user.target</code> est le mode sans graphique.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>systemctl<span class="w"> </span>isolate<span class="w"> </span>graphical.target<span class="w">     </span><span class="c1"># charge le bureau sans redémarrer</span>
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-4.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>systemctl isolate graphical.target
+<h2 id="tp-2-services-ssh-et-cron">TP 2 — Services SSH et cron<a class="headerlink" href="#tp-2-services-ssh-et-cron" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>systemctl<span class="w"> </span>status<span class="w"> </span>sshd<span class="w">                  </span><span class="c1"># unité /lib/systemd/system/ssh.service, binaire /usr/sbin/sshd</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>find<span class="w"> </span>/etc/<span class="w"> </span>-type<span class="w"> </span>f<span class="w"> </span>-name<span class="w"> </span><span class="s2">"*sshd*conf*"</span><span class="w"> </span><span class="m">2</span>&gt;/dev/null<span class="w">   </span><span class="c1"># /etc/ssh/sshd_config</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>systemctl<span class="w"> </span>list-units<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>cron
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>systemctl<span class="w"> </span>stop<span class="w"> </span>cron.service
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>systemctl<span class="w"> </span>status<span class="w"> </span>cron.service
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-5.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-p2-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-small-p2-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/ac79903da5e2dbe8/deb-small-p2-4.webp"></a></p>
-<h2 id="m03tp02-solution-gerer-les-services">M03TP02 - Solution - Gérer les services<a class="headerlink" href="#m03tp02-solution-gerer-les-services" title="Permanent link">¶</a></h2>
-<p>Administration Debian GNU/Linux</p>
-<h3 id="gerer-les-services">Gérer les services<a class="headerlink" href="#gerer-les-services" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>25 à 45 minutes</p>
-<h3 id="solution-gestion-des-services-sur-le-serveur-sans-environnement-graphique">Solution : Gestion des services : sur le serveur sans environnement graphique<a class="headerlink" href="#solution-gestion-des-services-sur-le-serveur-sans-environnement-graphique" title="Permanent link">¶</a></h3>
-<h3 id="i-gestion-du-service-sshd-connexions-ssh">I. Gestion du service SSHD (connexions SSH)<a class="headerlink" href="#i-gestion-du-service-sshd-connexions-ssh" title="Permanent link">¶</a></h3>
-<p>Trouver les fichiers relatifs au fonctionnement du service (nom et emplacement) :</p>
-<p>Ouvrir une session avec votre utilisateur standard</p>
-<ul>
-<li>Fichier de configuration systemd du service</li>
-<li>Démon ou fichier binaire du serveur ssh</li>
-</ul>
-<p>Conf systemd ligne 'Loaded'</p>
-<p>Binaire en ligne Process</p>
-<ul>
-<li>Fichier de configuration du serveur sshd find dans le dossier /etc qui contient les paramètres du système et de ses services</li>
-</ul>
-<p>type f car nous cherchons un fichier, pas un dossier *sshd*conf* cherche un fichier dont le nom contient à la fois le nom du service et le mot conf, habituel dans des fichiers de ce type.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-p1-1.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>systemctl status sshd
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a># Unité : /lib/systemd/system/ssh.service
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a># Binaire : /usr/sbin/sshd
+<p>Après redémarrage, cron est <strong>de nouveau actif</strong> : <code>stop</code> est temporaire.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>systemctl<span class="w"> </span>stop<span class="w"> </span>cron.service
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>systemctl<span class="w"> </span>disable<span class="w"> </span>cron.service<span class="w">         </span><span class="c1"># plus de lancement au démarrage</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>systemctl<span class="w"> </span><span class="nb">enable</span><span class="w"> </span>cron.service<span class="w">          </span><span class="c1"># retour à l'état par défaut</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>systemctl<span class="w"> </span>start<span class="w"> </span>cron
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>systemctl<span class="w"> </span>status<span class="w"> </span>cron
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p1-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p1-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p1-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p1-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>find /etc/ -type f -name "*sshd*conf*" 2&gt;/dev/null
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>/etc/ssh/sshd_config
-</span></code></pre></div>
-<p>Administration Debian GNU/Linux</p>
-<h3 id="ii-gestion-du-service-cron-planification-de-taches">II. Gestion du service CRON (planification de tâches)<a class="headerlink" href="#ii-gestion-du-service-cron-planification-de-taches" title="Permanent link">¶</a></h3>
-<ul>
-<li>Le service sera-t-il lancé automatiquement au démarrage de la machine ?</li>
-</ul>
-<p>Lister les services avec systemctl puis filtrer sur le mot cron.</p>
-<p>Le résultat montre un service activé</p>
-<ul>
-<li>Arrêter le service cron</li>
-</ul>
-<p>Arrêt du service avec la commande systemctl stop.</p>
-<p>Vérification du résultat avec systemctl status .</p>
-<ul>
-<li>Redémarrer le serveur. Le service cron est-il actif après redémarrage systemctl stop ne fait qu'arrêter un service temporairement. Le service est de nouveau actif après redémarrage du système</li>
-<li>Arrêter à nouveau le service manuellement</li>
-<li>Désactiver totalement le démarrage automatique du démon cron au démarrage du système</li>
-</ul>
-<p>Désactivation d'un service au prochain démarrage avec l'option disable de systemctl</p>
-<p>Restaurer les paramètres par défaut de démarrage du démon cron systemctl enable pour activer au démarrage, systemctl start pour démarrer manuellement le service sans devoir redémarrer le serveur.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-p2-1.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>systemctl enable cron.service
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>systemctl start cron
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>systemctl status cron
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>systemctl list-units | grep cron
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>systemctl stop cron.service
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>systemctl status cron.service
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>systemctl status cron.service
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-small-p2-6.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>systemctl disable cron.service
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-detail-p2-42.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/057a0c0c0b2745e7/deb-detail-p2-42.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>systemctl stop cron.service
-</span></code></pre></div>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>Comparer état actif et activation au démarrage. <code>stop</code> ne remplace pas <code>disable</code>, et <code>set-default</code> ne remplace pas <code>isolate</code>. Restaurer la cible et le service cron à l’état demandé après l’exercice.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-03-demarrage-d-une-distribution-debian/">cours optimisé</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>start</code> / <code>stop</code></td>
+<td>maintenant</td>
+</tr>
+<tr>
+<td><code>enable</code> / <code>disable</code></td>
+<td>aux prochains démarrages</td>
+</tr>
+</tbody>
+</table>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>

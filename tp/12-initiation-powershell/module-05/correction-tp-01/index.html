@@ -22,7 +22,7 @@
     
     
       
-        <title>Correction — Outils pour le scripting - TSSR · PAK</title>
+        <title>Correction expliquée — TP — Outils pour le scripting - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#correction-outils-pour-le-scripting" class="md-skip">
+        <a href="#correction-expliquee-tp-outils-pour-le-scripting" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Correction — Outils pour le scripting
+              Correction expliquée — TP — Outils pour le scripting
             
           </span>
         </div>
@@ -22774,10 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#outils-pour-le-scripting" class="md-nav__link">
+  <a href="#tester-un-service-sans-afficher-derreur" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Outils pour le scripting
+        Tester un service sans afficher d’erreur
       
     </span>
   </a>
@@ -22785,60 +22785,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#enonce" class="md-nav__link">
+  <a href="#sessions-distantes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Énoncé
+        Sessions distantes
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Énoncé">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#script-de-la-capture" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Script de la capture
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#script-de-la-capture_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Script de la capture
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#script-de-la-capture_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Script de la capture
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#controler-le-service-les-cibles-et-la-portee-des-erreurs" class="md-nav__link">
+  <a href="#eteindre-les-machines-qui-ne-sont-pas-controleurs-de-domaine" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Contrôler le service, les cibles et la portée des erreurs
+        Éteindre les machines qui ne sont pas contrôleurs de domaine
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preference-derreur-durable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Préférence d’erreur durable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22874,7 +22857,7 @@
 
 
 
-<h1 id="correction-outils-pour-le-scripting">Correction — Outils pour le scripting<a class="headerlink" href="#correction-outils-pour-le-scripting" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-tp-outils-pour-le-scripting">Correction expliquée — TP — Outils pour le scripting<a class="headerlink" href="#correction-expliquee-tp-outils-pour-le-scripting" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22981,100 +22964,44 @@ $ErrorActionPreference</code></pre>
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p>La solution fournie est reprise dans son ordre. Les valeurs observées concernent la maquette du document. Les valeurs d’accès du laboratoire sont indiquées comme « fourni par le formateur ». Les adresses de messagerie personnelles utilisent example.com.</p>
-<h2 id="outils-pour-le-scripting">Outils pour le scripting<a class="headerlink" href="#outils-pour-le-scripting" title="Permanent link">¶</a></h2>
-<p>TP du Module 05</p>
-<p>Avant de démarrer ce TP, il convient d’avoir suivi les vidéos du module 5 de ce cours.</p>
-<p>Durée estimée</p>
-<p>1 heure</p>
-<h2 id="enonce">Énoncé<a class="headerlink" href="#enonce" title="Permanent link">¶</a></h2>
-<p>Objectifs :</p>
-<ul>
-<li>Comprendre les fonctions, modules et la gestion des erreurs</li>
-</ul>
-<p>Consignes :</p>
-<p>Les manipulations sont à réaliser sur la machine CLI01</p>
-<ul>
-<li>Pour réaliser le TP, utilisez un IDE comme ISE ou Visual Studio Code.</li>
-</ul>
-<p>Réalisez un script permettant de tester la présence d’un service. Le nom du service sera variable. Dans le cas où le service n’est pas existant, aucun message ne sera affiché mais il sera consigné dans une variable. Un message sera affiché lorsque tous les services seront testés.</p>
-<p>Indiquez les lignes de commandes de votre script.</p>
-<h3 id="script-de-la-capture">Script de la capture<a class="headerlink" href="#script-de-la-capture" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>$service = read-host "Indiquez le service tester"
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>try {
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    get-service -name $service -erroraction stop -errorvariable erreur
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>}
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>catch {
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    write-host "Ce service n'existe pas"
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>}
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>finally{
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>$erreur
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>}
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<h2 id="tester-un-service-sans-afficher-derreur">Tester un service sans afficher d’erreur<a class="headerlink" href="#tester-un-service-sans-afficher-derreur" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">function</span> <span class="nb">Test-Service</span> <span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="k">param</span><span class="p">(</span><span class="nv">$Service</span><span class="p">)</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="k">try</span>   <span class="p">{</span> <span class="nb">Get-Service</span> <span class="n">-Name</span> <span class="nv">$Service</span> <span class="n">-ErrorAction</span> <span class="n">Stop</span> <span class="n">-ErrorVariable</span> <span class="n">erreur</span> <span class="p">}</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="k">catch</span> <span class="p">{</span> <span class="nb">Write-Host</span> <span class="s2">"Ce service n'existe pas"</span> <span class="p">}</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="k">finally</span> <span class="p">{</span> <span class="nv">$erreur</span> <span class="p">}</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nb">Test-Service</span> <span class="n">wsearch</span>
 </span></code></pre></div>
-<ul>
-<li>Transformez ce script en fonction ; le nom du service sera un paramètre.</li>
-<li>Ouvrez une session depuis votre machine client vers votre serveur CD01.</li>
-</ul>
-<p>Stocker votre session dans une variable</p>
-<ul>
-<li>Créer un script permettant de trouver les ordinateurs stockés dans l’AD, puis à condition que la machine ne soit pas un contrôleur de domaine, le script lancera l’extinction de la machine.</li>
-</ul>
-<p>Indiquez les commandes utilisées.</p>
-<h3 id="script-de-la-capture_1">Script de la capture<a class="headerlink" href="#script-de-la-capture_1" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>function service {
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>param ($service)
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>try {
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    get-service -name $service -erroraction stop -errorvariable erreur
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>}
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>catch {
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    write-host "Ce service n'existe pas"
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>}
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>finally{
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>}
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>}
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>service wsearch
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
-</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>Enter-PSSession -ComputerName CD01
-</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>$session = new-pssession -computername CD01
-</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>$session
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>
-</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>$computers = get-adcomputer -filter * -properties *
-</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>foreach ($i in $computers) {
-</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>if ($i.distinguishedname -notlike "*domain controllers*"){
-</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>    invoke-command -computer $i.dnshostname `
-</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>    -scriptblock{stop-computer -force}
-</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>}
-</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>}
+<p>L’erreur est conservée dans <code>$erreur</code> (<code>-ErrorVariable</code>).</p>
+<h2 id="sessions-distantes">Sessions distantes<a class="headerlink" href="#sessions-distantes" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">Enter-PSSession</span> <span class="n">-ComputerName</span> <span class="n">CD01</span>      <span class="c"># interactif ; Exit-PSSession</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nv">$session</span> <span class="p">=</span> <span class="nb">New-PSSession</span> <span class="n">-ComputerName</span> <span class="n">CD01</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nv">$session</span>
 </span></code></pre></div>
-<ul>
-<li>Transformez le script en fonction ; le nom de domaine sera indiqué en paramètre.</li>
-</ul>
-<p>Indiquez les commandes utilisées.</p>
-<ul>
-<li>Modifiez durablement le comportement de votre Ise pour que les erreurs des commandes soient stockées dans une variable. Puis modifiez le comportement de la console pour que les messages d’erreur ne soient pas affichés.</li>
-</ul>
-<h3 id="script-de-la-capture_2">Script de la capture<a class="headerlink" href="#script-de-la-capture_2" title="Permanent link">¶</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>function stop{
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>param($domain)
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>$computers = get-adcomputer -filter * -properties * `
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>-searchbase "cn=computers,dc=$domain,dc=lcl"
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>foreach ($i in $computers) {
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>if ($i.distinguishedname -notlike "*domain controllers*"){
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    invoke-command -computer $i.dnshostname `
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    -scriptblock{stop-computer -force}
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>}
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>}
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>}
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>stop ad01
-</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>
-</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>$ErrorActionPreference = "SilentlyContinue"
-</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>$ErrorActionPreference
+<h2 id="eteindre-les-machines-qui-ne-sont-pas-controleurs-de-domaine">Éteindre les machines qui ne sont pas contrôleurs de domaine<a class="headerlink" href="#eteindre-les-machines-qui-ne-sont-pas-controleurs-de-domaine" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">function</span> <span class="nb">Stop-DomainComputer</span> <span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="k">param</span><span class="p">(</span><span class="nv">$Domain</span><span class="p">)</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="nb">Get-ADComputer</span> <span class="n">-Filter</span> <span class="p">*</span> <span class="n">-SearchBase</span> <span class="s2">"CN=Computers,DC=$Domain,DC=lcl"</span> <span class="p">|</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>      <span class="k">ForEach</span><span class="n">-Object</span> <span class="p">{</span> <span class="nb">Invoke-Command</span> <span class="n">-ComputerName</span> <span class="nv">$_</span><span class="p">.</span><span class="n">DNSHostName</span> <span class="p">{</span> <span class="nb">Stop-Computer</span> <span class="n">-Force</span> <span class="p">}</span> <span class="p">}</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="p">}</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nb">Stop-DomainComputer</span> <span class="n">ad01</span>
 </span></code></pre></div>
-<h2 id="controler-le-service-les-cibles-et-la-portee-des-erreurs">Contrôler le service, les cibles et la portée des erreurs<a class="headerlink" href="#controler-le-service-les-cibles-et-la-portee-des-erreurs" title="Permanent link">¶</a></h2>
-<p>Tester la fonction avec un service présent et un nom absent. <code>-ErrorVariable erreur</code> renseigne <code>$erreur</code>. <code>-ErrorAction Stop</code> rend l’erreur interceptable dans <code>catch</code>. Le bloc <code>finally</code> du premier exemple affiche le contenu d’erreur. Le second exemple le laisse vide.</p>
-<p>Dans la capture, l’invite passe à <code>[CD01]</code> après <code>Enter-PSSession</code> et <code>$session</code> affiche l’état <code>Opened</code>. Ces observations sont propres à la maquette. Le test pédagogique consiste à lire le nom de la machine distante et à fermer les sessions créées une fois le travail terminé.</p>
-<p>La correction d’arrêt filtre les noms distinctifs contenant <code>domain controllers</code>. Le nom de l’OU peut varier. Pour vérifier la sélection, comparer la liste d’ordinateurs à celle obtenue avec <code>Get-ADDomainController</code> et contrôler séparément les machines autorisées avant l’action. Le code Original montre l’arrêt forcé demandé par l’exercice.</p>
-<p>L’affectation de <code>$ErrorActionPreference</code> s’applique à sa portée. Le profil de l’hôte permet de retrouver un réglage au prochain démarrage si cet effet persistant est demandé. Vérifier avec une nouvelle console et une commande de test. <a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_error_handling">Gestion des erreurs PowerShell</a>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Extinction réelle</p>
+<p>Maquette seulement. Tester d’abord avec <code>Stop-Computer -Force -WhatIf</code> dans le bloc.</p>
+</div>
+<p>Le conteneur <code>Computers</code> exclut les contrôleurs (rangés dans <code>Domain Controllers</code>).</p>
+<h2 id="preference-derreur-durable">Préférence d’erreur durable<a class="headerlink" href="#preference-derreur-durable" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nv">$ErrorActionPreference</span> <span class="p">=</span> <span class="s2">"SilentlyContinue"</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nv">$ErrorActionPreference</span>
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Complément externe au cours, à vérifier</p>
+<p>Pour que ce soit durable, écrire la ligne dans le profil (<code>$PROFILE</code>) d’ISE et de la console. Pour ranger les erreurs d’ISE dans une variable : <code>$PSDefaultParameterValues['*:ErrorVariable']='mesErreurs'</code>.</p>
+</div>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../tp-01-outils-pour-le-scripting/">Retour à l’énoncé</a></li>
 <li><a href="../../../../modules/12-initiation-powershell/module-05/">Cours du module</a></li>

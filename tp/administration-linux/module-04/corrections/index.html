@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 04 — Debian en mode maintenance - TSSR · PAK</title>
+        <title>Correction expliquée — Module 04 — Mode maintenance - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-04-debian-en-mode-maintenance" class="md-skip">
+        <a href="#correction-expliquee-module-04-mode-maintenance" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 04 — Debian en mode maintenance
+              Correction expliquée — Module 04 — Mode maintenance
             
           </span>
         </div>
@@ -22774,38 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#m04tp01-solution-debian-en-mode-maintenance" class="md-nav__link">
+  <a href="#i-serveur-sans-graphique-par-grub" class="md-nav__link">
     <span class="md-ellipsis">
       
-        M04TP01 - Solution - Debian en mode maintenance
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="M04TP01 - Solution - Debian en mode maintenance">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#debian-en-mode-maintenance" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Debian en mode maintenance
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Clarifications et contrôles — complément pédagogique
+        I — Serveur sans graphique, par GRUB
       
     </span>
   </a>
@@ -22813,10 +22785,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#ii-serveur-graphique-par-liso-rescue-mode" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        II — Serveur graphique, par l’ISO (Rescue mode)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22852,7 +22835,7 @@
 
 
 
-<h1 id="corriges-commentes-module-04-debian-en-mode-maintenance">Corrigés commentés — Module 04 — Debian en mode maintenance<a class="headerlink" href="#corriges-commentes-module-04-debian-en-mode-maintenance" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-04-mode-maintenance">Correction expliquée — Module 04 — Mode maintenance<a class="headerlink" href="#correction-expliquee-module-04-mode-maintenance" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22886,129 +22869,42 @@ root</code></pre></details></figure></section>
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="m04tp01-solution-debian-en-mode-maintenance">M04TP01 - Solution - Debian en mode maintenance<a class="headerlink" href="#m04tp01-solution-debian-en-mode-maintenance" title="Permanent link">¶</a></h2>
-<p>Administration Debian GNU-Linux</p>
-<h3 id="debian-en-mode-maintenance">Debian en mode maintenance<a class="headerlink" href="#debian-en-mode-maintenance" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>30 minutes à 1 heure</p>
-<p>I. Sur le serveur Debian sans environnement graphique</p>
-<p>Utiliser le menu GRUB pour démarrer le serveur en mode maintenance et sans avoir besoin de s’authentifier avec le mot de passe de root (voir support de cours)</p>
-<p>Sur le menu de démarrage Grub, appuyer sur la touche ‘e’</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p1-1.webp"></a></p>
-<p>Administration Debian GNU-Linux</p>
-<p>Chercher la ligne commencant par "linux" , à la fin de celle-ci remplacer 'quiet' par 'init=/bin/bash'</p>
-<p>Attention : clavier en qwerty US Appuyer sur F10 pour lancer le système</p>
-<p>Commenté [MC1]: Image dans le domaine public. Source : https://freesvg.org/golden-qwerty-keyboard-vector-image</p>
-<p>Mappage de touche au format qwerty US</p>
-<p>Une session root est ouverte sans besoin d'authentification</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p2-2.webp"></a></p>
-<p>Administration Debian GNU-Linux</p>
-<ul>
-<li>Activer l’écriture sur la partition racine.</li>
-</ul>
-<p>Saisir la commande " mount -o remount,rw / " Le message qui suit est une information, pas une erreur.</p>
-<ul>
-<li>Pouvez-vous créer un fichier dans l’espace personnel du compte root ?</li>
-</ul>
-<p>Une commande touch dans /root ne renvoi pas de message d'erreur, le ficher a bien été créée</p>
-<ul>
-<li>Pouvez-vous accéder au répertoire personnel de l’utilisateur créé à l’installation ?</li>
-</ul>
-<p>Impossible de se déplacer dans le dossier de l'utilisateur standard</p>
-<ul>
-<li>Est-ce normal ?</li>
-</ul>
-<p>Le dossier /home est vide. Le dossier /home a été place sur un autre Volume Logique que la partition racine.</p>
-<p>Seule cette dernière est directement accessible dans ce cas.</p>
-<p>→  Utiliser la commande sync pour s’assurer que toute modification apportée est effectivement écrite ;</p>
-<p>puis forcer l'extinction du serveur par les options de VMware Workstation</p>
-<p>II. Sur le serveur Debian avec environnement graphique</p>
-<p>Démarrer dans le "Rescue mode" (dans "Advanced options") à partir de l'ISO d'installation Debian* :</p>
-<p>Vérifiez dans les paramètres de la VM que l'image CD est bien sélectionnée et que la case "Connect at power on" est bien cochée</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p3-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p3-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>mount -o remount,rw /
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Laboratoire uniquement</p>
+<p>Ces méthodes donnent un shell root sans mot de passe. Faire un instantané avant.</p>
+</div>
+<h2 id="i-serveur-sans-graphique-par-grub">I — Serveur sans graphique, par GRUB<a class="headerlink" href="#i-serveur-sans-graphique-par-grub" title="Permanent link">¶</a></h2>
+<ol>
+<li>Menu GRUB : touche <strong>E</strong>.</li>
+<li>Ligne commençant par <code>linux</code> : remplacer <code>quiet</code> par <code>init=/bin/bash</code>. Clavier en <strong>QWERTY</strong>. <strong>F10</strong>.</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>mount<span class="w"> </span>-o<span class="w"> </span>remount,rw<span class="w"> </span>/<span class="w">        </span><span class="c1"># le message affiché est une information</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>touch<span class="w"> </span>/root/essai-ecriture
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>ls<span class="w"> </span>/root/
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>ls<span class="w"> </span>/home<span class="w">                     </span><span class="c1"># vide</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>sync
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>touch /root/essai-ecriture
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>ls /root/
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>essai-ecriture
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>cd /home/camille
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>bash: cd: /home/camille: No such file or directory
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-5.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>ls /home
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p3-6.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sync
-</span></code></pre></div>
-<p>Administration Debian GNU-Linux</p>
-<p>Mettre le focus dans la VM est cliquer sur "echap" au logo vmware. Si le menu grub s’affiche, saisir la sequence ‘ctrl+alt+ins’ avant de réappuyer sur ‘echap’</p>
-<p>Enfin valider le démarrage sur le CD-Rom</p>
-<p>→  Choisir 'Advanced options' puis Rescue mode''</p>
 <ul>
-<li>Sélectionner la langue, le nom (comme lors d'une installation)</li>
+<li>Écrire dans <code>/root</code> : ✅.</li>
+<li>Dossier de l’utilisateur : ❌ <code>/home</code> est sur un <strong>autre volume logique</strong>, non monté.</li>
+<li>Finir : <code>sync</code>, puis extinction forcée depuis VMware.</li>
 </ul>
-<p>→ →  Saisir la langue et la disposition du clavier</p>
-<p>Saisie du nom d'hôte. Remarquez la mention 'mode de récupération' en haut de l'écran</p>
-<ul>
-<li>Sélectionner le système de fichiers racine à monter</li>
-</ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p4-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p4-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p4-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p4-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-26.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-26.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-27.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-27.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-28.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-28.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-29.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-detail-p4-29.webp"></a></p>
-<p>Administration Debian GNU-Linux</p>
-<p>Ici il faut bien choisir le Volume Logique contenant le système de fichier racine. Remarquons l’importance des noms explicites pour les Groupes de Volumes &amp; Volumes Logiques.</p>
-<p>Choisir la première option pour avoir accès à notre système Debian installé Noter l’option “Reinstallation de Grub”, utile pour dépanner un système qui ne démarre pas</p>
-<p>Après validation d'un message informatif, un shell root s'ouvre sans authentification  Accédez au fichier /etc/passwd sur votre disque dur.</p>
-<p>Ouvrir le ficher avec VI</p>
-<ul>
-<li>Pouvez-vous le modifier ? (attention à ne rien casser !!)</li>
-</ul>
-<p>Se déplacer en fin de fichier [G], Passer en mode insertion avec une nouvelle ligne [o], Saisir du texte puis revenir en mode commande [echap],</p>
-<p>Enregistrer sans quitter (:w)</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-p5-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p5-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p5-4.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p5-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p5-5.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>vi /etc/passwd
+<h2 id="ii-serveur-graphique-par-liso-rescue-mode">II — Serveur graphique, par l’ISO (<em>Rescue mode</em>)<a class="headerlink" href="#ii-serveur-graphique-par-liso-rescue-mode" title="Permanent link">¶</a></h2>
+<ol>
+<li>ISO connectée au démarrage ; au logo VMware, <strong>Échap</strong> puis démarrer sur le CD.</li>
+<li><em>Advanced options → Rescue mode</em> ; langue, clavier, nom d’hôte.</li>
+<li>Choisir le volume logique <strong>racine</strong>, puis ouvrir un shell dessus (l’option de réinstallation de GRUB sert au dépannage).</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>vi<span class="w"> </span>/etc/passwd
 </span></code></pre></div>
-<p>Administration Debian GNU-Linux</p>
-<p>Un message nous informe de la bonne écriture dans le fichier</p>
-<p>Supprimer la ligne que vous venez d'écrire (et seulement celle-ci) (dd)</p>
-<p>Enregistrer et quitter (:wq)</p>
-<ul>
-<li>Avec quel utilisateur êtes-vous connecté ?</li>
-</ul>
-<p>La variable d'environnement USER nous renvoie la valeur 'root' également lisible simplement dans le prompt bash. NB : la commande ‘logname’ ne renvoie rien dans ce cas particulier</p>
-<ul>
-<li>Avez-vous indiqué un mot de passe ?</li>
-</ul>
-<p>Non, comme vue précédemment, un shell root s'ouvre sans authentication dans ce type de cas</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/6d3aef0054997f69/deb-small-p6-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>echo $USER
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>root
+<ol>
+<li>Dans <code>vi</code> : <strong>Maj+G</strong>, <code>o</code>, écrire une ligne, <strong>Échap</strong>, <code>:w</code> → écriture réussie. Supprimer <strong>uniquement cette ligne</strong> avec <code>dd</code>, puis <code>:wq</code>.</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$USER</span><span class="w">                   </span><span class="c1"># root</span>
 </span></code></pre></div>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>Le shell <code>init=/bin/bash</code> ne monte pas nécessairement le volume séparé de <code>/home</code>. Identifier les montages avant d’interpréter un répertoire vide. Utiliser un tiret ASCII dans <code>mount -o</code>. Le TP demande d’observer l’accès à passwd ; aucune modification arbitraire de ce fichier n’est nécessaire.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-04-debian-en-mode-maintenance/">cours optimisé</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<p>Utilisateur : <strong>root</strong>, sans mot de passe saisi (<code>logname</code> ne renvoie rien ici).</p>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>

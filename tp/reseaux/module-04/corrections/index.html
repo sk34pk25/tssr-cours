@@ -122,7 +122,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corrections-module-04-la-communication-dans-un-reseau" class="md-skip">
+        <a href="#correction-expliquee-tp-la-communication-dans-un-reseau" class="md-skip">
           Aller au contenu
         </a>
       
@@ -6124,10 +6124,65 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#reperes" class="md-nav__link">
+  <a href="#methode" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Repères
+        Méthode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-meme-segment-sans-routeur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A — Même segment, sans routeur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b-deux-reseaux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B — Deux réseaux
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-trois-reseaux-valeurs-du-corrige-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C — Trois réseaux (valeurs du corrigé source)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-routes-statiques-reseaux-13107" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D — Routes statiques (réseaux 13.107)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e-resumes-cidr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E — Résumés CIDR
       
     </span>
   </a>
@@ -22842,10 +22897,65 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#reperes" class="md-nav__link">
+  <a href="#methode" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Repères
+        Méthode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-meme-segment-sans-routeur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A — Même segment, sans routeur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b-deux-reseaux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B — Deux réseaux
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-trois-reseaux-valeurs-du-corrige-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C — Trois réseaux (valeurs du corrigé source)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-routes-statiques-reseaux-13107" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D — Routes statiques (réseaux 13.107)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e-resumes-cidr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E — Résumés CIDR
       
     </span>
   </a>
@@ -22957,7 +23067,7 @@
 
 
 
-<h1 id="corrections-module-04-la-communication-dans-un-reseau">Corrections — Module 04 — La communication dans un réseau<a class="headerlink" href="#corrections-module-04-la-communication-dans-un-reseau" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-tp-la-communication-dans-un-reseau">Correction expliquée — TP — La communication dans un réseau<a class="headerlink" href="#correction-expliquee-tp-la-communication-dans-un-reseau" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -23120,17 +23230,260 @@
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p>À ouvrir après une tentative. La correction intégrale est dans l’onglet <strong>Cours Original</strong>.</p>
-<h2 id="reperes">Repères<a class="headerlink" href="#reperes" title="Permanent link">¶</a></h2>
-<ul>
-<li>Partie A : A parle avec B, C et F. B avec A, C et D. C avec A, B et E. D seulement avec B, E seulement avec C, F seulement avec A. Chacun répond dans son propre masque.</li>
-<li>Partie B : B est isolé. A parle directement avec C et passe par le routeur vers D. E parle directement avec D.</li>
-<li>Partie C : A, B, C et D ne parlent qu’à eux-mêmes. E atteint D directement et passe par la passerelle vers B et F. F passe par la passerelle vers B.</li>
-<li>Partie D : les routes suivent les adresses <strong>13.107</strong> du schéma, pas le 131.107 de la phrase d’introduction.</li>
-<li>Partie E : <code>212.56.132.0/22</code>, <code>212.56.144.0/21</code>, <code>212.1.0.0/16</code>, puis <code>0.0.0.0/1</code>, <code>128.0.0.0/2</code> et <code>192.0.0.0/3</code>. Le /16 imprimé couvre plus que les 64 réseaux listés. La fiche conserve ce préfixe.</li>
-</ul>
+<p>À ouvrir après une tentative. La transcription du corrigé reste dans <strong>Cours Original</strong>.</p>
+<h2 id="methode">Méthode<a class="headerlink" href="#methode" title="Permanent link">¶</a></h2>
+<ol>
+<li>Appliquer le masque de <strong>l’émetteur</strong> : la destination est-elle dans son réseau ?</li>
+<li>Oui : envoi direct. Non : passerelle, qui doit être joignable et connaître le chemin.</li>
+<li>Pour dialoguer, la réponse doit aussi arriver.</li>
+</ol>
+<p><strong>V</strong> direct · <strong>P</strong> par le routeur · <strong>F</strong> impossible.</p>
+<h2 id="a-meme-segment-sans-routeur">A — Même segment, sans routeur<a class="headerlink" href="#a-meme-segment-sans-routeur" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Poste</th>
+<th>Dialogue avec</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>B, C, F</td>
+</tr>
+<tr>
+<td>B</td>
+<td>A, C, D</td>
+</tr>
+<tr>
+<td>C</td>
+<td>A, B, E</td>
+</tr>
+<tr>
+<td>D</td>
+<td>B</td>
+</tr>
+<tr>
+<td>E</td>
+<td>C</td>
+</tr>
+<tr>
+<td>F</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+<h2 id="b-deux-reseaux">B — Deux réseaux<a class="headerlink" href="#b-deux-reseaux" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>De \ vers</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>V</td>
+<td>F</td>
+<td>V</td>
+<td>P</td>
+<td>F</td>
+</tr>
+<tr>
+<td>B</td>
+<td>F</td>
+<td>V</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>C</td>
+<td>P</td>
+<td>F</td>
+<td>V</td>
+<td>P</td>
+<td>F</td>
+</tr>
+<tr>
+<td>D</td>
+<td>P</td>
+<td>F</td>
+<td>P</td>
+<td>V</td>
+<td>F</td>
+</tr>
+<tr>
+<td>E</td>
+<td>P</td>
+<td>F</td>
+<td>P</td>
+<td>V</td>
+<td>V</td>
+</tr>
+</tbody>
+</table>
+<p>B est isolé : sa passerelle <code>10.0.0.254</code> n’est pas dans son réseau <code>192.0.0.0/8</code>.</p>
+<h2 id="c-trois-reseaux-valeurs-du-corrige-source">C — Trois réseaux (valeurs du corrigé source)<a class="headerlink" href="#c-trois-reseaux-valeurs-du-corrige-source" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>De \ vers</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>V</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>B</td>
+<td>F</td>
+<td>V</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>C</td>
+<td>F</td>
+<td>F</td>
+<td>V</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>D</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>V</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>E</td>
+<td>F</td>
+<td>P</td>
+<td>F</td>
+<td>V</td>
+<td>V</td>
+<td>P</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>P</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>V</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Écart possible — proposé, à vérifier</p>
+<p>Avec les adresses imprimées (C <code>172.20.1.4/16</code>, D <code>172.20.1.123/24</code>, E <code>172.20.0.7/16</code>, sur le même réseau), un calcul externe au cours donne aussi <strong>V</strong> pour C→D, C→E, D→C et E→C. Vérifier sur le schéma et avec le formateur.</p>
+</div>
+<h2 id="d-routes-statiques-reseaux-13107">D — Routes statiques (réseaux <code>13.107</code>)<a class="headerlink" href="#d-routes-statiques-reseaux-13107" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Routeur</th>
+<th>Routes ajoutées (préfixe → routeur)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>32.0/19, 64.0/18, 128.0/17 → R2</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>0.0/20 → R1 · 64.0/18, 128.0/17 → R3</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>0.0/19 → R2 · 96.0/19, 128.0/17 → R4</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>0.0/18 → R3 · 128.0/17 → R5</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>0.0/18, 64.0/19 → R4 · 160.0/19, 192.0/18 → R6</td>
+</tr>
+<tr>
+<td>R6</td>
+<td>0.0/17 → R5 · 192.0/18 → R7</td>
+</tr>
+<tr>
+<td>R7</td>
+<td>0.0/17, 128.0/19 → R6 · 224.0/19 → R8</td>
+</tr>
+<tr>
+<td>R8</td>
+<td>0.0/17, 128.0/18 → R7</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque préfixe s’écrit en entier avec <code>13.107.</code> devant. La phrase d’introduction de l’énoncé écrit <code>131.107</code>, le schéma <code>13.107</code>.</p>
+<h2 id="e-resumes-cidr">E — Résumés CIDR<a class="headerlink" href="#e-resumes-cidr" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Demande</th>
+<th>Résumé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>212.56.132.0 à 135.0</td>
+<td><code>212.56.132.0/22</code></td>
+</tr>
+<tr>
+<td>212.56.146.0 à 149.0</td>
+<td><code>212.56.144.0/21</code></td>
+</tr>
+<tr>
+<td>212.1.96.0 à 159.0</td>
+<td><code>212.1.0.0/16</code> (couvre plus que les 64 réseaux)</td>
+</tr>
+<tr>
+<td>Toute la classe A</td>
+<td><code>0.0.0.0/1</code></td>
+</tr>
+<tr>
+<td>Toute la classe B</td>
+<td><code>128.0.0.0/2</code></td>
+</tr>
+<tr>
+<td>Toute la classe C</td>
+<td><code>192.0.0.0/3</code></td>
+</tr>
+</tbody>
+</table>
 <p>Le TP Packet Tracer n’a pas de correction PDF.</p>
-<p><a href="../enonces/">Énoncé</a></p>
+<p><a href="../enonces/">Énoncé</a> · <a href="../../../../modules/01-bases-reseaux/module-04-la-communication-dans-un-reseau/">Cours du module</a></p>
 </div>
 </div>
 </div>

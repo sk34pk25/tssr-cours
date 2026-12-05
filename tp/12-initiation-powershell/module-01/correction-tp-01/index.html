@@ -22,7 +22,7 @@
     
     
       
-        <title>Correction — Premières commandes - TSSR · PAK</title>
+        <title>Correction expliquée — TP — Premières commandes - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#correction-premieres-commandes" class="md-skip">
+        <a href="#correction-expliquee-tp-premieres-commandes" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Correction — Premières commandes
+              Correction expliquée — TP — Premières commandes
             
           </span>
         </div>
@@ -22774,10 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#premieres-commandes" class="md-nav__link">
+  <a href="#decouvrir" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Premières commandes
+        Découvrir
       
     </span>
   </a>
@@ -22785,10 +22785,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#enonce" class="md-nav__link">
+  <a href="#aide" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Énoncé
+        Aide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modules
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#profil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Profil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22824,7 +22857,7 @@
 
 
 
-<h1 id="correction-premieres-commandes">Correction — Premières commandes<a class="headerlink" href="#correction-premieres-commandes" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-tp-premieres-commandes">Correction expliquée — TP — Premières commandes<a class="headerlink" href="#correction-expliquee-tp-premieres-commandes" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22990,223 +23023,47 @@ o Modifiez votre prompt pour afficher l’heure ainsi que la</code></pre>
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p>La solution fournie est reprise dans son ordre. Les valeurs observées concernent la maquette du document. Les valeurs d’accès du laboratoire sont indiquées comme « fourni par le formateur ». Les adresses de messagerie personnelles utilisent example.com.</p>
-<h2 id="premieres-commandes">Premières commandes<a class="headerlink" href="#premieres-commandes" title="Permanent link">¶</a></h2>
-<p>TP du Module 01</p>
-<p>Avant de démarrer ce TP, il convient d’avoir suivi les vidéos du module 1 de ce cours.</p>
-<p>Durée estimée</p>
-<p>2 heures</p>
-<h2 id="enonce">Énoncé<a class="headerlink" href="#enonce" title="Permanent link">¶</a></h2>
-<p>Objectifs :</p>
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<p>Maquette : <code>CLI01</code> et <code>CD01</code> (identifiants fournis par le formateur). Les nombres dépendent de la machine.</p>
+<h2 id="decouvrir">Découvrir<a class="headerlink" href="#decouvrir" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">Get-Command</span> <span class="p">|</span> <span class="nb">Measure-Object</span>            <span class="c"># support : 2855 (Windows PowerShell) ; Core : 2825 admin, 2796 user</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">Get-Verb</span> <span class="p">|</span> <span class="nb">Measure-Object</span>               <span class="c"># 98 et 100 ; verbes classés par groupe</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">Get-Command</span> <span class="n">-Verb</span> <span class="n">New</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">Get-Command</span> <span class="n">-Noun</span> <span class="p">*</span><span class="n">User</span><span class="p">*</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nb">Get-Command</span> <span class="n">-Noun</span> <span class="p">*</span><span class="n">LocalUser</span><span class="p">*</span>           <span class="c"># New-LocalUser crée un compte local</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nb">Get-LocalUser</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">-First</span> <span class="n">5</span>  <span class="c"># sur CD01 puis CLI01</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nb">Set-LocalUser</span> <span class="n">-Name</span> <span class="s2">"AxelRios"</span> <span class="n">-Description</span> <span class="s2">"Operateur"</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nb">Get-LocalUser</span> <span class="n">-Name</span> <span class="s2">"AxelRios"</span>
+</span></code></pre></div>
+<h2 id="aide">Aide<a class="headerlink" href="#aide" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">Get-Help</span> <span class="nb">Get-Service</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">Get-Help</span> <span class="nb">Get-Service</span> <span class="n">-ShowWindow</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nb">Get-Help</span> <span class="nb">Get-Service</span> <span class="n">-Full</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nb">Get-Help</span> <span class="nb">Get-LocalGroupMember</span> <span class="n">-Online</span>   <span class="c"># aide à jour, avec exemples</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nb">Update-Help</span> <span class="n">-SourcePath</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Depot</span><span class="p">\</span><span class="n">CLI01</span><span class="p">\</span> <span class="n">-UICulture</span> <span class="n">en-US</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="nb">Update-Help</span> <span class="n">-SourcePath</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Depot</span><span class="p">\</span><span class="n">CLI01</span><span class="p">\</span> <span class="n">-UICulture</span> <span class="n">fr-FR</span>
+</span></code></pre></div>
+<p>Certains modules n’ont pas d’aide ; très peu sont traduits en français.</p>
+<h2 id="modules">Modules<a class="headerlink" href="#modules" title="Permanent link">¶</a></h2>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">Get-Module</span>                              <span class="c"># chargés</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">Get-Module</span> <span class="n">-ListAvailable</span> <span class="p">|</span> <span class="nb">Measure-Object</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">Get-Command</span> <span class="nb">Get-LocalUser</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">Module</span>   <span class="c"># Microsoft.PowerShell.LocalAccounts</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nv">$env:PSModulePath</span>                       <span class="c"># emplacements (voir about_Modules)</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nb">Import-Module</span> <span class="n">AWSPowerShell</span>             <span class="c"># après copie depuis \\CD01\Partage\Modules</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nb">Get-Command</span> <span class="n">-Module</span> <span class="n">AWSPowerShell</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">-First</span> <span class="n">3</span>
+</span></code></pre></div>
+<h2 id="profil">Profil<a class="headerlink" href="#profil" title="Permanent link">¶</a></h2>
+<p>Éditer <code>Microsoft.PowerShell_profile.ps1</code> (<code>notepad $PROFILE</code>) dans chaque console ; y mettre <code>Get-Help Get-Help</code>. Bonus : invite avec heure et dossier, d’après <code>Prompt.ps1</code>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Écarts de la source — proposés, à vérifier</p>
 <ul>
-<li>Lancer des commandes PowerShell données</li>
-<li>Analyser les différences de résultats d’exécution entre différents environnements</li>
+<li>Le support répond <code>Get-Command -Noun *localuser*</code> à « créer un utilisateur » : la commande de création est <code>New-LocalUser</code>.</li>
+<li>Il écrit <code>Get-LocalGroupMember -Online</code> et <code>AWSPowserShell</code> (fautes).</li>
+<li>Pour compter les modules disponibles il utilise <code>Get-Module | measure</code>, qui compte les modules chargés.</li>
+<li>Erreur d’importation : le support ne donne pas la commande ; probablement la stratégie d’exécution (<code>Set-ExecutionPolicy RemoteSigned</code>).</li>
 </ul>
-<p>Prérequis :</p>
-<ul>
-<li>Récupérer la maquette fournie par le formateur</li>
-<li>Avoir une connexion internet</li>
-</ul>
-<p>Consignes :</p>
-<ul>
-<li>Décompresser la maquette fournie par le formateur</li>
-<li>Intégrer les machines virtuelles dans VMware Workstation</li>
-<li>Démarrer les machines virtuelles suivantes :</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>o CLI01
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>o CD01
-</span></code></pre></div>
-<ul>
-<li>S’y connecter :</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>o identifiant : Administrator@ad01.lcl
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>o mot de passe : fourni par le formateur
-</span></code></pre></div>
-<p>Depuis la machine CLI01 :</p>
-<ul>
-<li>Lancez la console PowerShell en mode administrateur et découvrez l'interface utilisateur.</li>
-<li>Exécutez la commande Get-Command | Measure. Indiquez le nombre de commandes renvoyées par la propriété Count</li>
-</ul>
-<p>2855</p>
-<ul>
-<li>Lancez la console PowerShell Core en mode administrateur et découvrez l'interface</li>
-</ul>
-<p>utilisateur.</p>
-<ul>
-<li>Exécutez la commande Get-Command | Measure. Indiquez le nombre de commandes renvoyées par la propriété Count.</li>
-</ul>
-<p>Admin 2825 / user 2796</p>
-<ul>
-<li>Affichez la liste des verbes disponibles dans chaque console PowerShell. Que remarquez-vous ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Get-Verb (| measure)
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>PS = 98
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>PSCore = 100
-</span></code></pre></div>
-<p>On remarque les verbes sont classés par groupe.</p>
-<ul>
-<li>Listez les commandes utilisant le verbe New. Quelle commande avez-vous utilisée ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Get-Command -Verb New
-</span></code></pre></div>
-<ul>
-<li>Listez les commandes contenant user dans le nom. Quelle commande avez-vous utilisée ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Get-Command -Noun *User*
-</span></code></pre></div>
-<ul>
-<li>Indiquez la commande permettant de créer un nouvel utilisateur local.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Get-command -Noun *localuser*
-</span></code></pre></div>
-<ul>
-<li>Listez les cinq premiers utilisateurs locaux de chaque machine virtuelle.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>o Utilisateurs de CD01
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>Get-LocalUser | select -first 5
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>o  Utilisateurs de CLI01
-</span></code></pre></div>
-<p>Get-LocalUser | select -first 5</p>
-<p>Bonus</p>
-<ul>
-<li>Modifiez la description d’un utilisateur local sur « SRV01 » et « CLI01 ». Quelles commandes avez-vous utilisées ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Set-LocalUser -Name "AxelRios" -Description "Operateur"
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>Get-LocalUser -Name "AxelRios"
-</span></code></pre></div>
-<p>Depuis la machine CLI01</p>
-<ul>
-<li>Affichez l’aide de la commande permettant de lister tous les services du système.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Get-Help Get-Service
-</span></code></pre></div>
-<ul>
-<li>Affichez l’aide dans une nouvelle fenêtre. Indiquez la commande utilisée.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Get-Help Get-Service -showwindow
-</span></code></pre></div>
-<ul>
-<li>Affichez la totalité de l’aide disponible. Quelle commande avez-vous utilisée ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Get-Help Get-Service -full
-</span></code></pre></div>
-<ul>
-<li>Affichez l’aide en ligne de la commande permettant de lister les membres d’un groupe d’utilisateurs locaux. Quelle commande avez-vous utilisée, quels sont les avantages de l’aide en ligne ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Get-Help Get-LocalGroup – Online
-</span></code></pre></div>
-<p>Afficher les membres d'un groupe</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Get-LocalGroupMember -Online
-</span></code></pre></div>
-<ul>
-<li>Mettez à jour les fichiers d’aide de votre console PowerShell.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>o Vous allez effectuer la mise à jour de toutes vos commandes à
-</span></code></pre></div>
-<p>partir d’un dépôt local situé sur « CD01 ».</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>o Voici
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>le
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>chemin
-</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>«
-</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>UNC
-</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>»
-</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>du
-</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>dépôt
-</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>:
-</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>\\CD01\Partage\Depot\CLI01
-</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a>o Indiquez vos remarques
-</span><span id="__span-14-12"><a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a>Update-Help -Sourcepath \\CD01\Partage\Depot\CLI01\ -UICulture EN-US
-</span></code></pre></div>
-<p>On remarque que certains modules n’ont pas de fichier d’aide disponible.</p>
-<ul>
-<li>Effectuez la même action mais en sélectionnant le langage « fr-FR ». Indiquez vos remarques.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>Update-Help -Sourcepath \\CD01\Partage\Depot\CLI01\ -UICulture fr-FR
-</span></code></pre></div>
-<p>On remarque que très peu de modules disposent de fichiers d’aide traduits.</p>
-<p>Depuis la machine CLI01</p>
-<ul>
-<li>Affichez les modules actuellement chargés par la console PowerShell.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Get-Module ou Get-module -all
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>o Combien de modules sont actuellement disponibles ?
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>Get-Module | measure
-</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>o De quel module la commande Get-LocalUser est-elle issue ?
-</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>get-command get-localuser
-</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>get-command get-localuser | ft wrap
-</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>get-command get-localuser | select module
-</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>&gt;&gt; Microsoft.PowerShell.LocalAccounts
-</span></code></pre></div>
-<ul>
-<li>Affichez les emplacements disponibles pour déposer les fichiers contenant les modules. Quelle commande avez-vous utilisée ?</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>Get-Help about_modules -showwindow
-</span></code></pre></div>
-<p>On cherche "Path"</p>
-<h1 id="variable-denvironnement">variable d'environnement :<a class="headerlink" href="#variable-denvironnement" title="Permanent link">¶</a></h1>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>$env:PSModulePath
-</span></code></pre></div>
-<p>C:\Users\Administrator\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Mod ules</p>
-<ul>
-<li>Installer le module AWSPowerShell. L’archive est disponible sur le partage \CD01\Partage\Modules</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>o Quelles commandes avez-vous utilisées ?
-</span></code></pre></div>
-<ul>
-<li>Vous allez obtenir un message d’erreur à l’importation du module</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>o Quelle
-</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>commande
-</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>allez-vous
-</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>exécuter
-</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>pour
-</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>permettre
-</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>l’importation du module ?
-</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>Import-Module AWSPowserShell
-</span><span id="__span-20-9"><a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a>o Indiquez trois commandes disponibles dans le module
-</span></code></pre></div>
-<p>AwsPowerShell</p>
-<ul>
-<li>Mettez en place un profil personnel sur chaque console PowerShell.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>o Vous pouvez modifier la coloration ainsi que la police.
-</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>o Affichez l’aide de la commande Get-Help à chaque ouverture
-</span></code></pre></div>
-<p>de la console PowerShell.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>o Quel fichier avez-vous édité ?
-</span></code></pre></div>
-<p>Microsoft.PowerShell_profile.ps1</p>
-<p>Bonus</p>
-<ul>
-<li>Modifiez le prompt de votre console PowerShell.</li>
-</ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>o En
-</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>vous
-</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>basant
-</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>sur
-</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>le
-</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>fichier
-</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a>\\CD01\Partage\Aplication\Prompt.ps1
-</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a>o Modifiez votre prompt pour afficher l’heure ainsi que la
-</span></code></pre></div>
-<p>localisation actuelle du prompt dans le système de fichier.</p>
-<p>Vous pouvez également afficher une bannière avec le nom de l’utilisateur actuel.</p>
-<h2 id="solution">Solution<a class="headerlink" href="#solution" title="Permanent link">¶</a></h2>
-<p>Une solution est proposée pour ce TP sous la forme d'un PDF commenté, disponible dans les ressources à télécharger.</p>
-<h2 id="controler-les-reponses-et-les-differences-de-version">Contrôler les réponses et les différences de version<a class="headerlink" href="#controler-les-reponses-et-les-differences-de-version" title="Permanent link">¶</a></h2>
-<p>La correction compare les commandes et verbes disponibles dans les consoles du TP. Relevez aussi <code>$PSVersionTable</code> et <code>Get-Module</code> pour expliquer les différences. Les quantités imprimées dans le PDF restent des observations de ses machines.</p>
-<p>L’énoncé demande l’aide sur les <strong>membres</strong> d’un groupe. Le document donne <code>Get-Help Get-LocalGroup -Online</code> et <code>Get-LocalGroupMember -Online</code>. La commande d’aide qui correspond au besoin est <code>Get-Help Get-LocalGroupMember -Online</code>. Pour la mise à jour, le paramètre documenté est <code>-SourcePath</code>. Vérifiez l’existence du chemin et la culture des fichiers d’aide avant d’interpréter le résultat. <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/update-help?view=powershell-7.2">Référence Microsoft de Update-Help</a>.</p>
-<p>La copie d’AWSPowerShell fait partie de la maquette. <code>AWSPowserShell</code> dans le corrigé est une faute de frappe. <code>Get-Module -ListAvailable -Name AWSPowerShell</code> aide à distinguer un problème de nom d’un module absent. Relever aussi <code>$PROFILE</code> dans chaque console. La démonstration du profil montre l’affichage du nom et de l’heure et un prompt personnalisé.</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="nb">Get-Module</span> <span class="n">-ListAvailable</span> <span class="n">-Name</span> <span class="n">AWSPowerShell</span>
-</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="nb">Get-Command</span> <span class="n">-Module</span> <span class="n">AWSPowerShell</span> <span class="n">-CommandType</span> <span class="n">Cmdlet</span> <span class="p">|</span> <span class="nb">Select-Object</span> <span class="n">-First</span> <span class="n">3</span>
-</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a><span class="nv">$PROFILE</span>
-</span><span id="__span-24-4"><a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a><span class="nb">Test-Path</span> <span class="n">-LiteralPath</span> <span class="nv">$PROFILE</span>
-</span></code></pre></div>
-<p>Pour le bonus, voici un exemple pédagogique externe de prompt qui affiche l’heure et le dossier courant.</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="k">function</span> <span class="n">prompt</span> <span class="p">{</span>
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>    <span class="s1">'[{0:HH:mm:ss}] {1} &gt; '</span> <span class="o">-f</span> <span class="p">(</span><span class="nb">Get-Date</span><span class="p">),</span> <span class="p">(</span><span class="nb">Get-Location</span><span class="p">)</span>
-</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a><span class="p">}</span>
-</span></code></pre></div>
+</div>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../tp-01-premieres-commandes/">Retour à l’énoncé</a></li>
 <li><a href="../../../../modules/12-initiation-powershell/module-01/">Cours du module</a></li>

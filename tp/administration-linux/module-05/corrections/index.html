@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 05 — Gestion du réseau - TSSR · PAK</title>
+        <title>Correction expliquée — Module 05 — Configuration réseau - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-05-gestion-du-reseau" class="md-skip">
+        <a href="#correction-expliquee-module-05-configuration-reseau" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 05 — Gestion du réseau
+              Correction expliquée — Module 05 — Configuration réseau
             
           </span>
         </div>
@@ -22774,22 +22774,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#m05tp01-solution-gestion-de-la-configuration-reseau-dun-poste" class="md-nav__link">
+  <a href="#i-serveur-sans-graphique-root" class="md-nav__link">
     <span class="md-ellipsis">
       
-        M05TP01 - Solution - Gestion de la configuration réseau dun poste
+        I — Serveur sans graphique (root)
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="M05TP01 - Solution - Gestion de la configuration réseau dun poste">
+    <nav class="md-nav" aria-label="I — Serveur sans graphique (root)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#gerer-la-configuration-reseau-dun-poste" class="md-nav__link">
+  <a href="#nom-de-machine-deb-prenom-01" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Gérer la configuration réseau d’un poste
+        Nom de machine deb-&lt;prénom&gt;-01
       
     </span>
   </a>
@@ -22797,21 +22797,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#i-configurer-une-adresse-ip-statique-sur-le-serveur-sans-environnement-graphique" class="md-nav__link">
+  <a href="#seconde-carte-host-only" class="md-nav__link">
     <span class="md-ellipsis">
       
-        I. Configurer une adresse IP statique sur le serveur sans environnement graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#ii-configurer-une-adresse-ip-statique-sur-la-machine-avec-environnement-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        II. Configurer une adresse IP statique sur la machine avec environnement graphique
+        Seconde carte (Host-only)
       
     </span>
   </a>
@@ -22824,10 +22813,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
+  <a href="#ii-machine-graphique" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Clarifications et contrôles — complément pédagogique
+        II — Machine graphique
       
     </span>
   </a>
@@ -22835,10 +22824,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#liens" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        Liens
       
     </span>
   </a>
@@ -22874,7 +22863,7 @@
 
 
 
-<h1 id="corriges-commentes-module-05-gestion-du-reseau">Corrigés commentés — Module 05 — Gestion du réseau<a class="headerlink" href="#corriges-commentes-module-05-gestion-du-reseau" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-05-configuration-reseau">Correction expliquée — Module 05 — Configuration réseau<a class="headerlink" href="#correction-expliquee-module-05-configuration-reseau" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22936,181 +22925,55 @@ Domaines de recherche (noms de formation neutralisés) : laboratoire.example, fo
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="m05tp01-solution-gestion-de-la-configuration-reseau-dun-poste">M05TP01 - Solution - Gestion de la configuration réseau dun poste<a class="headerlink" href="#m05tp01-solution-gestion-de-la-configuration-reseau-dun-poste" title="Permanent link">¶</a></h2>
-<h3 id="gerer-la-configuration-reseau-dun-poste">Gérer la configuration réseau d’un poste<a class="headerlink" href="#gerer-la-configuration-reseau-dun-poste" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>2 à 3 heures</p>
-<h3 id="i-configurer-une-adresse-ip-statique-sur-le-serveur-sans-environnement-graphique">I. Configurer une adresse IP statique sur le serveur sans environnement graphique<a class="headerlink" href="#i-configurer-une-adresse-ip-statique-sur-le-serveur-sans-environnement-graphique" title="Permanent link">¶</a></h3>
-<p>Configurer la 1ere carte réseau détectée (ens33) avec l'adressage suivant :</p>
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<p>Exemple du support : salle <code>X=49</code>, stagiaire <code>Y=222</code>. Adapter à son poste (<code>ipconfig</code> sur l’hôte).</p>
+<h2 id="i-serveur-sans-graphique-root">I — Serveur sans graphique (root)<a class="headerlink" href="#i-serveur-sans-graphique-root" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"set nocompatible"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.vimrc
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>vi<span class="w"> </span>/etc/network/interfaces
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>auto ens33
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>iface ens33 inet static
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    address 10.49.222.1
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    netmask 255.255.0.0
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    gateway 10.49.255.254
+</span></code></pre></div>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>systemctl<span class="w"> </span>stop<span class="w"> </span>networking<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>systemctl<span class="w"> </span>start<span class="w"> </span>networking
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>systemctl<span class="w"> </span>status<span class="w"> </span>networking
+</span></code></pre></div>
+<p><code>/etc/resolv.conf</code> : une seule ligne <code>search</code>, une ligne <code>nameserver</code> par serveur.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>search laboratoire.example formation.example
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>nameserver 10.0.0.3
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>nameserver 10.100.0.3
+</span></code></pre></div>
+<p><strong>Vérifier :</strong> <code>ping -c 2 dc44-far</code>, <code>ping -c 2 dc35-cdb1</code>, <code>ping -c 2 repos</code> (0 % de perte dans le support).</p>
+<h3 id="nom-de-machine-deb-prenom-01">Nom de machine <code>deb-&lt;prénom&gt;-01</code><a class="headerlink" href="#nom-de-machine-deb-prenom-01" title="Permanent link">¶</a></h3>
 <ul>
-<li>Adresse IP : 10.X.Y.1/16</li>
-<li>Avec le second octet X=n° de réseau.</li>
-<li>Pour récupérer votre réseau de salle, depuis le poste Windows hôte, ouvrir une fenêtre cmd et lancer la commande ipconfig</li>
+<li><code>/etc/hostname</code> : le nom seul.</li>
+<li><code>/etc/hosts</code>, 2e ligne : <code>127.0.1.1 deb-prenom-01.laboratoire.example deb-prenom-01</code>.</li>
+<li><code>hostname deb-prenom-01</code>, puis ouvrir un nouveau shell.</li>
 </ul>
-<p>Dans cet exemple, le numéro de salle est 49</p>
-<ul>
-<li>avec le troisième octet Y=votre n° de stagiaire (donné par votre coach en début de semaine)</li>
-<li>Passerelle : 10.X.255.254</li>
-</ul>
-<p>Pour cette solution, je vais utiliser la salle 49 et le numéro de stagiaire 222</p>
-<p>Donc le reseau 10.49.222.0/16</p>
-<p>Transcription textuelle de la capture : les noms de domaine de formation sont neutralisés ; adresses IP, commandes et résultats sont conservés.</p>
-<p></p><table><tbody><tr><th>Paramètre observé sur le poste Windows</th><th>Valeur</th></tr><tr><td>Commande</td><td>ipconfig</td></tr><tr><td>Interface</td><td>Carte Ethernet Ethernet</td></tr><tr><td>Suffixe DNS (nom de formation neutralisé)</td><td>laboratoire.example</td></tr><tr><td>Adresse IPv4</td><td>10.49.0.254</td></tr><tr><td>Masque de sous-réseau</td><td>255.255.0.0</td></tr><tr><td>Passerelle par défaut</td><td>10.49.255.254</td></tr></tbody></table><p></p>
-<p>Ouvrir une session avec l'utilisateur root</p>
-<p>Précaution préalable : créer le fichier .vimrc avec l'activation du mode nocompatible</p>
-<p>Pour le moment notre système est nativement  en mode compatible Unix</p>
-<p>Le fichier interfaces dans sa configuration d'origine</p>
-<p>Modifier la mention allow-hotplug en auto passer de dhcp à static ajouter l’adresse (attention à l’orthographe anglaise),</p>
-<p>le masque de sous reseau et la passerelle.</p>
-<p>Redémarrer le service networking, optionnel : verifier le statut du service.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-1.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>source /etc/network/interfaces.d/*
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a># The loopback network interface
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>auto lo
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>iface lo inet loopback
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a># The primary network interface
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>allow-hotplug ens33
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>iface ens33 inet dhcp
+<h3 id="seconde-carte-host-only">Seconde carte (Host-only)<a class="headerlink" href="#seconde-carte-host-only" title="Permanent link">¶</a></h3>
+<p><code>ip a</code> montre <code>ens35</code>. Ajouter, <strong>sans passerelle</strong> :</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>auto ens35
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>iface ens35 inet static
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    address 192.168.100.1
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    netmask 255.255.255.0
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a># The primary network interface
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>auto ens33
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>iface ens33 inet static
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    address 10.49.222.1
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    netmask 255.255.0.0
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    gateway 10.49.255.254
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>systemctl<span class="w"> </span>restart<span class="w"> </span>networking
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>ip<span class="w"> </span>a<span class="w"> </span>show<span class="w"> </span>ens35<span class="w">        </span><span class="c1"># 192.168.100.1/24</span>
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p2-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>systemctl stop networking
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>systemctl start networking
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>systemctl status networking
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p2-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p2-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>echo "set nocompatible" &gt;&gt; ~/.vimrc
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p2-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p2-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>vi /etc/network/interfaces
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p2-44.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p2-44.webp"></a></p>
-<p>Vérifier et adapter si nécessaire les paramètres de résolution de nom :</p>
-<p>Modifier le fichier /etc/resolv.conf</p>
-<ul>
-<li>Serveurs DNS : serveurs DNS de l’[organisme de formation]</li>
-<li>Domaines résolus par défaut : laboratoire.example et [référence de l’organisme de formation neutralisée] hostname Une seule directive search pour plusieurs domaines de recherches</li>
-</ul>
-<p>mais une directive nameserver par serveur DNS</p>
-<ul>
-<li>Pour valider la bonne prise en compte du point précédent, vous pourrez essayer un ping vers les hôtes suivants :</li>
-<li>dc44-far</li>
-<li>dc35-cdb1</li>
-<li>repos</li>
-</ul>
-<p>Les deux adresses “DC” sont résolues avec le domaine laboratoire.example</p>
-<p>L’adresse repos elle appartient par contre au domaine [référence de l’organisme de formation neutralisée] Astuce avec ping, l’option “-c” permet de préciser le nombre de ping avant de quitter la commande</p>
-<p>Transcription textuelle de la capture : les noms de domaine de formation sont neutralisés ; adresses IP, commandes et résultats sont conservés.</p>
-<p></p><table><tbody><tr><th>Commande / cible</th><th>Adresse résolue</th><th>Résultats visibles</th></tr><tr><td>ping -c 2 dc44-far</td><td>10.100.0.3</td><td>2 transmis, 2 reçus, 0 % de perte ; TTL 126 ; temps 5.00 et 4.74 ms ; min/moy/max/mdev 4.741/4.871/5.002/0.147 ms</td></tr><tr><td>ping -c 2 dc35-cdb1</td><td>10.35.0.3</td><td>2 transmis, 2 reçus, 0 % de perte ; TTL 127 ; temps 0.737 et 0.789 ms ; min/moy/max/mdev 0.737/0.763/0.789/0.026 ms</td></tr><tr><td>ping -c 2 repos</td><td>10.0.0.21</td><td>2 transmis, 2 reçus, 0 % de perte ; TTL 62 ; temps 2.97 et 2.78 ms ; min/moy/max/mdev 2.783/2.875/2.967/0.092 ms</td></tr></tbody></table><p></p>
-<p>Transcription de la capture : noms du réseau de formation neutralisés, paramètres numériques et suite conservés.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>search laboratoire.example formation.example
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>nameserver 10.0.0.3
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>nameserver 10.100.0.3
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p3-45.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p3-45.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>vi /etc/resolv.conf
-</span></code></pre></div>
-<p>Modifier le nom de la machine :</p>
-<ul>
-<li>Indiquer le nom : deb-\&lt;prénom&gt;-01 avec \&lt;prénom&gt; = votre prénom</li>
-</ul>
-<p>Attention, il y a 2 fichiers à modifier ! (/etc/hosts et /etc/hostname)</p>
-<p>→  Le fichier hostname contient uniquement le nom d'hôte.</p>
-<p>→  Sur la seconde ligne du  fichier hosts  il faut modifier nom long et nom court de l'hôte.</p>
-<p>La commande hostname rpermet la modification du nom d'hôte sans redémarrage Il faut ouvrir un nouveau shell ou une nouvelle session pour verifier cette prise en compte.</p>
-<p>Ajouter une 2e carte réseau en Host-only à votre VM et utiliser les paramètres suivants :</p>
-<p>Dans les paramètres de la machine virtuelle, ajout de la seconde carte</p>
-<p>La commande ip a  permet de montrer la nouvelle carte, ici ens35.</p>
-<ul>
-<li>IP : 192.168.100.1/24</li>
-<li>Pas de passerelle par défaut</li>
-</ul>
-<p>→  Ajouter ces lignes dans le fichier /etc/network/interfaces Après redémarrage du service networking, la carte ens35 a récupérée son adresse IP</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p4-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p4-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p4-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p4-2.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>systemctl restart networking
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>ip a show ens35
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>inet 192.168.100.1/24 brd 192.168.100.255 scope global ens35
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>deb-camille-01
-</span></code></pre></div>
-<p>Transcription de la capture : noms du réseau de formation neutralisés, paramètres numériques et suite conservés.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>127.0.0.1 localhost
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>127.0.1.1 deb-camille-01.laboratoire.example deb-camille-01
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-6.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>hostname deb-camille-01
-</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>bash
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-8.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p4-8.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>ip a
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>3: ens35: &lt;BROADCAST,MULTICAST&gt; mtu 1500 qdisc noop state DOWN group default qlen 1000
-</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>link/ether 00:0c:29:3e:84:4b brd ff:ff:ff:ff:ff:ff
-</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>altname enp2s3
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-46.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-46.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>vi /etc/hostname
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-47.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-47.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>vi /etc/hosts
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-48.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p4-48.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a># Seconde carte en Host-Only
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>auto ens35
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>iface ens35 inet static
-</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>    address 192.168.100.1
-</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>    netmask 255.255.255.0
-</span></code></pre></div>
-<h3 id="ii-configurer-une-adresse-ip-statique-sur-la-machine-avec-environnement-graphique">II. Configurer une adresse IP statique sur la machine avec environnement graphique<a class="headerlink" href="#ii-configurer-une-adresse-ip-statique-sur-la-machine-avec-environnement-graphique" title="Permanent link">¶</a></h3>
-<p>Au démarrage saisir systemctl isolate graphical pour lancer la couche graphique</p>
-<p>Ouvrir une session avec l'utilisateur standard Se rendre dans les paramètres de la carte ethernet.</p>
-<p>Configurer un adressage IP statique compatible avec la 1ere carte réseau de la VM Debian sans environnement graphique</p>
-<p>Cliquer sur l'icone en forme de roue dentelée</p>
-<p>Dans l’onglet IPv4 passer en mode manuel et saisir une adresse valide. Pas de passerelle.</p>
-<p>NB : l’interface graphique ne permet pas de saisir de nom de domaine DNS.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p5-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p5-1.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>systemctl isolate graphical.target
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p5-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-p5-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p5-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-small-p5-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p5-49.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p5-49.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p5-50.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/d74f1cbf6f7b4042/deb-detail-p5-50.webp"></a></p>
-<p>Au besoin les renseigner via la commande nmtui</p>
-<p>Désactiver/réactiver la carte afin que ces modifications soient prises en compte</p>
-<ul>
-<li>Pouvez-vous pinguer l'autre VM Debian ?</li>
-<li>Pouvez-vous pinguer les serveurs [organisme de formation] ?</li>
-</ul>
-<p>Si la configuration est correcte, il est possible de pinguer l'autre VM Debian comme les serveurs [organisme de formation]</p>
-<p>Transcription textuelle de la capture : les noms de domaine de formation sont neutralisés ; adresses IP, commandes et résultats sont conservés.</p>
-<p></p><table><tbody><tr><th>Commande depuis le client</th><th>Résultat visible</th></tr><tr><td>ping -c 2 10.49.222.1</td><td>2 transmis, 2 reçus, 0 % de perte ; TTL 64 ; temps 0.651 et 0.696 ms ; min/moy/max/mdev 0.651/0.673/0.696/0.022 ms</td></tr><tr><td>ping -c 2 dc44-far</td><td>Résolution 10.100.0.3 ; 2 transmis, 2 reçus, 0 % de perte ; min/moy/max/mdev 3.922/4.201/4.480/0.285 ms</td></tr><tr><td>ping -c 2 repos</td><td>Résolution 10.0.0.21 ; 2 réponses visibles ; TTL 62 ; temps 2.92 et 2.35 ms. La capture source ne montre pas le bilan final.</td></tr></tbody></table><p></p>
-<p>Transcription de la capture avec neutralisation explicite des noms de domaine de formation.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Modifier la connexion — Wired connection 1
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>Configuration IPv4 : Manuel
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>Adresse : 10.49.222.100/16
-</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>Passerelle : 10.49.255.254
-</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>Serveurs DNS : 10.0.0.3, 10.100.0.3
-</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>Domaines de recherche (noms de formation neutralisés) : laboratoire.example, formation.example
-</span></code></pre></div>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>Avec l’hôte <code>10.49.222.1/16</code>, le réseau est <code>10.49.0.0/16</code>, contrairement à une formulation du corrigé. Les domaines de formation sont neutralisés explicitement. Une interface Host-only sans passerelle n’est pas la sortie par défaut ; examiner le gestionnaire réseau réellement utilisé et la persistance de resolv.conf.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-05-gestion-du-reseau/">cours optimisé</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<h2 id="ii-machine-graphique">II — Machine graphique<a class="headerlink" href="#ii-machine-graphique" title="Permanent link">¶</a></h2>
+<ol>
+<li><code>systemctl isolate graphical.target</code>.</li>
+<li>Paramètres réseau → roue dentée → IPv4 <strong>Manuel</strong> : <code>10.49.222.100/16</code>, DNS <code>10.0.0.3, 10.100.0.3</code>, domaines de recherche (au besoin avec <code>nmtui</code>).</li>
+<li>Désactiver puis réactiver la carte.</li>
+</ol>
+<p><strong>Vérifier :</strong> ping de l’autre VM (<code>10.49.222.1</code>) et des serveurs du centre.</p>
+<div class="admonition warning">
+<p class="admonition-title">Écart de la source, à vérifier</p>
+<p>Le texte dit « pas de passerelle » pour la carte graphique, mais la transcription de la capture montre <code>10.49.255.254</code>. Elle écrit aussi le réseau <code>10.49.222.0/16</code> : avec /16, le réseau est <code>10.49.0.0/16</code>.</p>
+</div>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>

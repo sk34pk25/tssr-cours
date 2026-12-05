@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 08 — Gestion des espaces de stockage avancée — LVM - TSSR · PAK</title>
+        <title>Correction expliquée — Module 08 — Disques et LVM - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-08-gestion-des-espaces-de-stockage-avancee-lvm" class="md-skip">
+        <a href="#correction-expliquee-module-08-disques-et-lvm" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 08 — Gestion des espaces de stockage avancée — LVM
+              Correction expliquée — Module 08 — Disques et LVM
             
           </span>
         </div>
@@ -22774,49 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#m08tp01-solution-manipuler-les-disques-et-lvm" class="md-nav__link">
+  <a href="#1-ajouter-un-disque-de-40-go-et-le-detecter" class="md-nav__link">
     <span class="md-ellipsis">
       
-        M08TP01 - Solution - Manipuler les disques et LVM
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="M08TP01 - Solution - Manipuler les disques et LVM">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#manipuler-les-disques-et-lvm" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Manipuler les disques et LVM
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#i-gestion-des-disques-sur-la-station-avec-environnement-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        I. Gestion des disques sur la station avec environnement graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Clarifications et contrôles — complément pédagogique
+        1. Ajouter un disque de 40 Go et le détecter
       
     </span>
   </a>
@@ -22824,10 +22785,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#2-partitionner-pour-lvm" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        2. Partitionner pour LVM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-etendre-le-groupe-de-volumes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Étendre le groupe de volumes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -22863,7 +22846,7 @@
 
 
 
-<h1 id="corriges-commentes-module-08-gestion-des-espaces-de-stockage-avancee-lvm">Corrigés commentés — Module 08 — Gestion des espaces de stockage avancée — LVM<a class="headerlink" href="#corriges-commentes-module-08-gestion-des-espaces-de-stockage-avancee-lvm" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-08-disques-et-lvm">Correction expliquée — Module 08 — Disques et LVM<a class="headerlink" href="#correction-expliquee-module-08-disques-et-lvm" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -22893,78 +22876,31 @@ vgextend vgsystem /dev/sdb1</code></pre></details></figure><figure><a class="gli
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="m08tp01-solution-manipuler-les-disques-et-lvm">M08TP01 - Solution - Manipuler les disques et LVM<a class="headerlink" href="#m08tp01-solution-manipuler-les-disques-et-lvm" title="Permanent link">¶</a></h2>
-<h3 id="manipuler-les-disques-et-lvm">Manipuler les disques et LVM<a class="headerlink" href="#manipuler-les-disques-et-lvm" title="Permanent link">¶</a></h3>
-<p>Durée estimée</p>
-<p>15 à 20 minutes</p>
-<h3 id="i-gestion-des-disques-sur-la-station-avec-environnement-graphique">I. Gestion des disques sur la station avec environnement graphique<a class="headerlink" href="#i-gestion-des-disques-sur-la-station-avec-environnement-graphique" title="Permanent link">¶</a></h3>
-<ul>
-<li>Ajouter un nouveau disque de 40 Go.</li>
-</ul>
-<p>→  1Depuis les paramètres de la VM, créer un nouveau disque, avec les options pas défaut.</p>
-<ul>
-<li>Vérifier que le disque est bien présent dans /dev</li>
-</ul>
-<p>Après l'ajout du disque, seul le disque d'origine est listé</p>
-<p>En utilisant la commande indiquée en Astuce apparait le host qui gère les disques. Ici host2.</p>
-<p>On force ensuite le scan en précisant le host2 indiqué à l’étape précédente</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p1-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p1-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p1-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ls -l /dev/sd*
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Vérifier la cible</p>
+<p>Confirmer avec <code>lsblk</code> que <code>/dev/sdb</code> est bien le disque neuf avant <code>fdisk</code>.</p>
+</div>
+<h2 id="1-ajouter-un-disque-de-40-go-et-le-detecter">1. Ajouter un disque de 40 Go et le détecter<a class="headerlink" href="#1-ajouter-un-disque-de-40-go-et-le-detecter" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ls<span class="w"> </span>-l<span class="w"> </span>/dev/sd*
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>udevadm<span class="w"> </span>info<span class="w"> </span>--query<span class="o">=</span>path<span class="w"> </span>--name<span class="o">=</span>sda<span class="w">        </span><span class="c1"># repérer hostN (ici host2)</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"- - -"</span><span class="w"> </span>&gt;<span class="w"> </span>/sys/class/scsi_host/host2/scan
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>ls<span class="w"> </span>/dev/sd*<span class="w">                                  </span><span class="c1"># sdb apparaît</span>
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-5.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>udevadm info --query=path --name=sda
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>/devices/pci0000:00/0000:00:10.0/host2/target2:0:0/2:0:0:0/block/sda
+<h2 id="2-partitionner-pour-lvm">2. Partitionner pour LVM<a class="headerlink" href="#2-partitionner-pour-lvm" title="Permanent link">¶</a></h2>
+<p><code>fdisk /dev/sdb</code> : <code>n</code> (choix par défaut), <code>t</code> → <code>8e</code> (Linux LVM), <code>w</code>.</p>
+<h2 id="3-etendre-le-groupe-de-volumes">3. Étendre le groupe de volumes<a class="headerlink" href="#3-etendre-le-groupe-de-volumes" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>pvcreate<span class="w"> </span>/dev/sdb1
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>vgextend<span class="w"> </span>vgsystem<span class="w"> </span>/dev/sdb1
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>lvcreate<span class="w"> </span>-n<span class="w"> </span>lvvar<span class="w"> </span>-L<span class="w"> </span>20G<span class="w"> </span>vgsystem
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>lvextend<span class="w"> </span>-l<span class="w"> </span>+100%FREE<span class="w"> </span>/dev/vgsystem/lvhome
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>lvs
 </span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p1-6.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>echo "- - -" &gt; /sys/class/scsi_host/host2/scan
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>ls /dev/sd*
-</span></code></pre></div>
-<ul>
-<li>Créer 1 partition sur le nouveau disque avec fdisk :</li>
-<li>Partition principale de la totalité du disque pour du LVM</li>
-</ul>
-<p>Lancer fdisk sur /dev/sdb, n pour créer une nouvelle partition. Tous les choix par défaut</p>
-<p>L’option t permet de modifier le type de partition en 8e pour “Linux LVM”.</p>
-<ul>
-<li>Intégrer la partition au groupe de volume présent dans votre système.</li>
-</ul>
-<p>pvcreate pour declarer la nouvelle partition comme Volume Physique utilisable pour LVM vgextend ajoute ce nouveau Volume Physique au Groupe de Volumes existant.</p>
-<ul>
-<li>Créer un volume logique de 20 Go nommé lvvar.</li>
-</ul>
-<p>lvcreate avec l’option -n pour préciser le nom du volume logique</p>
-<p>-L permet de préciser la taille du volume Ne pas oublier de préciser le nom du Groupe de Volume cible.</p>
-<ul>
-<li>Agrandir le volume logique lvhome avec le reste de l’espace disponible du groupe de volume.</li>
-</ul>
-<p>lvextend avec l’option -l suivi de l’argument “100%FREE” permet d’affecter l’espace libre au volume logique</p>
-<p>Avec un LV existant, saisir le chemin complet /dev/\&lt;nomduVG&gt;/\&lt;nomduLV&gt; d</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-p2-3.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>lvcreate -n lvvar -L 20G vgsystem
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>lvs
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p2-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p2-4.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>pvcreate /dev/sdb1
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>vgextend vgsystem /dev/sdb1
-</span></code></pre></div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p2-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/b9b591720725e783/deb-small-p2-6.webp"></a></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>lvextend -l +100%FREE /dev/vgsystem/lvhome
-</span></code></pre></div>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>Identifier le VG existant et le contrôleur SCSI réel avant de reprendre les noms de la correction. <code>lvextend -l +100%FREE</code> consomme tous les extents libres du VG visé. Le TP suivant prend en charge le système de fichiers ; sans adaptation de cette couche, un LV agrandi ne suffit pas.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-08-gestion-des-espaces-de-stockage-avancee-lvm/">cours optimisé</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<div class="admonition note">
+<p class="admonition-title">Complément externe au cours, à vérifier</p>
+<p><code>lvextend</code> agrandit le volume, pas le système de fichiers : en ext4, <code>resize2fs /dev/vgsystem/lvhome</code> (ou l’option <code>-r</code>), puis contrôler avec <code>df -h</code>.</p>
+</div>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>

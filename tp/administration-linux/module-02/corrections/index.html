@@ -22,7 +22,7 @@
     
     
       
-        <title>Corrigés commentés — Module 02 — Installation d’une distribution Debian - TSSR · PAK</title>
+        <title>Correction expliquée — Module 02 — Installer Debian - TSSR · PAK</title>
       
     
     
@@ -118,7 +118,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#corriges-commentes-module-02-installation-dune-distribution-debian" class="md-skip">
+        <a href="#correction-expliquee-module-02-installer-debian" class="md-skip">
           Aller au contenu
         </a>
       
@@ -154,7 +154,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Corrigés commentés — Module 02 — Installation d’une distribution Debian
+              Correction expliquée — Module 02 — Installer Debian
             
           </span>
         </div>
@@ -22774,254 +22774,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#tp-01-installation-avec-interface-graphique" class="md-nav__link">
+  <a href="#tp-1-debian-11-avec-interface-graphique" class="md-nav__link">
     <span class="md-ellipsis">
       
-        TP 01 — Installation avec interface graphique
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="TP 01 — Installation avec interface graphique">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#installation-de-debian-11-avec-interface-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Installation de Debian 11 AVEC interface graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#i-recuperer-limage-source-dinstallation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        I. Récupérer l’image source d’installation
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#ii-creation-de-la-machine-virtuelle" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        II. Création de la machine virtuelle
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#iii-installation-de-debian" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        III. Installation de Debian
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="III. Installation de Debian">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-choisir-les-options-suivantes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1) Choisir les options suivantes :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-partitionnement-des-disques" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2) Partitionnement des disques :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-configurer-loutil-de-gestion-des-paquets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3) Configurer l'outil de gestion des paquets :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-choisir-et-installer-des-logiciels" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4) Choisir et installer des logiciels :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5-installer-le-programme-de-demarrage-grub" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5) Installer le programme de démarrage GRUB :
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tp-02-installation-sans-interface-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        TP 02 — Installation sans interface graphique
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="TP 02 — Installation sans interface graphique">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#installation-de-debian-11-sans-interface-graphique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Installation de Debian 11 SANS interface graphique
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#i-recuperer-limage-source-dinstallation_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        I. Récupérer l’image source d’installation
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#ii-creation-de-la-machine-virtuelle_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        II. Création de la machine virtuelle
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#iii-installation-de-debian_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        III. Installation de Debian
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="III. Installation de Debian">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-choisir-les-options-suivantes_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1) Choisir les options suivantes :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-partitionner-les-disques" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2) Partitionner les disques :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-configurer-loutil-de-gestion-des-paquets_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3) Configurer l'outil de gestion des paquets :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-choisir-et-installer-des-logiciels_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4) Choisir et installer des logiciels :
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5-installer-le-programme-de-demarrage-grub_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5) Installer le programme de démarrage GRUB :
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#clarifications-et-controles-complement-pedagogique" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Clarifications et contrôles — complément pédagogique
+        TP 1 — Debian 11 avec interface graphique
       
     </span>
   </a>
@@ -23029,10 +22785,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compte-rendu-attendu" class="md-nav__link">
+  <a href="#tp-2-debian-11-sans-interface-graphique" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compte rendu attendu
+        TP 2 — Debian 11 sans interface graphique
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#liens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liens
       
     </span>
   </a>
@@ -23068,7 +22835,7 @@
 
 
 
-<h1 id="corriges-commentes-module-02-installation-dune-distribution-debian">Corrigés commentés — Module 02 — Installation d’une distribution Debian<a class="headerlink" href="#corriges-commentes-module-02-installation-dune-distribution-debian" title="Permanent link">¶</a></h1>
+<h1 id="correction-expliquee-module-02-installer-debian">Correction expliquée — Module 02 — Installer Debian<a class="headerlink" href="#correction-expliquee-module-02-installer-debian" title="Permanent link">¶</a></h1>
 <p>La transcription du support Drive et l’aide pédagogique sont séparées pour rendre leur provenance explicite.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Cours Original</label><label for="__tabbed_1_2">Cours Optimisé IA</label></div>
 <div class="tabbed-content">
@@ -23117,247 +22884,65 @@
 <p class="admonition-title">Complément IA / externe au cours — fiche pédagogique du portail</p>
 <p>Cette fiche contient une reformulation et des aides d’apprentissage rédigées par IA. Elle est distincte de la transcription des documents du Drive et ne la remplace pas. Les schémas de synthèse de cette fiche sont des illustrations IA / externes au cours, sauf les captures explicitement attribuées à un document source.</p>
 </div>
-<p><strong>Reprise structurée des consignes et explications de la source.</strong> Les figures utiles restent isolées et les commandes transcrites restent littérales. Les écarts de version et les corrections techniques sont signalés séparément.</p>
-<h2 id="tp-01-installation-avec-interface-graphique">TP 01 — Installation avec interface graphique<a class="headerlink" href="#tp-01-installation-avec-interface-graphique" title="Permanent link">¶</a></h2>
-<h3 id="installation-de-debian-11-avec-interface-graphique">Installation de Debian 11 AVEC interface graphique<a class="headerlink" href="#installation-de-debian-11-avec-interface-graphique" title="Permanent link">¶</a></h3>
-<p>Avant de commencer, suivre les vidéos des modules 1 et 2 et préparer une solution de virtualisation.</p>
-<p><strong>Durée estimée</strong> — 30 à 45 minutes</p>
-<h3 id="i-recuperer-limage-source-dinstallation">I. Récupérer l’image source d’installation<a class="headerlink" href="#i-recuperer-limage-source-dinstallation" title="Permanent link">¶</a></h3>
-<p>Copier localement le fichier debian-11.x.x-adm64-netinst.iso depuis le serveur de l’[organisme de formation]. (avec 11.x.x = la version disponible sur le serveur)</p>
-<h3 id="ii-creation-de-la-machine-virtuelle">II. Création de la machine virtuelle<a class="headerlink" href="#ii-creation-de-la-machine-virtuelle" title="Permanent link">¶</a></h3>
-<p>Créer une nouvelle machine virtuelle avec les paramètres suivants :</p>
-<p>Installer le système plus tard</p>
-<ul>
-<li>Interface réseau permettant l'accès au réseau internet (Bridged)</li>
-<li>Disque dur de 40 Go de taille dynamique</li>
-</ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p1-1.webp"></a></p>
-<ul>
-<li>4096 Mo de mémoire vive</li>
-</ul>
-<p>HDD 40 + 4096M de RAM + interface réseau bridge</p>
-<ul>
-<li>Démarrer la machine virtuelle en mappant le fichier ISO comme CDROM.</li>
-</ul>
-<p>Sélectionner l'iso d'installation Debian</p>
-<h3 id="iii-installation-de-debian">III. Installation de Debian<a class="headerlink" href="#iii-installation-de-debian" title="Permanent link">¶</a></h3>
-<h4 id="1-choisir-les-options-suivantes">1) Choisir les options suivantes :<a class="headerlink" href="#1-choisir-les-options-suivantes" title="Permanent link">¶</a></h4>
-<ul>
-<li>Installer Debian en mode graphique</li>
-<li>Choix de la langue : French - Français</li>
-<li>Emplacement géographique : France</li>
-<li>Clavier : France</li>
-<li>Nom de la machine : définir un nom</li>
-<li>Nom de domaine : laboratoire.example</li>
-<li>Utilisateurs :<ul>
-<li>Indiquer un mot de passe pour le compte root</li>
-<li>Créer un utilisateur à votre noml</li>
-</ul>
-</li>
-</ul>
-<p>Installation en mode graphique</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p2-3.webp"></a></p>
-<p>Nommer la machine</p>
-<p>Préciser le nom de domaine</p>
-<p>Saisie du mot de passe root</p>
-<p>Saisie du nom complet du nouvel utilisateur</p>
-<p>Saisie du login</p>
-<p>Puis le mot de passe de l'utilisateur</p>
-<p>Transcription textuelle de la capture : les noms de domaine de formation sont neutralisés ; adresses IP, commandes et résultats sont conservés.</p>
-<p></p><table><tbody><tr><th>Écran de l’installeur</th><th>Valeur</th></tr><tr><td>Configurer le réseau — Domaine</td><td>laboratoire.example (nom de domaine de formation neutralisé)</td></tr></tbody></table><p></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-4.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p3-4.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p3-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p3-6.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p3-14.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p3-14.webp"></a></p>
-<h4 id="2-partitionnement-des-disques">2) Partitionnement des disques :<a class="headerlink" href="#2-partitionnement-des-disques" title="Permanent link">¶</a></h4>
-<ul>
-<li>Méthode de partitionnement : choisir Manuel</li>
-<li>Sélectionner le disque détecté puis « continuer »</li>
-<li>Configurer le gestionnaire de volume logique LVM</li>
-<li>Créer un groupe de volumes puis les volumes logiques indiqués ci-dessous :</li>
-</ul>
-<p></p><table><tbody><tr><th>Type</th><th>Taille</th><th>Système de fichiers</th><th>Point de montage</th></tr><tr><td>LVM</td><td>2048 MB</td><td>SWAP</td><td></td></tr><tr><td>LVM</td><td>20 GB</td><td>ext4</td><td>/</td></tr><tr><td>LVM</td><td>5 GB</td><td>FAT32</td><td>/windows</td></tr><tr><td>LVM</td><td>L’espace restant</td><td>ext4</td><td>/home</td></tr></tbody></table><p></p>
-<p><strong>Mode manuel</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-1.webp" data-desc-position="bottom"><img alt="Mode manuel" src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-1.webp"></a></p>
-<p><strong>Sélection du disque</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-2.webp" data-desc-position="bottom"><img alt="Sélection du disque" src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-2.webp"></a></p>
-<p><strong>Valider le partitionnement du disque</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-3.webp" data-desc-position="bottom"><img alt="Valider le partitionnement du disque" src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p4-3.webp"></a></p>
-<p>Se rendre dans le gestionnaire LVM</p>
-<p>Valider les modifications</p>
-<p>Commencer par créer un Groupe de Volumes</p>
-<p>Donner un nom explicite au Groupe de Volumes</p>
-<p>Sélectionner le disque à utiliser</p>
-<p>Créer ensuite un volume logique</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p5-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p5-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p5-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p5-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p5-6.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p5-15.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p5-15.webp"></a></p>
-<p>→  Saisir nom et taille du volume</p>
-<p>Répéter les étapes de creation des volumes en respectant les tailles demandées. Terminer par la partition home de manière à lui affecter l’espace restant.</p>
-<p>"Afficher les détails de configuration”  pour vérifier.</p>
-<p>Terminer la mise en place des Volumes  Définir les points de montage et systèmes de fichiers.</p>
-<p>Sélectionner le volume lvroot</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p6-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p6-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p6-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p6-16.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-detail-p6-16.webp"></a></p>
-<p>Sélectionner "Utiliser comme"</p>
-<p>Choisir le type ext4</p>
-<p>→  Définir le point de montage comme “/système de fichiers racine”</p>
-<p>Terminer le paramètrage de ce volume</p>
-<p>Répéter ces étapes pour les autres volumes logiques en respectant les indications . NB : la partition Swap n’a pas de point de montage.</p>
-<p>Terminer la définition des partitions et volumes</p>
-<p>Appliquer les modifications après avoir vérifier les informations</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-4.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p7-4.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-4.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-4.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p7-6.webp"></a></p>
-<h4 id="3-configurer-loutil-de-gestion-des-paquets">3) Configurer l'outil de gestion des paquets :<a class="headerlink" href="#3-configurer-loutil-de-gestion-des-paquets" title="Permanent link">¶</a></h4>
-<ul>
-<li>Analyser un autre CD ou DVD : Non</li>
-<li>Pays du miroir de l’archive Debian : France</li>
-<li>Miroir de l’archive Debian : ftp.fr.debian.org</li>
-<li>Ne pas utiliser de mandataire (proxy)</li>
-<li>Popularity contest : Non</li>
-</ul>
-<p>→  Attention à bien choisir le dépot ftp.fr.debian.org</p>
-<h4 id="4-choisir-et-installer-des-logiciels">4) Choisir et installer des logiciels :<a class="headerlink" href="#4-choisir-et-installer-des-logiciels" title="Permanent link">¶</a></h4>
-<ul>
-<li>Logiciels à installer : sélectionner<ul>
-<li>environnement de bureau Debian</li>
-<li>utilitaires usuels du système</li>
-</ul>
-</li>
-</ul>
-<p>La sélection des tâches logicielles à installer</p>
-<h4 id="5-installer-le-programme-de-demarrage-grub">5) Installer le programme de démarrage GRUB :<a class="headerlink" href="#5-installer-le-programme-de-demarrage-grub" title="Permanent link">¶</a></h4>
-<ul>
-<li>Installer le programme : Oui</li>
-<li>Périphérique où sera installé le programme : /dev/sda</li>
-</ul>
-<p>→    Terminer l'installation  Redémarrer</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-p8-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p8-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p8-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p8-6.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/84deb13b4f31ad60/deb-small-p8-6.webp"></a></p>
-<h2 id="tp-02-installation-sans-interface-graphique">TP 02 — Installation sans interface graphique<a class="headerlink" href="#tp-02-installation-sans-interface-graphique" title="Permanent link">¶</a></h2>
-<h3 id="installation-de-debian-11-sans-interface-graphique">Installation de Debian 11 SANS interface graphique<a class="headerlink" href="#installation-de-debian-11-sans-interface-graphique" title="Permanent link">¶</a></h3>
-<p>Avant de commencer, suivre les vidéos des modules 1 et 2 et préparer une solution de virtualisation.</p>
-<p><strong>Durée estimée</strong> — 45mn à 1 heure</p>
-<h3 id="i-recuperer-limage-source-dinstallation_1">I. Récupérer l’image source d’installation<a class="headerlink" href="#i-recuperer-limage-source-dinstallation_1" title="Permanent link">¶</a></h3>
-<p>Copier localement le fichier debian-11.x.x-amd64-dvd.iso depuis le serveur de l’[organisme de formation]. (avec 11.x.x = la version disponible sur le serveur)</p>
-<h3 id="ii-creation-de-la-machine-virtuelle_1">II. Création de la machine virtuelle<a class="headerlink" href="#ii-creation-de-la-machine-virtuelle_1" title="Permanent link">¶</a></h3>
-<p>Créer une nouvelle machine virtuelle avec les paramètres suivants :</p>
-<ul>
-<li>Interface réseau permettant l'accès au réseau de la salle (Bridged)</li>
-<li>Disque dur de 10 Go de taille dynamique</li>
-<li>2048 Mo de mémoire vive</li>
-</ul>
-<p>Les paramètres de la VM</p>
-<ul>
-<li>Démarrer la machine virtuelle en mappant le fichier ISO comme CDROM.</li>
-</ul>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p1-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p1-1.webp"></a></p>
-<p>Choisir l'image d'installation DVD</p>
-<h3 id="iii-installation-de-debian_1">III. Installation de Debian<a class="headerlink" href="#iii-installation-de-debian_1" title="Permanent link">¶</a></h3>
-<h4 id="1-choisir-les-options-suivantes_1">1) Choisir les options suivantes :<a class="headerlink" href="#1-choisir-les-options-suivantes_1" title="Permanent link">¶</a></h4>
-<ul>
-<li>Installer Debian en mode graphique (mode par défaut)</li>
-<li>Choix de la langue : French - Français</li>
-<li>Emplacement géographique : France</li>
-<li>Disposition du clavier : Français</li>
-<li>Nom de la machine : définir un nom</li>
-<li>Nom de domaine : laboratoire.example</li>
-<li>Utilisateurs :<ul>
-<li>Indiquer un mot de passe pour le compte root</li>
-<li>Créer un utilisateur</li>
-</ul>
-</li>
-</ul>
-<p>Installation en mode graphique</p>
-<p>Nommer la machine</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p2-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p2-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p2-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p2-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p2-33.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p2-33.webp"></a></p>
-<p>Préciser le nom de domaine</p>
-<p>Saisie du mot de passe root</p>
-<p>Saisie du nom complet du nouvel utilisateur</p>
-<p>Saisie du login</p>
-<p>Puis le mot de passe de l'utilisateur</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-2.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-3.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p3-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p3-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p3-5.webp"></a></p>
-<p>Transcription de la capture avec neutralisation explicite des noms de domaine de formation.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Configurer le réseau — Domaine : laboratoire.example (domaine de formation neutralisé)
-</span></code></pre></div>
-<h4 id="2-partitionner-les-disques">2) Partitionner les disques :<a class="headerlink" href="#2-partitionner-les-disques" title="Permanent link">¶</a></h4>
-<ul>
-<li>Méthode de partitionnement : Assisté - utiliser tout un disque avec LVM</li>
-<li>Disque à partitionner : sélectionner le disque SCSI</li>
-<li>Schéma de partitionnement : Partitions /home, /var et /tmp séparées</li>
-</ul>
-<p><strong>Assisté LVM sur disque entier</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-1.webp" data-desc-position="bottom"><img alt="Assisté LVM sur disque entier" src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-1.webp"></a></p>
-<p><strong>Sélection du disque</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p4-3.webp" data-desc-position="bottom"><img alt="Sélection du disque" src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p4-3.webp"></a></p>
-<p><strong>Choix du schéma de partitionnement</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-2.webp" data-desc-position="bottom"><img alt="Choix du schéma de partitionnement" src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-2.webp"></a></p>
-<p><strong>Valider la création de ce partitionnement</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-3.webp" data-desc-position="bottom"><img alt="Valider la création de ce partitionnement" src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-3.webp"></a></p>
-<p><strong>Accepter la taille par défaut (totalité du disque)</strong></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-4.webp" data-desc-position="bottom"><img alt="Accepter la taille par défaut (totalité du disque)" src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p4-4.webp"></a></p>
-<p>Accepter la configuration automatique</p>
-<h4 id="3-configurer-loutil-de-gestion-des-paquets_1">3) Configurer l'outil de gestion des paquets :<a class="headerlink" href="#3-configurer-loutil-de-gestion-des-paquets_1" title="Permanent link">¶</a></h4>
-<ul>
-<li>Analyser un autre CD ou DVD : Non</li>
-<li>PAS D’UTILISATION DES MIROIRS</li>
-<li>Popularity contest : Non</li>
-</ul>
-<p>Répondre non à ces trois questions</p>
-<h4 id="4-choisir-et-installer-des-logiciels_1">4) Choisir et installer des logiciels :<a class="headerlink" href="#4-choisir-et-installer-des-logiciels_1" title="Permanent link">¶</a></h4>
-<ul>
-<li>Logiciels à installer : sélectionner<ul>
-<li>serveur SSH</li>
-<li>utilitaires usuels du système</li>
-</ul>
-</li>
-</ul>
-<p>Sélection des deux seuls groupes demandés</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p5-1.webp" data-desc-position="bottom"><img alt="Capture ou visuel isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-p5-1.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p5-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p5-3.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p5-5.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p5-5.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p5-35.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p5-35.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p5-36.webp" data-desc-position="bottom"><img alt="Détail de la procédure du laboratoire, isolé et vérifié." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-detail-p5-36.webp"></a></p>
-<h4 id="5-installer-le-programme-de-demarrage-grub_1">5) Installer le programme de démarrage GRUB :<a class="headerlink" href="#5-installer-le-programme-de-demarrage-grub_1" title="Permanent link">¶</a></h4>
-<ul>
-<li>Installer le programme : Oui</li>
-<li>Périphérique où sera installé le programme : /dev/sda</li>
-</ul>
-<p>Terminer l'installation Redémarrer</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p6-2.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p6-2.webp"></a></p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p6-3.webp" data-desc-position="bottom"><img alt="Commande ou détail d’interface isolé du document de formation." src="../../../../assets/course-sources/isolated/8448afd9585de604/deb-small-p6-3.webp"></a></p>
-<h2 id="clarifications-et-controles-complement-pedagogique">Clarifications et contrôles — complément pédagogique<a class="headerlink" href="#clarifications-et-controles-complement-pedagogique" title="Permanent link">¶</a></h2>
-<p>L’interface de l’installeur et le bureau installé sont deux choix distincts. Le profil « Debian 10.x » de certaines captures appartient à l’hyperviseur ; relever aussi la version réellement installée. Contrôler le mode BIOS/UEFI et les points de montage. Les doublons d’énoncés sont conservés dans l’onglet Original, mais les consignes identiques sont présentées une seule fois dans cet énoncé.</p>
-<p>Pour les justifications et références officielles, lire le <a href="../../../../modules/05-administration-debian-gnu-linux/module-02-installation-d-une-distribution-debian/">cours optimisé</a>.</p>
-<h2 id="compte-rendu-attendu">Compte rendu attendu<a class="headerlink" href="#compte-rendu-attendu" title="Permanent link">¶</a></h2>
-<ul>
-<li>État de départ et cible précise de la manipulation.</li>
-<li>Commandes ou paramètres appliqués, avec les valeurs réellement utilisées.</li>
-<li>Résultats observés et contrôles qui les établissent.</li>
-<li>Différences entre l’environnement actuel et celui des captures.</li>
-</ul>
+<p>À ouvrir après une tentative. La transcription du corrigé et ses captures restent dans <strong>Cours Original</strong>.</p>
+<h2 id="tp-1-debian-11-avec-interface-graphique">TP 1 — Debian 11 avec interface graphique<a class="headerlink" href="#tp-1-debian-11-avec-interface-graphique" title="Permanent link">¶</a></h2>
+<p><strong>VM :</strong> « installer le système plus tard », disque 40 Go dynamique, RAM 4096 Mo, réseau <em>bridge</em>, ISO <code>netinst</code>.</p>
+<ol>
+<li>Installation graphique ; français, France ; nom de machine ; domaine <code>laboratoire.example</code> ; mot de passe root ; un utilisateur.</li>
+<li>Partitionnement <strong>manuel avec LVM</strong> : groupe de volumes, puis :</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Volume</th>
+<th>Taille</th>
+<th>Format</th>
+<th>Montage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>swap</td>
+<td>2048 Mo</td>
+<td>swap</td>
+<td>—</td>
+</tr>
+<tr>
+<td>racine</td>
+<td>20 Go</td>
+<td>ext4</td>
+<td><code>/</code></td>
+</tr>
+<tr>
+<td>windows</td>
+<td>5 Go</td>
+<td>FAT32</td>
+<td><code>/windows</code></td>
+</tr>
+<tr>
+<td>home</td>
+<td>le reste</td>
+<td>ext4</td>
+<td><code>/home</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Pas d’autre CD ; miroir France <code>ftp.fr.debian.org</code> ; pas de proxy ; <em>popularity-contest</em> : non.</li>
+<li>Logiciels : environnement de bureau Debian + utilitaires usuels.</li>
+<li>GRUB sur <code>/dev/sda</code>, redémarrer.</li>
+</ol>
+<h2 id="tp-2-debian-11-sans-interface-graphique">TP 2 — Debian 11 sans interface graphique<a class="headerlink" href="#tp-2-debian-11-sans-interface-graphique" title="Permanent link">¶</a></h2>
+<p><strong>VM :</strong> disque 10 Go dynamique, RAM 2048 Mo, <em>bridge</em>, ISO <strong>DVD</strong>.</p>
+<ol>
+<li>Mêmes choix de langue, nom, domaine et comptes.</li>
+<li>Partitionnement <strong>assisté, disque entier avec LVM</strong>, partitions <code>/home</code>, <code>/var</code>, <code>/tmp</code> séparées.</li>
+<li>Pas d’autre CD, <strong>pas de miroir</strong>, <em>popularity-contest</em> : non.</li>
+<li>Logiciels : serveur SSH + utilitaires usuels.</li>
+<li>GRUB sur <code>/dev/sda</code>, redémarrer.</li>
+</ol>
+<p><strong>Vérifier (complément) :</strong> <code>lsblk</code> et <code>df -h</code> montrent les volumes attendus.</p>
+<h2 id="liens">Liens<a class="headerlink" href="#liens" title="Permanent link">¶</a></h2>
 <p><a href="../">Retour au TP</a> · <a href="../enonces/">Énoncés</a> · <a href="./">Corrigés</a>.</p>
 </div>
 </div>
