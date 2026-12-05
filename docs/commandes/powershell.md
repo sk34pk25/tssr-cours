@@ -193,6 +193,8 @@ Get-ChildItem -File | Select Name,
 Get-Volume | Select DriveLetter,
 ```
 
+**⚠️ `Export-CSV` : commande du support erronée, version corrigée à venir après test.**
+
 ### Solution du TP - Manipuler des objets
 
 ```text

@@ -28,7 +28,7 @@ Les formes courtes `fl` et `fw` sont attestées. Formater après avoir sélectio
 
 - `Export-Csv` : `-Path`, `-Delimiter`, `-NoTypeInformation`, `-Append`.
 - CliXML : uniquement comme format d’export cité par les sources.
-- `ConvertTo-Html`, `ConvertTo-Json`, `Out-File`, `Out-File -Append`, `-Width`.
+- `ConvertTo-Html`, `Out-File`, `Out-File -Append`, `-Width`.
 - `Get-Content -Tail`.
 - `Import-Csv -Delimiter`.
 
