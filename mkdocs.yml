@@ -127,7 +127,19 @@ extra:
   generator: false
 nav:
   - Accueil: index.md
-  - Parcours TSSR: parcours-tssr/index.md
+  - Parcours TSSR:
+      - Parcours TSSR: parcours-tssr/index.md
+      - Ancien parcours:
+          - Présentation: parcours/index.md
+          - 01 — Microsoft 365: parcours/01-microsoft-365/index.md
+          - 02 — Bases des réseaux: parcours/02-bases-reseaux/index.md
+          - 03 — Systèmes clients Microsoft (1/2): parcours/03-systemes-clients-microsoft-1/index.md
+          - 04 — Systèmes clients Microsoft (2/2): parcours/04-systemes-clients-microsoft-2/index.md
+          - 05 — Utilisation GNU/Linux: parcours/05-utilisation-linux/index.md
+          - 06 — Administration GNU/Linux (1/2): parcours/06-administration-linux-1/index.md
+          - 07 — Administration GNU/Linux (2/2): parcours/07-administration-linux-2/index.md
+          - 08 — MSP Systèmes clients: parcours/08-msp-systemes-clients/index.md
+          - 09 — ITIL et gestion de parc: parcours/09-itil-gestion-parc/index.md
   - MSP:
       - Mises en Situation Professionnelle: msp/index.md
   - Cours:
@@ -389,8 +401,92 @@ nav:
               - Corrections: tp/microsoft-365/module-05/corrections.md
       - Utilisation d’une distribution GNU/Linux:
           - Présentation: tp/utilisation-linux/index.md
+          - Module 03 — Premières commandes:
+              - Présentation: tp/utilisation-linux/module-03/index.md
+              - Énoncés: tp/utilisation-linux/module-03/enonces.md
+              - Corrections: tp/utilisation-linux/module-03/corrections.md
+          - Module 04 — Fichiers, dossiers et métacaractères:
+              - Présentation: tp/utilisation-linux/module-04/index.md
+              - Énoncés: tp/utilisation-linux/module-04/enonces.md
+              - Corrections: tp/utilisation-linux/module-04/corrections.md
+          - Module 05 — Lire des fichiers et gérer les liens:
+              - Présentation: tp/utilisation-linux/module-05/index.md
+              - TP1 — Énoncés: tp/utilisation-linux/module-05/tp1-enonces.md
+              - TP1 — Corrections: tp/utilisation-linux/module-05/tp1-corrections.md
+              - TP2 — Énoncés: tp/utilisation-linux/module-05/tp2-enonces.md
+              - TP2 — Corrections: tp/utilisation-linux/module-05/tp2-corrections.md
+          - Module 06 — Recherches et expressions régulières:
+              - Présentation: tp/utilisation-linux/module-06/index.md
+              - TP1 — Énoncés: tp/utilisation-linux/module-06/tp1-enonces.md
+              - TP1 — Corrections: tp/utilisation-linux/module-06/tp1-corrections.md
+              - TP2 — Énoncés: tp/utilisation-linux/module-06/tp2-enonces.md
+              - TP2 — Corrections: tp/utilisation-linux/module-06/tp2-corrections.md
+          - Module 07 — Utilisation de Vi:
+              - Présentation: tp/utilisation-linux/module-07/index.md
+              - Énoncés: tp/utilisation-linux/module-07/enonces.md
+              - Corrections: tp/utilisation-linux/module-07/corrections.md
+          - Module 08 — Mécanismes Linux et Bash avancé:
+              - Présentation: tp/utilisation-linux/module-08/index.md
+              - TP1 — Énoncés: tp/utilisation-linux/module-08/tp1-enonces.md
+              - TP1 — Corrections: tp/utilisation-linux/module-08/tp1-corrections.md
+              - TP2 — Énoncés: tp/utilisation-linux/module-08/tp2-enonces.md
+              - TP2 — Corrections: tp/utilisation-linux/module-08/tp2-corrections.md
+              - TP3 — Énoncés: tp/utilisation-linux/module-08/tp3-enonces.md
+              - TP3 — Corrections: tp/utilisation-linux/module-08/tp3-corrections.md
+              - TP4 — Énoncés: tp/utilisation-linux/module-08/tp4-enonces.md
+              - TP4 — Corrections: tp/utilisation-linux/module-08/tp4-corrections.md
       - Administration Debian GNU/Linux:
           - Présentation: tp/administration-linux/index.md
+          - Module 02 — Installation d’une distribution Debian:
+              - Présentation: tp/administration-linux/module-02/index.md
+              - Énoncés: tp/administration-linux/module-02/enonces.md
+              - Corrections: tp/administration-linux/module-02/corrections.md
+          - Module 03 — Démarrage d’une distribution Debian:
+              - Présentation: tp/administration-linux/module-03/index.md
+              - Énoncés: tp/administration-linux/module-03/enonces.md
+              - Corrections: tp/administration-linux/module-03/corrections.md
+          - Module 04 — Debian en mode maintenance:
+              - Présentation: tp/administration-linux/module-04/index.md
+              - Énoncés: tp/administration-linux/module-04/enonces.md
+              - Corrections: tp/administration-linux/module-04/corrections.md
+          - Module 05 — Gestion du réseau:
+              - Présentation: tp/administration-linux/module-05/index.md
+              - Énoncés: tp/administration-linux/module-05/enonces.md
+              - Corrections: tp/administration-linux/module-05/corrections.md
+          - Module 06 — Gestion des paquets logiciels:
+              - Présentation: tp/administration-linux/module-06/index.md
+              - Énoncés: tp/administration-linux/module-06/enonces.md
+              - Corrections: tp/administration-linux/module-06/corrections.md
+          - Module 08 — Gestion des espaces de stockage avancée — LVM:
+              - Présentation: tp/administration-linux/module-08/index.md
+              - Énoncés: tp/administration-linux/module-08/enonces.md
+              - Corrections: tp/administration-linux/module-08/corrections.md
+          - Module 09 — Gestion des espaces de stockage — File System:
+              - Présentation: tp/administration-linux/module-09/index.md
+              - Énoncés: tp/administration-linux/module-09/enonces.md
+              - Corrections: tp/administration-linux/module-09/corrections.md
+          - Module 10 — Gestion des utilisateurs et groupes:
+              - Présentation: tp/administration-linux/module-10/index.md
+              - Énoncés: tp/administration-linux/module-10/enonces.md
+              - Corrections: tp/administration-linux/module-10/corrections.md
+          - Module 11 — Droits sur les fichiers et répertoires:
+              - Présentation: tp/administration-linux/module-11/index.md
+              - Énoncés: tp/administration-linux/module-11/enonces.md
+              - Corrections: tp/administration-linux/module-11/corrections.md
+          - Module 12 — Maintenance d’un système en production:
+              - Présentation: tp/administration-linux/module-12/index.md
+              - TP01 — Journalisation:
+                  - Présentation: tp/administration-linux/module-12/tp01-journalisation/index.md
+                  - Énoncés: tp/administration-linux/module-12/tp01-journalisation/enonces.md
+                  - Corrections: tp/administration-linux/module-12/tp01-journalisation/corrections.md
+              - TP02 — Planification:
+                  - Présentation: tp/administration-linux/module-12/tp02-planification/index.md
+                  - Énoncés: tp/administration-linux/module-12/tp02-planification/enonces.md
+                  - Corrections: tp/administration-linux/module-12/tp02-planification/corrections.md
+              - TP03 — Informations et processus:
+                  - Présentation: tp/administration-linux/module-12/tp03-informations-systeme/index.md
+                  - Énoncés: tp/administration-linux/module-12/tp03-informations-systeme/enonces.md
+                  - Corrections: tp/administration-linux/module-12/tp03-informations-systeme/corrections.md
       - Sensibilisation ITIL et gestion de parc:
           - Présentation: tp/itil/index.md
           - Module 03 — Stratégie et conception des services:
@@ -439,20 +535,62 @@ nav:
               - Corrections: tp/msp/module-01/corrections.md
       - Services réseau en environnement Microsoft:
           - Présentation: tp/services-reseaux-microsoft/index.md
-          - Administration Windows: tp/services-reseaux-microsoft/module-01/index.md
-          - Active Directory: tp/services-reseaux-microsoft/module-02/index.md
-          - Stratégies de groupe: tp/services-reseaux-microsoft/module-03/index.md
-          - Routage: tp/services-reseaux-microsoft/module-04/index.md
-          - DHCP: tp/services-reseaux-microsoft/module-05/index.md
-          - DNS: tp/services-reseaux-microsoft/module-06/index.md
+          - Administration Windows:
+              - Présentation: tp/services-reseaux-microsoft/module-01/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-01/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-01/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-01/demonstrations.md
+          - Active Directory:
+              - Présentation: tp/services-reseaux-microsoft/module-02/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-02/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-02/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-02/demonstrations.md
+          - Stratégies de groupe:
+              - Présentation: tp/services-reseaux-microsoft/module-03/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-03/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-03/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-03/demonstrations.md
+          - Routage:
+              - Présentation: tp/services-reseaux-microsoft/module-04/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-04/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-04/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-04/demonstrations.md
+          - DHCP:
+              - Présentation: tp/services-reseaux-microsoft/module-05/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-05/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-05/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-05/demonstrations.md
+          - DNS:
+              - Présentation: tp/services-reseaux-microsoft/module-06/index.md
+              - Énoncés: tp/services-reseaux-microsoft/module-06/enonces.md
+              - Corrections: tp/services-reseaux-microsoft/module-06/corrections.md
+              - Démonstrations: tp/services-reseaux-microsoft/module-06/demonstrations.md
       - Services réseau en environnement Linux:
           - Présentation: tp/services-reseau-linux/index.md
-          - Adressage réseau: tp/services-reseau-linux/module-02/index.md
-          - Routage et traduction d’adresses: tp/services-reseau-linux/module-03/index.md
-          - Administration à distance: tp/services-reseau-linux/module-04/index.md
-          - DNS résolveur: tp/services-reseau-linux/module-05/index.md
-          - DHCP: tp/services-reseau-linux/module-06/index.md
-          - DNS autoritaire sur zone: tp/services-reseau-linux/module-07/index.md
+          - Adressage réseau:
+              - Présentation: tp/services-reseau-linux/module-02/index.md
+              - Énoncés: tp/services-reseau-linux/module-02/enonces.md
+              - Corrections: tp/services-reseau-linux/module-02/corrections.md
+          - Routage et traduction d’adresses:
+              - Présentation: tp/services-reseau-linux/module-03/index.md
+              - Énoncés: tp/services-reseau-linux/module-03/enonces.md
+              - Corrections: tp/services-reseau-linux/module-03/corrections.md
+          - Administration à distance:
+              - Présentation: tp/services-reseau-linux/module-04/index.md
+              - Énoncés: tp/services-reseau-linux/module-04/enonces.md
+              - Corrections: tp/services-reseau-linux/module-04/corrections.md
+          - DNS résolveur:
+              - Présentation: tp/services-reseau-linux/module-05/index.md
+              - Énoncés: tp/services-reseau-linux/module-05/enonces.md
+              - Corrections: tp/services-reseau-linux/module-05/corrections.md
+          - DHCP:
+              - Présentation: tp/services-reseau-linux/module-06/index.md
+              - Énoncés: tp/services-reseau-linux/module-06/enonces.md
+              - Corrections: tp/services-reseau-linux/module-06/corrections.md
+          - DNS autoritaire sur zone:
+              - Présentation: tp/services-reseau-linux/module-07/index.md
+              - Énoncés: tp/services-reseau-linux/module-07/enonces.md
+              - Corrections: tp/services-reseau-linux/module-07/corrections.md
       - Mise en situation professionnelle — Services réseau:
           - Présentation: tp/10-msp-services-reseau/module-01/index.md
           - Énoncé: tp/10-msp-services-reseau/module-01/enonces.md
@@ -825,7 +963,9 @@ nav:
           - Module 04: kahoot/18-services-transverses-microsoft-module-04.md
           - Module 05: kahoot/18-services-transverses-microsoft-module-05.md
           - Module 06: kahoot/18-services-transverses-microsoft-module-06.md
-  - Modifications: collaboration/index.md
+  - Modifications:
+      - Modifications: collaboration/index.md
+      - Ajouter un cours: ajouter/index.md
   - Révision express:
       - Accueil: revision-express/index.md
       - Bases des réseaux: revision-express/reseaux.md
