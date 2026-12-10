@@ -457,13 +457,228 @@ nav:
           - Présentation: tp/10-msp-services-reseau/module-01/index.md
           - Énoncé: tp/10-msp-services-reseau/module-01/enonces.md
           - Proposition de correction: tp/10-msp-services-reseau/module-01/corrections.md
-      - "Initiation au scripting Bash": tp/11-initiation-scripting-bash/index.md
-      - "Initiation à PowerShell": tp/12-initiation-powershell/index.md
-      - "Virtualisation de serveurs": tp/13-virtualisation-serveurs/index.md
-      - "Messagerie Cloud": tp/14-messagerie-cloud/index.md
-      - "Sauvegarde et Restauration": tp/16-sauvegarde-et-restauration/index.md
-      - "Réseau et Sécurité": tp/17-reseau-et-securite/index.md
-      - "Services transverses Microsoft (RDS/WDS)": tp/18-services-transverses-microsoft/index.md
+      - Initiation au scripting Bash:
+          - Présentation: tp/11-initiation-scripting-bash/index.md
+          - Module 01 — Analyse:
+              - Présentation: tp/11-initiation-scripting-bash/module-01/index.md
+              - Correction organigramme: tp/11-initiation-scripting-bash/module-01/correction-organigramme.md
+              - Correction pseudo code: tp/11-initiation-scripting-bash/module-01/correction-pseudo-code.md
+              - TP 01 — Algorithme: tp/11-initiation-scripting-bash/module-01/tp-01-algorithme.md
+          - Module 02 — Écriture des scripts:
+              - Présentation: tp/11-initiation-scripting-bash/module-02/index.md
+              - Correction TP 02: tp/11-initiation-scripting-bash/module-02/correction-tp-02.md
+              - TP 02 — Script a partir d’un algorithme: tp/11-initiation-scripting-bash/module-02/tp-02-script-a-partir-d-un-algorithme.md
+          - Module 04 — Les variables dans les scripts:
+              - Présentation: tp/11-initiation-scripting-bash/module-04/index.md
+              - Correction TP 01: tp/11-initiation-scripting-bash/module-04/correction-tp-01.md
+              - TP 01 — Variables environnement: tp/11-initiation-scripting-bash/module-04/tp-01-variables-environnement.md
+          - Module 05 — Les caractères spéciaux du script:
+              - Présentation: tp/11-initiation-scripting-bash/module-05/index.md
+              - Correction TP 01: tp/11-initiation-scripting-bash/module-05/correction-tp-01.md
+              - TP 01 — Enchaînements conditionnels: tp/11-initiation-scripting-bash/module-05/tp-01-enchainements-conditionnels.md
+          - Module 06 — Exécution conditionnelle:
+              - Présentation: tp/11-initiation-scripting-bash/module-06/index.md
+              - Correction TP 01: tp/11-initiation-scripting-bash/module-06/correction-tp-01.md
+              - Correction TP 02: tp/11-initiation-scripting-bash/module-06/correction-tp-02.md
+              - TP 01 — Enchaînements conditionnels: tp/11-initiation-scripting-bash/module-06/tp-01-enchainements-conditionnels.md
+              - TP 02 — Compte utilisateur: tp/11-initiation-scripting-bash/module-06/tp-02-compte-utilisateur.md
+          - Module 07 — Les structures de boucle:
+              - Présentation: tp/11-initiation-scripting-bash/module-07/index.md
+              - Correction TP 01 — Partie 01: tp/11-initiation-scripting-bash/module-07/correction-tp-01-partie-01.md
+              - Correction TP 01 — Partie 02: tp/11-initiation-scripting-bash/module-07/correction-tp-01-partie-02.md
+              - Correction TP 02: tp/11-initiation-scripting-bash/module-07/correction-tp-02.md
+              - Correction TP 03: tp/11-initiation-scripting-bash/module-07/correction-tp-03.md
+              - TP 01 — Boucle until: tp/11-initiation-scripting-bash/module-07/tp-01-boucle-until.md
+              - TP 02 — Boucle for: tp/11-initiation-scripting-bash/module-07/tp-02-boucle-for.md
+              - TP 03 — Boucle while read: tp/11-initiation-scripting-bash/module-07/tp-03-boucle-while-read.md
+          - Module 08 — Les fonctions:
+              - Présentation: tp/11-initiation-scripting-bash/module-08/index.md
+              - Correction TP 01: tp/11-initiation-scripting-bash/module-08/correction-tp-01.md
+              - TP 01 — Fonctions: tp/11-initiation-scripting-bash/module-08/tp-01-fonctions.md
+      - Initiation à PowerShell:
+          - Présentation: tp/12-initiation-powershell/index.md
+          - Module 01 — Initiation à PowerShell:
+              - Présentation: tp/12-initiation-powershell/module-01/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-01/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-01/demonstrations.md
+              - TP 01 — Premières commandes: tp/12-initiation-powershell/module-01/tp-01-premieres-commandes.md
+          - "Module 02 — PowerShell : langage objet":
+              - Présentation: tp/12-initiation-powershell/module-02/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-02/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-02/demonstrations.md
+              - TP 01 — Objet: tp/12-initiation-powershell/module-02/tp-01-objet.md
+          - Module 03 — Manipuler des objets:
+              - Présentation: tp/12-initiation-powershell/module-03/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-03/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-03/demonstrations.md
+              - TP 01 — Manipuler des objets: tp/12-initiation-powershell/module-03/tp-01-manipuler-des-objets.md
+          - Module 04 — Les structures et variables:
+              - Présentation: tp/12-initiation-powershell/module-04/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-04/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-04/demonstrations.md
+              - TP 01 — Variables et structures: tp/12-initiation-powershell/module-04/tp-01-variables-et-structures.md
+          - Module 05 — Réalisation d’un script:
+              - Présentation: tp/12-initiation-powershell/module-05/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-05/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-05/demonstrations.md
+              - TP 01 — Outils pour le scripting: tp/12-initiation-powershell/module-05/tp-01-outils-pour-le-scripting.md
+          - Module 06 — S’authentifier et écrire des scripts de laboratoire:
+              - Présentation: tp/12-initiation-powershell/module-06/index.md
+              - Correction TP 01: tp/12-initiation-powershell/module-06/correction-tp-01.md
+              - Démonstrations: tp/12-initiation-powershell/module-06/demonstrations.md
+              - TP 01 — Activités pour aller plus loin: tp/12-initiation-powershell/module-06/tp-01-activites-pour-aller-plus-loin.md
+      - Virtualisation de serveurs:
+          - Présentation: tp/13-virtualisation-serveurs/index.md
+          - Module 02 — Les applications de virtualisation d’environnements sur un poste de travail:
+              - Présentation: tp/13-virtualisation-serveurs/module-02/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-02/correction-tp-01.md
+              - TP 01 — Workstation: tp/13-virtualisation-serveurs/module-02/tp-01-workstation.md
+          - Module 04 — Découverte d’Hyper-V:
+              - Présentation: tp/13-virtualisation-serveurs/module-04/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-04/correction-tp-01.md
+              - TP 01 — Hyper-V: tp/13-virtualisation-serveurs/module-04/tp-01-hyper-v.md
+          - Module 05 — Les composantes d’une infrastructure vSphere:
+              - Présentation: tp/13-virtualisation-serveurs/module-05/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-05/correction-tp-01.md
+              - TP 01: tp/13-virtualisation-serveurs/module-05/tp-01.md
+          - Module 06 — Gestion du réseau vSphere:
+              - Présentation: tp/13-virtualisation-serveurs/module-06/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-06/correction-tp-01.md
+              - TP 01: tp/13-virtualisation-serveurs/module-06/tp-01.md
+          - Module 07 — Gestion du stockage:
+              - Présentation: tp/13-virtualisation-serveurs/module-07/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-07/correction-tp-01.md
+              - TP 01: tp/13-virtualisation-serveurs/module-07/tp-01.md
+          - Module 08 — Gestion du datacenter:
+              - Présentation: tp/13-virtualisation-serveurs/module-08/index.md
+              - Correction TP 01: tp/13-virtualisation-serveurs/module-08/correction-tp-01.md
+              - Correction TP 02: tp/13-virtualisation-serveurs/module-08/correction-tp-02.md
+              - TP 01: tp/13-virtualisation-serveurs/module-08/tp-01.md
+              - TP 02: tp/13-virtualisation-serveurs/module-08/tp-02.md
+      - Messagerie Cloud:
+          - Présentation: tp/14-messagerie-cloud/index.md
+          - Module 01 — Les composantes du Cloud et de Microsoft 365:
+              - Présentation: tp/14-messagerie-cloud/module-01/index.md
+              - Correction TP 01: tp/14-messagerie-cloud/module-01/correction-tp-01.md
+              - Correction TP 02: tp/14-messagerie-cloud/module-01/correction-tp-02.md
+              - TP 01: tp/14-messagerie-cloud/module-01/tp-01.md
+              - TP 02: tp/14-messagerie-cloud/module-01/tp-02.md
+          - Module 02 — Administration Microsoft 365:
+              - Présentation: tp/14-messagerie-cloud/module-02/index.md
+              - Correction TP 01: tp/14-messagerie-cloud/module-02/correction-tp-01.md
+              - Correction TP 02: tp/14-messagerie-cloud/module-02/correction-tp-02.md
+              - TP 01: tp/14-messagerie-cloud/module-02/tp-01.md
+              - TP 02: tp/14-messagerie-cloud/module-02/tp-02.md
+          - Module 03 — Administration Microsoft 365 — reprise documentaire du module 2:
+              - Présentation: tp/14-messagerie-cloud/module-03/index.md
+              - Correction TP 01: tp/14-messagerie-cloud/module-03/correction-tp-01.md
+              - Correction TP 02: tp/14-messagerie-cloud/module-03/correction-tp-02.md
+              - TP 01: tp/14-messagerie-cloud/module-03/tp-01.md
+              - TP 02: tp/14-messagerie-cloud/module-03/tp-02.md
+          - Module 04 — Services complémentaires:
+              - Présentation: tp/14-messagerie-cloud/module-04/index.md
+              - Correction TP 01: tp/14-messagerie-cloud/module-04/correction-tp-01.md
+              - Correction TP 02: tp/14-messagerie-cloud/module-04/correction-tp-02.md
+              - TP 01: tp/14-messagerie-cloud/module-04/tp-01.md
+              - TP 02: tp/14-messagerie-cloud/module-04/tp-02.md
+      - Sauvegarde et Restauration:
+          - Présentation: tp/16-sauvegarde-et-restauration/index.md
+          - Module 01 — Concept, enjeux et définition:
+              - Présentation: tp/16-sauvegarde-et-restauration/module-01/index.md
+              - Énoncés: tp/16-sauvegarde-et-restauration/module-01/enonces.md
+              - Corrections: tp/16-sauvegarde-et-restauration/module-01/corrections.md
+              - Proposition de correction: tp/16-sauvegarde-et-restauration/module-01/proposition-correction.md
+          - Module 02 — Types de sauvegarde:
+              - Présentation: tp/16-sauvegarde-et-restauration/module-02/index.md
+              - Installation: tp/16-sauvegarde-et-restauration/module-02/installation.md
+              - Restauration: tp/16-sauvegarde-et-restauration/module-02/restauration.md
+              - Corrections — Installation: tp/16-sauvegarde-et-restauration/module-02/corrections-installation.md
+              - Corrections — Restauration: tp/16-sauvegarde-et-restauration/module-02/corrections-restauration.md
+              - Proposition de correction — Installation: tp/16-sauvegarde-et-restauration/module-02/proposition-correction-installation.md
+              - Proposition de correction — Restauration: tp/16-sauvegarde-et-restauration/module-02/proposition-correction-restauration.md
+          - Module 03 — Gestion du stockage:
+              - Présentation: tp/16-sauvegarde-et-restauration/module-03/index.md
+              - Énoncés: tp/16-sauvegarde-et-restauration/module-03/enonces.md
+              - Corrections: tp/16-sauvegarde-et-restauration/module-03/corrections.md
+              - Proposition de correction: tp/16-sauvegarde-et-restauration/module-03/proposition-correction.md
+          - Module 04 — La redondance de données et le RAID:
+              - Présentation: tp/16-sauvegarde-et-restauration/module-04/index.md
+              - Énoncés: tp/16-sauvegarde-et-restauration/module-04/enonces.md
+              - Corrections: tp/16-sauvegarde-et-restauration/module-04/corrections.md
+              - Proposition de correction: tp/16-sauvegarde-et-restauration/module-04/proposition-correction.md
+          - Propositions: tp/16-sauvegarde-et-restauration/propositions.md
+      - Réseau et Sécurité:
+          - Présentation: tp/17-reseau-et-securite/index.md
+          - Module 01 — Flux de sorties vers Internet:
+              - Présentation: tp/17-reseau-et-securite/module-01/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-01/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-01/corrections.md
+          - Module 02 — Configuration du pare-feu pfSense:
+              - Présentation: tp/17-reseau-et-securite/module-02/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-02/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-02/corrections.md
+          - Module 03 — Configuration du NAT:
+              - Présentation: tp/17-reseau-et-securite/module-03/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-03/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-03/corrections.md
+          - Module 04 — Services hébergés dans une DMZ:
+              - Présentation: tp/17-reseau-et-securite/module-04/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-04/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-04/corrections.md
+          - Module 05 — Sécuriser le surf Internet:
+              - Présentation: tp/17-reseau-et-securite/module-05/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-05/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-05/corrections.md
+          - Module 06 — Certificats et PKI:
+              - Présentation: tp/17-reseau-et-securite/module-06/index.md
+              - TP6 — Certificats autosignés:
+                  - Présentation: tp/17-reseau-et-securite/module-06/tp6/index.md
+                  - Énoncés: tp/17-reseau-et-securite/module-06/tp6/enonces.md
+                  - Corrections: tp/17-reseau-et-securite/module-06/tp6/corrections.md
+              - TP7 — Certificat ADCS:
+                  - Présentation: tp/17-reseau-et-securite/module-06/tp7/index.md
+                  - Énoncés: tp/17-reseau-et-securite/module-06/tp7/enonces.md
+                  - Corrections: tp/17-reseau-et-securite/module-06/tp7/corrections.md
+          - Module 07 — Télétravail:
+              - Présentation: tp/17-reseau-et-securite/module-07/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-07/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-07/corrections.md
+          - Module 08 — VPN site à site:
+              - Présentation: tp/17-reseau-et-securite/module-08/index.md
+              - Énoncés: tp/17-reseau-et-securite/module-08/enonces.md
+              - Corrections: tp/17-reseau-et-securite/module-08/corrections.md
+      - "Services transverses Microsoft (RDS/WDS)":
+          - Présentation: tp/18-services-transverses-microsoft/index.md
+          - Module 01 — Mise en place de l’infrastructure:
+              - Présentation: tp/18-services-transverses-microsoft/module-01/index.md
+              - Énoncés: tp/18-services-transverses-microsoft/module-01/enonces.md
+              - Corrections: tp/18-services-transverses-microsoft/module-01/corrections.md
+          - Module 02 — Remote Desktop Services:
+              - Présentation: tp/18-services-transverses-microsoft/module-02/index.md
+              - Énoncés: tp/18-services-transverses-microsoft/module-02/enonces.md
+              - Corrections: tp/18-services-transverses-microsoft/module-02/corrections.md
+          - Module 03 — Publication d’applications:
+              - Présentation: tp/18-services-transverses-microsoft/module-03/index.md
+              - Énoncés: tp/18-services-transverses-microsoft/module-03/enonces.md
+              - Corrections: tp/18-services-transverses-microsoft/module-03/corrections.md
+          - Module 04 — Déploiement d’un système d’exploitation:
+              - Présentation: tp/18-services-transverses-microsoft/module-04/index.md
+              - Énoncés: tp/18-services-transverses-microsoft/module-04/enonces.md
+              - Corrections: tp/18-services-transverses-microsoft/module-04/corrections.md
+          - Module 05 — Windows Deployment Services:
+              - Présentation: tp/18-services-transverses-microsoft/module-05/index.md
+              - Énoncés: tp/18-services-transverses-microsoft/module-05/enonces.md
+              - Corrections: tp/18-services-transverses-microsoft/module-05/corrections.md
+          - Module 06 — Microsoft Deployment Toolkit:
+              - Présentation: tp/18-services-transverses-microsoft/module-06/index.md
+              - TP1:
+                  - Présentation: tp/18-services-transverses-microsoft/module-06/tp1/index.md
+                  - Énoncés: tp/18-services-transverses-microsoft/module-06/tp1/enonces.md
+                  - Corrections: tp/18-services-transverses-microsoft/module-06/tp1/corrections.md
+              - TP2:
+                  - Présentation: tp/18-services-transverses-microsoft/module-06/tp2/index.md
+                  - Énoncés: tp/18-services-transverses-microsoft/module-06/tp2/enonces.md
+                  - Corrections: tp/18-services-transverses-microsoft/module-06/tp2/corrections.md
 
   - Exercices:
       - Présentation: exercices/index.md
