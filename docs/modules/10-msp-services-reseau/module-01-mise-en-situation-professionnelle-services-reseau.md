@@ -18,10 +18,24 @@ D’après l’énoncé et la fiche de révision du site :
 
 Repères déjà notés sur le site : installer AD DS et DNS sur Windows Server 1, tester SSH vers Debian. La durée source de l’épreuve est d’environ 4,5 jours ; relever les paramètres fournis (`D`, `XY`, WAN) puis traiter les étapes dans l’ordre.
 
-## Les cours à rouvrir
+## Les cours liés à cette MSP
 
-- [Services réseau en environnement Microsoft](../09-services-reseaux-en-environnement-microsoft/index.md) — Active Directory, stratégies de groupe, DHCP, DNS
-- [Services réseau en environnement Linux](../15-services-reseau-en-environnement-linux/index.md) — adressage, routage, administration à distance, DNS, DHCP
+Les deux cours principaux réunis par l’épreuve :
+
+- [Services réseau en environnement Microsoft](../09-services-reseaux-en-environnement-microsoft/index.md) — administration Windows, Active Directory, stratégies de groupe, routage, DHCP, DNS
+- [Services réseau en environnement Linux](../15-services-reseau-en-environnement-linux/index.md) — adressage, routage et traduction d’adresses, administration à distance, DNS, DHCP
+
+Branchement par étape de l’énoncé, vers les modules précis à rouvrir :
+
+| Étape de la MSP | Cours liés |
+|---|---|
+| Infrastructure, adressage, connectivité | [Bases des réseaux — adressage IPv4](../01-bases-reseaux/module-03-l-adressage-ipv4.md) · [Bases des réseaux — premières commandes réseau](../01-bases-reseaux/module-05-les-premieres-commandes-reseau.md) · [Virtualisation — gestion du réseau vSphere](../13-virtualisation-serveurs/module-06.md) |
+| DHCP, DNS et domaine côté Microsoft | [Active Directory](../09-services-reseaux-en-environnement-microsoft/module-02-module-02.md) · [DHCP Microsoft](../09-services-reseaux-en-environnement-microsoft/module-05-module-05.md) · [DNS Microsoft](../09-services-reseaux-en-environnement-microsoft/module-06-module-06.md) |
+| DHCP, DNS et routage côté Linux | [Adressage réseau Linux](../15-services-reseau-en-environnement-linux/module-02-adressage-reseau.md) · [Routage et traduction d’adresses](../15-services-reseau-en-environnement-linux/module-03-routage-et-traduction-d-adresses.md) · [DHCP Linux](../15-services-reseau-en-environnement-linux/module-06-dhcp.md) · [DNS autoritaire sur zone](../15-services-reseau-en-environnement-linux/module-07-dns-autoritaire-sur-zone.md) |
+| Stockage et accès | [Systèmes clients — gestion du stockage](../02-systemes-clients-microsoft/module-04-la-gestion-du-stockage.md) · [Sécurité NTFS et ACL](../02-systemes-clients-microsoft/module-06-la-securite-ntfs-et-les-acl.md) · [Partage de ressources](../02-systemes-clients-microsoft/module-08-le-partage-de-ressources.md) · [Redondance de données et RAID](../16-sauvegarde-et-restauration/module-04-redondance-de-donnees-raid.md) |
+| GPO | [Stratégies de groupe](../09-services-reseaux-en-environnement-microsoft/module-03-module-03.md) · [Stratégies de groupe locales](../02-systemes-clients-microsoft/module-13-les-strategies-de-groupe-local.md) |
+| Redondance | [DHCP Microsoft](../09-services-reseaux-en-environnement-microsoft/module-05-module-05.md) · [DHCP Linux](../15-services-reseau-en-environnement-linux/module-06-dhcp.md) · [Active Directory](../09-services-reseaux-en-environnement-microsoft/module-02-module-02.md) · [DNS autoritaire sur zone](../15-services-reseau-en-environnement-linux/module-07-dns-autoritaire-sur-zone.md) |
+| Administration à distance | [Administration à distance Linux (SSH)](../15-services-reseau-en-environnement-linux/module-04-administration-a-distance.md) · [Administration Windows](../09-services-reseaux-en-environnement-microsoft/module-01-module-01.md) · [Administration Debian — gestion du réseau](../05-administration-debian-gnu-linux/module-05-gestion-du-reseau.md) |
 
 ## Traiter l’épreuve
 
