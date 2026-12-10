@@ -2,12 +2,18 @@
 
 Installer, démarrer, maintenir et administrer un système Debian, du réseau au stockage et aux permissions.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/administration-linux/index.md){ .md-button }
+[Révisions](../../revision/administration-linux/index.md){ .md-button }
+</div>
+
 <div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/#p-97a5760ccb8400b7"><span>Parcours TSSR</span><strong>13 → 17 juillet 2026</strong><small>CHAUSSIER Alexandre · Première partie</small></a><a href="../../parcours-tssr/#p-5752295afb89dc42"><span>Parcours TSSR</span><strong>20 → 24 juillet 2026</strong><small>GRELIER François · Seconde partie</small></a></div>
 
 !!! warning "Périmètre et versions"
     Les supports d’installation ciblent Debian 11 et certaines diapositives citent Debian 12. La version stable officielle au contrôle du 4 novembre 2026 est Debian 13 « trixie » ; les concepts restent valables, mais les écrans, dépôts et versions de paquets doivent être adaptés. Référence : [Versions Debian](https://www.debian.org/releases/).
 
-## Progression officielle
+## Modules
 
 | Module | Intitulé | Accès |
 |---|---|---|

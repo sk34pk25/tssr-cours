@@ -2,6 +2,14 @@
 
 Le parcours va des types d’hyperviseurs à la gestion d’un datacenter vSphere. Les ateliers 1 à 7 réutilisent les VM, réseaux et stockages montés aux étapes précédentes. Chaque module associe les transcriptions des documents d’origine à un cours structuré avec des exemples et des contrôles.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/13-virtualisation-serveurs/index.md){ .md-button }
+[Révisions](../../revision/13-virtualisation-serveurs/index.md){ .md-button }
+</div>
+
+## Modules
+
 | Module | Objectif | TP | Révision |
 | --- | --- | --- | --- |
 | [01 · Présentation et types d’hyperviseurs](module-01.md) | Distinguer mutualisation, consolidation et rationalisation, puis situer le logiciel entre le matériel et les invités. | Inexistant | [Réviser](../../revision/13-virtualisation-serveurs/module-01.md) |

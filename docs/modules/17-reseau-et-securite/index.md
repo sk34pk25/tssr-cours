@@ -2,6 +2,12 @@
 
 Code de formation **TSSR0170**. Le cours se place dans le parcours juste après Sauvegarde et Restauration et avant Services transverses Microsoft. Il tient sur deux semaines.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/17-reseau-et-securite/index.md){ .md-button }
+[Révisions](../../revision/17-reseau-et-securite/index.md){ .md-button }
+</div>
+
 | Semaine | Dates | Formateur | Travaux |
 |---|---|---|---|
 | 1/2 | du 2 au 6 novembre 2026 | non renseigné | TP1 à TP5, modules 1 à 5 |
@@ -24,9 +30,11 @@ Aucun support de cours n’accompagne ce dossier. Chaque module indique donc **I
 
 Le dossier du module 6 contient le TP6 et le TP7. Ils restent deux travaux du module 06.
 
-## Semaine 1/2 — modules 1 à 5
+## Modules
 
-| Module | Intitulé | Documents |
+### Semaine 1/2 — modules 1 à 5
+
+| Module | Intitulé | Accès |
 |---|---|---|
 | 01 | Flux de sorties vers Internet | [Cours](module-01-flux-de-sorties-vers-internet.md) · [TP1](../../tp/17-reseau-et-securite/module-01/index.md) |
 | 02 | Configuration du pare-feu pfSense | [Cours](module-02-configuration-du-pare-feu-pfsense.md) · [TP2](../../tp/17-reseau-et-securite/module-02/index.md) |
@@ -34,9 +42,9 @@ Le dossier du module 6 contient le TP6 et le TP7. Ils restent deux travaux du mo
 | 04 | Services hébergés dans une DMZ | [Cours](module-04-services-heberges-dans-une-dmz.md) · [TP4](../../tp/17-reseau-et-securite/module-04/index.md) |
 | 05 | Sécuriser le surf Internet | [Cours](module-05-securiser-le-surf-internet.md) · [TP5](../../tp/17-reseau-et-securite/module-05/index.md) |
 
-## Semaine 2/2 — modules 6 à 8
+### Semaine 2/2 — modules 6 à 8
 
-| Module | Intitulé | Documents |
+| Module | Intitulé | Accès |
 |---|---|---|
 | 06 | Certificats autosignés et PKI privée ADCS | [Cours](module-06-certificats-autosignes-et-pki.md) · [TP6 et TP7](../../tp/17-reseau-et-securite/module-06/index.md) |
 | 07 | Télétravail, OpenVPN et WireGuard | [Cours](module-07-teletravail-openvpn-wireguard.md) · [TP8](../../tp/17-reseau-et-securite/module-07/index.md) |

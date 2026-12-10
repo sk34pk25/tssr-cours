@@ -2,13 +2,19 @@
 
 Installer le serveur, relier AD, organiser l’inventaire, traiter les tickets puis exploiter SQL et les extensions. La progression compte six modules réels, accompagnés de leurs supports, énoncés et corrections.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/glpi/index.md){ .md-button }
+[Révisions](../../revision/glpi/index.md){ .md-button }
+</div>
+
 ## Périmètre du laboratoire
 
 Les supports utilisent Debian 10, GLPI 9.5 et FusionInventory, avec PHP 7.3 dans le TP et 7.4 dans le cours. Les versions et incohérences historiques restent visibles dans Original ; Optimisé explique les commandes et choix à adapter. Pour un déploiement récent, consulter la [documentation GLPI](https://help.glpi-project.org/documentation) et son [inventaire natif](https://www.glpi-project.org/en/discover-native-glpi-inventory/).
 
-## Progression officielle
+## Modules
 
-| Module | Compétence | Accès |
+| Module | Intitulé | Accès |
 |---|---|---|
 | 01 | Présentation de l’environnement — Installation de GLPI | [Cours](module-01-presentation-de-l-environnement-installation-de-glpi.md) · [TP](../../tp/glpi/module-01/index.md) |
 | 02 | Authentification AD — Habilitations | [Cours](module-02-authentification-ad-habilitations.md) · [TP](../../tp/glpi/module-02/index.md) |

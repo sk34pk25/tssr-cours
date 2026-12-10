@@ -2,6 +2,12 @@
 
 Pratiquer les commandes et les mécanismes du shell à partir des onze ateliers documentés.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/utilisation-linux/index.md){ .md-button }
+[Révisions](../../revision/utilisation-linux/index.md){ .md-button }
+</div>
+
 <div class="tssr-index-meta"><span>Planning TSSR</span><strong>6 → 10 juillet 2026</strong><span>Formateur</span><a href="../../parcours-tssr/#p-abb81b3446a662d6">Voir la période dans le parcours</a></div>
 
 ## Périmètre des sources
@@ -10,9 +16,9 @@ Les sources disponibles comprennent 22 documents, soit les énoncés et correcti
 
 Le module additionnel Workstation est un doublon du support déjà rattaché à Systèmes clients Microsoft. Il n’est pas ajouté comme cours Linux. Les Kahoot existants conservent leurs liens et leur contenu.
 
-## Progression officielle
+## Modules
 
-| Module | Sujet | Accès |
+| Module | Intitulé | Accès |
 |---|---|---|
 | M01 | Source absente | Inexistant |
 | M02 | Source absente | Inexistant |

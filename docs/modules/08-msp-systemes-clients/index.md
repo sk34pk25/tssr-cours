@@ -4,9 +4,15 @@
 
 Mettre en place et documenter une maquette Windows et Debian : réseau, identités, stockage, permissions, impression, accès distant, sauvegardes et tableur.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/msp/module-01/index.md){ .md-button }
+[Révisions](../../revision/msp/module-01-msp-systemes-clients.md){ .md-button }
+</div>
+
 Le dossier de travail rassemble un énoncé de 14 pages, une note historique sur les mots de passe de 11 pages physiques, un ancien modèle de 143 pages, une solution adaptée de 27 pages et vingt ressources texte, scripts ou classeurs. Les versions divergentes restent identifiées. L’énoncé fixe les exigences. La solution adaptée guide la résolution et les écarts sont expliqués dans le cours.
 
-## Accès au dossier
+## Modules
 
 - [Module complet — Cours Original et Cours Optimisé IA](module-01-msp-systemes-clients.md)
 - [Travaux pratiques](../../tp/msp/module-01/index.md)
@@ -20,7 +26,7 @@ Le dossier de travail rassemble un énoncé de 14 pages, une note historique sur
 
 Les supports sont transcrits dans **Cours Original**. Les commandes, les scripts et la lecture des écarts sont présentés dans **Cours Optimisé IA** et les pages de correction.
 
-## Ressources de référence
+## Accès complémentaires
 
 - [Commandes Windows et PowerShell](../../commandes/windows-powershell.md)
 - [Commandes GNU/Linux](../../commandes/linux.md)

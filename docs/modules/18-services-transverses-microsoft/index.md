@@ -2,6 +2,12 @@
 
 Le cours tient sur une seule semaine du parcours, du 16 au 20 novembre 2026. Formateur : non renseigné.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/18-services-transverses-microsoft/index.md){ .md-button }
+[Révisions](../../revision/18-services-transverses-microsoft/index.md){ .md-button }
+</div>
+
 - [Période dans le parcours](../../parcours-tssr/index.md#p-921de965ef1176eb)
 
 ## Choix de présentation
@@ -16,7 +22,7 @@ Le cours tient sur une seule semaine du parcours, du 16 au 20 novembre 2026. For
 
 ## Modules
 
-| Module | Intitulé | Documents |
+| Module | Intitulé | Accès |
 |---|---|---|
 | 01 | Mise en place de l’infrastructure | [Cours](module-01-mise-en-place-de-linfrastructure.md) · [TP](../../tp/18-services-transverses-microsoft/module-01/index.md) |
 | 02 | Remote Desktop Services | [Cours](module-02-remote-desktop-services.md) · [TP](../../tp/18-services-transverses-microsoft/module-02/index.md) |

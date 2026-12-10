@@ -2,6 +2,12 @@
 
 Formation du 26 au 30 octobre 2026, formateur CHAUSSIER Alexandre. [Voir la période dans le parcours TSSR](../../parcours-tssr/index.md#p-9ed38a65dd1c1952)
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/16-sauvegarde-et-restauration/index.md){ .md-button }
+[Révisions](../../revision/16-sauvegarde-et-restauration/index.md){ .md-button }
+</div>
+
 Le cours suit quatre supports et cinq énoncés de travaux pratiques. Chaque module sépare la transcription des documents et une fiche pédagogique. Aucune correction n’accompagne ces énoncés : la page de corrigé indique **Inexistant**.
 
 !!! info "Lecture des documents"
@@ -9,7 +15,7 @@ Le cours suit quatre supports et cinq énoncés de travaux pratiques. Chaque mod
 
 ## Modules
 
-| Module | Intitulé du support | Documents |
+| Module | Intitulé | Accès |
 |---|---|---|
 | 01 | Concept, enjeux et définition | [Cours](module-01-concept-enjeux-et-definition.md) · [TP infrastructure](../../tp/16-sauvegarde-et-restauration/module-01/index.md) |
 | 02 | Types de sauvegarde | [Cours](module-02-types-de-sauvegarde.md) · [TP Backup Exec](../../tp/16-sauvegarde-et-restauration/module-02/index.md) |

@@ -2,12 +2,18 @@
 
 Comprendre la gestion des services, le cycle de vie ITIL étudié et son application au support.
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/itil/index.md){ .md-button }
+[Révisions](../../revision/itil/index.md){ .md-button }
+</div>
+
 <div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/#p-64564ea0aa1fbc61"><span>Première période</span><strong>3 → 7 août 2026</strong><small>Planning TSSR</small></a><a href="../../parcours-tssr/#p-2ec833e88735c434"><span>Seconde période</span><strong>10 → 14 août 2026</strong><small>Planning TSSR</small></a></div>
 
 !!! warning "Périmètre et versions"
     La progression suit principalement les publications du cycle de vie ITIL v3, complétées par une introduction à ITIL 4. Cette structure historique est conservée pour suivre les supports. Le module 01 distingue ce périmètre du référentiel et des certifications actuels, notamment ITIL (Version 5).
 
-## Progression officielle
+## Modules
 
 | Module | Intitulé | Accès |
 |---|---|---|

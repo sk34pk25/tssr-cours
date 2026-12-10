@@ -2,6 +2,12 @@
 
 Formation du 19 au 23 octobre 2026. [Voir la période dans le parcours TSSR](../../parcours-tssr/index.md#p-725d069b25b05b2d)
 
+<div class="tssr-hero__actions" markdown>
+[Cours](#modules){ .md-button .md-button--primary }
+[Travaux pratiques](../../tp/14-messagerie-cloud/index.md){ .md-button }
+[Révisions](../../revision/14-messagerie-cloud/index.md){ .md-button }
+</div>
+
 ## Modules
 
 1. [Les composantes du Cloud et de Microsoft 365](module-01.md)
