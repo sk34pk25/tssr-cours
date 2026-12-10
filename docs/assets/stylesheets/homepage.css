@@ -270,3 +270,8 @@ body[data-tssr-page="home"] .md-content__inner > h1:first-child {
 .tssr-quick-grid .twemoji {
   font-size: 1.5rem;
 }
+
+/* Cartes des 18 cours sur l'accueil : plus compactes que les cartes modules */
+.tssr-course-grid .tssr-module-card {
+  min-height: 7.5rem;
+}
