@@ -205,6 +205,18 @@ Présentation
 
 #### Les types d’hyperviseurs
 
+**Schéma — hyperviseur de type 1 contre type 2**
+
+```mermaid
+flowchart TD
+    subgraph T1["Type 1 — fait office de système d'exploitation"]
+        A1["Machines virtuelles"] --> A2["Hyperviseur"] --> A3["Matériel"]
+    end
+    subgraph T2["Type 2 — application sur un système d'exploitation"]
+        B1["Machines virtuelles"] --> B2["Hyperviseur (VirtualBox)"] --> B3["Système d'exploitation"] --> B4["Matériel"]
+    end
+```
+
 | Repère du support | L’hyperviseur de type 1 | L’hyperviseur de type 2 |
 | --- | --- | --- |
 | Couches du schéma | Machines virtuelles → module de translation binaire → hyperviseur → binaire → matériel | Machines virtuelles → hyperviseur (VirtualBox) → applications → OS → matériel |

@@ -18,6 +18,20 @@ Semaine **1/2**.
 
     Héberger un service web dans la DMZ et le rendre accessible depuis l’intérieur comme depuis l’extérieur.
 
+    **Illustration IA / externe au cours — schéma pédagogique de synthèse.**
+
+    **Schéma — les deux chemins d'accès au serveur web en DMZ**
+
+    ```mermaid
+    flowchart TD
+        D1["Depuis l'extérieur — accès avec l'IP du WAN"]
+        D2["Redirection NAT depuis le WAN"]
+        D3["Depuis l'intérieur — URL avec le FQDN extra.votrenom.lab"]
+        D4["Serveur web Apache hébergé dans la DMZ"]
+        D1 --> D2 --> D4
+        D3 --> D4
+    ```
+
     ## Notions clés des corrections
 
     | Notion | Ce que le TP met en place |

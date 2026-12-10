@@ -18,6 +18,19 @@ Semaine **1/2**.
 
     Comprendre la redirection NAT dans pfSense : publier un service interne vers l’extérieur de façon contrôlée, ici le bureau à distance vers SRV-MBR.
 
+    **Illustration IA / externe au cours — schéma pédagogique de synthèse.**
+
+    **Schéma — le chemin de la connexion bureau à distance**
+
+    ```mermaid
+    flowchart TD
+        N1["Client de test externe (binôme ou VM CLT-NAT)"]
+        N2["Carte WAN de pfSense — règles de pare-feu du TP1"]
+        N3["Redirection NAT — le protocole RDP est redirigé vers l'alias de SRV-MBR"]
+        N4["SRV-MBR — bureau à distance activé pour le groupe GG-IT"]
+        N1 --> N2 --> N3 --> N4
+    ```
+
     ## Notions clés des corrections
 
     | Notion | Ce que le TP met en place |

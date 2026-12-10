@@ -73,6 +73,20 @@ Le modèle OSI (Open Systems Interconnection) est une norme qui définit comment
 
 Cette segmentation permet de structurer les processus réseau et de faciliter le développement et le débogage des protocoles réseau.
 
+**Schéma — la pile des 7 couches du modèle OSI**
+
+```mermaid
+flowchart TD
+    C7["7 · Application — services réseau aux applications (web, e-mails, fichiers)"]
+    C6["6 · Présentation — format standardisé, chiffrement, compression"]
+    C5["5 · Session — gestion de la communication entre client et serveur"]
+    C4["4 · Transport — transport fiable, segmentation, contrôle d'erreurs"]
+    C3["3 · Réseau — acheminement des paquets, adresses IP"]
+    C2["2 · Liaison de données — transmission sur le lien, adresses MAC"]
+    C1["1 · Physique — bits transmis en signaux sur le support"]
+    C7 --> C6 --> C5 --> C4 --> C3 --> C2 --> C1
+```
+
 ## Le PDU (Protocol Data Unit) : Qu’est-ce que c’est ?
 
 !!! note "À retenir"
@@ -227,6 +241,19 @@ Rôle : Fournir des services réseau aux applications utilisées par l'utilisate
 ## Protocoles :
 
 HTTP/HTTPS (Hypertext Transfer Protocol / Secure) : Protocole utilisé pour naviguer sur le web. FTP (File Transfer Protocol) : Protocole de transfert de fichiers. SMTP (Simple Mail Transfer Protocol) : Utilisé pour l’envoi d’emails. DNS (Domain Name System) : Traduit les noms de domaine en adresses IP.
+
+
+**Schéma — le chemin d'un e-mail, de l'application aux bits**
+
+```mermaid
+flowchart TD
+    E1["1 · Application — l'utilisateur compose l'e-mail, envoi par SMTP (APDU)"]
+    E2["2 · Transport — segment TCP, port 25 pour SMTP, contrôle d'erreurs"]
+    E3["3 · Réseau — paquet avec les adresses IP source et destination"]
+    E4["4 · Liaison de données — trame avec les adresses MAC source et destination"]
+    E5["5 · Physique — les bits partent en signaux sur le support"]
+    E1 --> E2 --> E3 --> E4 --> E5
+```
 
 Exemple : l'encapsulation lors d'un envoi de mail
 
