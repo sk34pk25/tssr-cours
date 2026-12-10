@@ -16,10 +16,37 @@
 
 {% block scripts %}
   {{ super() }}
-  <script src="{{ 'assets/javascripts/mermaid.min.js' | url }}"></script>
   <script>
+    /* Mermaid pèse ~3,6 Mo : on ne le charge que sur les pages qui
+       contiennent réellement un schéma, jamais sur les autres. */
+    var tssrMermaidLoading = null;
+    function loadTssrMermaid() {
+      if (typeof mermaid !== "undefined") return Promise.resolve();
+      if (!tssrMermaidLoading) {
+        tssrMermaidLoading = new Promise(function (resolve, reject) {
+          var script = document.createElement("script");
+          script.src = "{{ 'assets/javascripts/mermaid.min.js' | url }}";
+          script.onload = resolve;
+          script.onerror = function () {
+            tssrMermaidLoading = null;
+            reject(new Error("Chargement de Mermaid impossible"));
+          };
+          document.head.appendChild(script);
+        });
+      }
+      return tssrMermaidLoading;
+    }
     window.renderTssrMermaid = function (root) {
-      if (typeof mermaid === "undefined") return;
+      var scope = root && root.querySelectorAll ? root : document;
+      if (!scope.querySelector(".mermaid")) return;
+      if (typeof mermaid === "undefined") {
+        loadTssrMermaid().then(function () {
+          window.renderTssrMermaid();
+        }).catch(function (error) {
+          console.error("Mermaid load error:", error && error.message ? error.message : error);
+        });
+        return;
+      }
       mermaid.initialize({
         startOnLoad: false,
         securityLevel: "strict",
@@ -27,7 +54,6 @@
         fontFamily: "Inter, system-ui, sans-serif",
         flowchart: { htmlLabels: true, curve: "basis" }
       });
-      var scope = root && root.querySelectorAll ? root : document;
       var diagrams = Array.from(scope.querySelectorAll(".mermaid:not([data-processed='true'])")).filter(function (diagram) {
         return !!(diagram.offsetWidth || diagram.offsetHeight || diagram.getClientRects().length);
       });

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 from build_glossary import OUTPUT, load_data, render_page, validate
 from markdown_security import MarkdownSecurityExtension
 from parcours_catalog import model, reorder_courses
@@ -41,6 +43,34 @@ def on_page_markdown(markdown, *, page, config, files):
                 '    Le planning complet et ses états actualisés sont disponibles dans '
                 '[Parcours TSSR](../parcours-tssr/index.md).\n\n' + markdown)
     return markdown
+
+
+_IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
+
+
+def on_page_content(html, *, page, config, files):  # noqa: ARG001 - MkDocs hook signature
+    """Différer les images hors premier écran, sans en retirer aucune.
+
+    La première image de la page garde un chargement immédiat (affichage
+    principal), les suivantes passent en chargement différé natif, sauf
+    si un attribut loading est déjà présent.
+    """
+    seen = 0
+
+    def defer(match: re.Match) -> str:
+        nonlocal seen
+        seen += 1
+        tag = match.group(0)
+        if seen == 1 or "loading=" in tag.lower():
+            return tag
+        extra = ' loading="lazy"'
+        if "decoding=" not in tag.lower():
+            extra += ' decoding="async"'
+        if tag.rstrip().endswith("/>"):
+            return tag.rstrip()[:-2].rstrip() + extra + " />"
+        return tag[:-1].rstrip() + extra + ">"
+
+    return _IMG_TAG.sub(defer, html)
 
 
 def on_pre_build(*, config) -> None:  # noqa: ARG001 - MkDocs hook signature
