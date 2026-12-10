@@ -102,6 +102,60 @@
     container.insertBefore(button, toc);
   }
 
+  function setupTabs() {
+    /* Onglets en vrai motif ARIA : rôles, état sélectionné, flèches du
+       clavier. Sans JavaScript, les étiquettes et radios d'origine
+       continuent de fonctionner tels quels. */
+    document.querySelectorAll(".tabbed-set:not([data-tssr-tabs-ready])").forEach((set) => {
+      const labelsBox = set.querySelector(":scope > .tabbed-labels");
+      const content = set.querySelector(":scope > .tabbed-content");
+      if (!labelsBox || !content) return;
+      const labels = Array.from(labelsBox.querySelectorAll(":scope > label"));
+      const blocks = Array.from(content.querySelectorAll(":scope > .tabbed-block"));
+      const inputs = Array.from(set.querySelectorAll(":scope > input[type='radio']"));
+      if (!labels.length || labels.length !== blocks.length) return;
+      set.dataset.tssrTabsReady = "true";
+      labelsBox.setAttribute("role", "tablist");
+
+      function sync() {
+        labels.forEach((label, index) => {
+          const selected = inputs[index] ? inputs[index].checked : index === 0;
+          label.setAttribute("aria-selected", String(selected));
+          label.tabIndex = selected ? 0 : -1;
+        });
+      }
+
+      labels.forEach((label, index) => {
+        const block = blocks[index];
+        if (!label.id) label.id = `${(set.dataset.tabs || "onglets").replace(/[^a-zA-Z0-9_-]/g, "-")}-etiquette-${index + 1}-${Math.random().toString(36).slice(2, 8)}`;
+        if (!block.id) block.id = `${label.id}-panneau`;
+        label.setAttribute("role", "tab");
+        label.setAttribute("aria-controls", block.id);
+        block.setAttribute("role", "tabpanel");
+        block.setAttribute("aria-labelledby", label.id);
+        block.tabIndex = 0;
+        if (inputs[index]) {
+          inputs[index].tabIndex = -1;
+          inputs[index].setAttribute("aria-hidden", "true");
+          inputs[index].addEventListener("change", sync);
+        }
+        label.addEventListener("keydown", (event) => {
+          let target = null;
+          if (event.key === "ArrowRight") target = labels[(index + 1) % labels.length];
+          else if (event.key === "ArrowLeft") target = labels[(index - 1 + labels.length) % labels.length];
+          else if (event.key === "Home") target = labels[0];
+          else if (event.key === "End") target = labels[labels.length - 1];
+          else if (event.key === "Enter" || event.key === " ") target = label;
+          if (!target) return;
+          event.preventDefault();
+          target.click();
+          target.focus();
+        });
+      });
+      sync();
+    });
+  }
+
   function enhancePdfViewers() {
     document.querySelectorAll(".tssr-pdf-embed[data-tssr-pdf-src]:not([data-tssr-pdf-ready])").forEach((container) => {
       try {
@@ -155,6 +209,7 @@
 
   function enhancePage() {
     classifyPage();
+    setupTabs();
     setupTocToggle();
     enhancePdfViewers();
     revealCurrentSourceAnchor();

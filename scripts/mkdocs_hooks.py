@@ -49,7 +49,7 @@ _IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
 
 
 def on_page_content(html, *, page, config, files):  # noqa: ARG001 - MkDocs hook signature
-    """Différer les images hors premier écran, sans en retirer aucune.
+    """Images différées et étiquettes d'accessibilité, sans rien retirer.
 
     La première image de la page garde un chargement immédiat (affichage
     principal), les suivantes passent en chargement différé natif, sauf
@@ -70,7 +70,36 @@ def on_page_content(html, *, page, config, files):  # noqa: ARG001 - MkDocs hook
             return tag.rstrip()[:-2].rstrip() + extra + " />"
         return tag[:-1].rstrip() + extra + ">"
 
-    return _IMG_TAG.sub(defer, html)
+    html = _IMG_TAG.sub(defer, html)
+    html = _label_table_headers(html)
+    return _label_diagrams(html)
+
+
+_THEAD = re.compile(r"<thead\b[^>]*>.*?</thead>", re.IGNORECASE | re.DOTALL)
+_TH_TAG = re.compile(r"<th\b(?![^>]*\bscope=)([^>]*)>", re.IGNORECASE)
+_MERMAID_DIV = re.compile(r'<div class="mermaid">', re.IGNORECASE)
+
+
+def _label_table_headers(html: str) -> str:
+    """Portée explicite des en-têtes de colonnes pour les lecteurs d'écran."""
+
+    def add_scope(match: re.Match) -> str:
+        return _TH_TAG.sub(r'<th scope="col"\1>', match.group(0))
+
+    return _THEAD.sub(add_scope, html)
+
+
+def _label_diagrams(html: str) -> str:
+    """Les schémas sont annoncés comme tels, pas lus comme du code source.
+
+    Le texte du schéma reste dans la page (repli sans JavaScript) ; seul
+    l'arbre d'accessibilité le présente comme une image étiquetée, le
+    contenu étant expliqué par le texte du cours autour du schéma.
+    """
+    return _MERMAID_DIV.sub(
+        '<div class="mermaid" role="img" aria-label="Schéma illustrant le texte du cours">',
+        html,
+    )
 
 
 def on_pre_build(*, config) -> None:  # noqa: ARG001 - MkDocs hook signature

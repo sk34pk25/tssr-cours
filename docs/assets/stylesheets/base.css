@@ -168,3 +168,71 @@ summary:focus-visible,
   background: var(--tssr-border-strong);
   background-clip: padding-box;
 }
+
+/* Accessibilité : aucun changement visuel hors focus clavier. */
+
+/* Le focus doit aussi se voir sur les listes déroulantes et zones de texte. */
+select:focus-visible,
+textarea:focus-visible {
+  border-radius: var(--tssr-radius-sm);
+  outline: 2px solid var(--tssr-primary);
+  outline-offset: 3px;
+  box-shadow: var(--tssr-shadow-focus);
+}
+
+/* Onglets (Cours Original / Cours Optimisé IA) : les boutons radio restent
+   atteignables au clavier au lieu d'être retirés de la tabulation.
+   Ils demeurent invisibles ; le contour de focus entoure les étiquettes. */
+.md-typeset .tabbed-set {
+  position: relative;
+}
+
+.md-typeset .tabbed-set > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.md-typeset .tabbed-set > input[type="radio"]:focus-visible ~ .tabbed-labels {
+  border-radius: var(--tssr-radius-sm);
+  outline: 2px solid var(--tssr-primary);
+  outline-offset: 3px;
+}
+
+.md-typeset .tabbed-labels > label:focus-visible {
+  border-radius: var(--tssr-radius-sm);
+  outline: 2px solid var(--tssr-primary);
+  outline-offset: -2px;
+}
+
+/* Mouvement réduit : plus d'animations ni de défilement animé. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Mode contraste forcé (Windows) : le focus reste visible. */
+@media (forced-colors: active) {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  summary:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible,
+  .md-typeset .tabbed-set > input[type="radio"]:focus-visible ~ .tabbed-labels,
+  .md-typeset .tabbed-labels > label:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 3px;
+    box-shadow: none;
+  }
+}
