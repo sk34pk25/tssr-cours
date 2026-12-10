@@ -1,17 +1,33 @@
 # Module 07 — Connecter les collaborateurs pour le télétravail
 
-Semaine **2/2**. Support de cours : **Inexistant**.
+Semaine **2/2**.
 
 [Énoncé](../../tp/17-reseau-et-securite/module-07/enonces.md) · [Correction](../../tp/17-reseau-et-securite/module-07/corrections.md) · [Révision](../../revision/17-reseau-et-securite/module-07.md) · [Kahoot — 20 questions](../../kahoot/17-reseau-et-securite-module-07.md)
 
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-07/index.md)
 
 === "Cours Original"
-    Support de cours : **Inexistant**.
+    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-07/index.md)
 
 === "Cours Optimisé IA"
-    Support de cours : **Inexistant**.
+    Fiche de synthèse tirée des corrections des travaux pratiques, sans ajout extérieur.
 
-    [Travaux pratiques](../../tp/17-reseau-et-securite/module-07/index.md)
+    ## Objectif
+
+    Sécuriser les connexions à distance des collaborateurs avec deux VPN sur pfSense : OpenVPN, puis WireGuard.
+
+    ## Notions clés des corrections
+
+    | Notion | Ce que le TP met en place |
+    | --- | --- |
+    | OpenVPN | Autorité de certification et certificat serveur, authentification LDAP |
+    | Client OpenVPN | Fichier d’installation et de configuration échangé entre binômes, installé sur le client Windows, connexion testée chacun son tour |
+    | WireGuard | Paramétrer WireGuard et le pair pour le client de test, renouveler les clés privée et publique, adapter le fichier de configuration |
+    | Test | Activer WireGuard et se connecter au serveur web en SSH |
+
+    ## Pièges relevés dans les corrections
+
+    - Si l’authentification LDAP d’un TP précédent n’existe plus, la remettre en place avant de tester OpenVPN.
+    - Après renouvellement des clés WireGuard, adapter la configuration des deux côtés.
