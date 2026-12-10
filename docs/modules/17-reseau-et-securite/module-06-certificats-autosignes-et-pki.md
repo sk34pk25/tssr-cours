@@ -7,7 +7,7 @@ Semaine **2/2**.
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-06/index.md)
 
 === "Cours Original"
-    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-06/index.md)
 
@@ -22,12 +22,12 @@ Semaine **2/2**.
 
     | Notion | Ce que le TP met en place |
     | --- | --- |
-    | TP6 · Sites | Publier les deux sites du TP sur IIS et sur Apache, tester depuis les postes clients |
-    | TP6 · Autosigné | Créer un certificat autosigné par site, modifier la configuration des sites, retester en HTTPS depuis les clients |
+    | TP6 · Sites | Publier deux sites sur IIS et deux sites sur SRV-WEB (Apache), tester depuis les postes clients |
+    | TP6 · Autosigné | Côté IIS, créer un certificat autosigné pour les deux sites ; côté SRV-WEB (Apache), créer des certificats autosignés pour les deux sites ; modifier la configuration des sites et retester en HTTPS depuis les clients |
     | TP6 · OpenSSL | Exemple du TP : `openssl genrsa -out internet.votrenom.lab.key 2048` |
     | TP7 · PKI ADCS | Infrastructure à clés publiques sur le serveur Windows : autorité de certification du domaine, certificats signés par le CA de SRV-CD pour les sites et le routeur |
 
     ## Pièges relevés dans les corrections
 
-    - Un certificat autosigné chiffre le trafic mais n’est pas reconnu par les clients ; un certificat émis par le CA du domaine est de confiance pour les postes du domaine.
+    - Dans le TP7, l’objectif est un certificat de confiance émis par le CA de SRV-CD, avec un site fiable (le cadenas).
     - Tester l’accès aux sites depuis les postes clients après chaque changement de certificat.

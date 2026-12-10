@@ -7,7 +7,7 @@ Semaine **1/2**.
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-01/index.md)
 
 === "Cours Original"
-    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-01/index.md)
 
@@ -31,4 +31,4 @@ Semaine **1/2**.
     ## Pièges relevés dans les corrections
 
     - Les adresses d’exemple de la correction dépendent de la plage attribuée : recalculer avec sa propre colonne.
-    - Vérifier le rang des adresses des machines dans l’énoncé avant de remplir la matrice.
+    - Énoncé et correction ne placent pas les machines aux mêmes rangs : l’énoncé place SRV-WEB, CLT-WIN et CLT-DEB aux 8e, 10e et 12e adresses, la correction aux 7e, 9e et 11e.

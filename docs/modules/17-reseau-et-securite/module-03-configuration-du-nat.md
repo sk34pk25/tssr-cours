@@ -7,7 +7,7 @@ Semaine **1/2**.
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-03/index.md)
 
 === "Cours Original"
-    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-03/index.md)
 
@@ -30,4 +30,4 @@ Semaine **1/2**.
     ## Pièges relevés dans les corrections
 
     - Tester avec un utilisateur du groupe autorisé, pas avec un compte quelconque.
-    - Vérifier l’adresse IP du client de test avant de conclure que la redirection ne fonctionne pas.
+    - Pour le client de test CLT-NAT, changer l’adresse IP comme indiqué dans le fichier du TP.

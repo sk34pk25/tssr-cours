@@ -1,7 +1,7 @@
 # Module 08 — Mécanismes Linux et Bash avancé
 
 !!! info "Cours enseigné en TP"
-    Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous, dans l’onglet « Cours Optimisé IA », est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
 
 ## Objectif
 
@@ -12,24 +12,24 @@ Combiner les mécanismes du shell : tubes et redirections, archivage `tar`, alia
 | Commande | À quoi elle sert dans le TP |
 | --- | --- |
 | `ps -e | grep 'd$' > "$HOME/process/daemons.txt"` | Filtrer les processus et enregistrer le résultat |
-| `find / -mount -type f -name '*.conf' 2>/dev/null | tee fichier` | Chercher sans quitter le système de fichiers, afficher et enregistrer en même temps |
-| `time commande` | Mesurer le temps d’exécution |
-| `... | wc -l > compteur.txt` | Enregistrer uniquement le nombre de résultats |
-| `tar -cvf archive.tar "$HOME"` | Créer une archive ; `-czvf` ajoute gzip, `-cjvf` bzip2 |
-| `tar -xzvf archive.tar.gz -C dossier` | Extraire dans un dossier de restauration |
-| `tar -cvf ... --exclude=Restaurations` | Archiver en excluant un dossier |
-| `tar -uvf archive.tar fichier` | Mettre à jour une archive |
-| `alias nom='commande'` | Définir un alias pour une commande répétée |
+| `find / -mount -type f -name '*.conf' 2>/dev/null | tee "$HOME/resultats/fichiers.conf"` | Chercher sans quitter le système de fichiers, afficher et enregistrer en même temps |
+| `time find / -mount -type f -name '*.conf' 2>/dev/null | tee "$HOME/resultats/fichiers.conf"` | Relancer la recherche en l’encadrant par `time` pour mesurer sa durée |
+| `find / -mount -type f -name '*.conf' 2>/dev/null | wc -l > "$HOME/resultats/compteur.txt"` | Enregistrer uniquement le nombre de résultats dans `compteur.txt` |
+| `tar -cvf "/tmp/$LOGNAME.tar" "$HOME"` | Créer une archive dans `/tmp`, hors du répertoire archivé ; `-czvf` ajoute gzip, `-cjvf` bzip2 |
+| `tar -xzvf "/tmp/$LOGNAME.tar.gz" -C "$HOME/Restaurations"` | Extraire dans le dossier de restauration |
+| `tar -cvf "/tmp/$LOGNAME-v2.tar" --exclude=Restaurations "$HOME"` | Archiver en excluant le dossier `Restaurations` |
+| `tar -uvf "/tmp/$LOGNAME-v2.tar" "$HOME/new_fichier.txt"` | Mettre à jour l’archive non compressée v2 |
+| `alias lister_daemons=...`, `alias rechercher_conf=...`, `alias compter_fichiers=...` | Définir les trois alias du TP, puis les vérifier avec `type lister_daemons rechercher_conf compter_fichiers` |
 | `$HOME`, `$PATH`, `$LOGNAME` | Variables du shell ; les répertoires du `PATH` sont séparés par `:` |
-| `export PATH="$PATH:$HOME/scripts"` | Ajouter un dossier au `PATH` |
-| `set` / `env` | Variables locales / variables d’environnement |
+| `export PATH="$PATH:$HOME/scripts"` | Ajouter le dossier `scripts` au `PATH` ; ajouter la même ligne une seule fois dans `$HOME/.bashrc` pour rendre l’ajout pérenne |
+| `set` / `env` | `env` ne présente que l’environnement exporté ; `set` permet de retrouver aussi la variable locale `monnom` dans le shell courant |
 | `export monnom` | Transformer une variable locale en variable d’environnement, héritée par les sous-shells |
 
 ## Pièges relevés dans les corrections
 
 - Comparer les tailles d’archives dans la même unité avant de conclure laquelle est la plus petite.
 - Une variable locale n’est pas héritée par un sous-shell tant qu’elle n’est pas exportée.
-- Vérifier le contenu d’une archive avec `tar -tf` après création ou mise à jour.
+- Vérifier le contenu d’une archive avec `tar -tf "/tmp/$LOGNAME-v2.tar"` après création ou mise à jour.
 
 ## Faire le TP
 

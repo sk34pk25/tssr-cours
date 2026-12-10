@@ -1,7 +1,7 @@
 # Module 05 — Lire des fichiers et gérer les liens
 
 !!! info "Cours enseigné en TP"
-    Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous, dans l’onglet « Cours Optimisé IA », est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
 
 ## Objectif
 
@@ -11,13 +11,13 @@ Créer et concaténer des fichiers texte avec `cat`, compter et extraire des lig
 
 | Commande | À quoi elle sert dans le TP |
 | --- | --- |
-| `cat > fichier` puis Ctrl + D | Créer un fichier en saisissant son contenu au clavier |
-| `cat fichier1 fichier2 > fichier2+3` | Concaténer deux fichiers dans l’ordre |
+| `cat > MonDeuxiemeFichier` puis Ctrl + D | Créer un fichier en saisissant son contenu au clavier |
+| `cat MonDeuxiemeFichier MonTroisiemeFichier > fichier2+3` | Concaténer deux fichiers dans l’ordre |
 | `wc -l /etc/passwd` | Compter les lignes (une ligne = une entrée de compte) |
 | `head -n 2 /etc/hosts` | Afficher uniquement les deux premières lignes |
 | `ln Edition edition1.txt` | Lien physique : même inode, même système de fichiers |
 | `ln -s "$HOME/edition1.txt" /tmp/stagxx/edition2.txt` | Lien symbolique : contient un chemin vers la cible |
-| `ls -li` | Comparer les numéros d’inode des liens |
+| `ls -li` | Comparer les numéros d’inode des liens (aide de vérification ajoutée dans la correction du site ; le document demande les caractéristiques avec `ls -l`) |
 
 ## Pièges relevés dans les corrections
 

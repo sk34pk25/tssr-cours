@@ -7,7 +7,7 @@ Semaine **2/2**.
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-08/index.md)
 
 === "Cours Original"
-    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-08/index.md)
 
@@ -29,5 +29,5 @@ Semaine **2/2**.
 
     ## Pièges relevés dans les corrections
 
-    - La configuration doit être symétrique sur les deux pfSense : phases, réseaux locaux et distants inversés.
-    - Un tunnel monté ne suffit pas : tester la connectivité réelle et lire les journaux.
+    - Créer la Phase 1 (IKE) et configurer la Phase 2 (ESP) sur les deux pfSense, avec les réseaux locaux et distants définis.
+    - Valider par l’état du tunnel IPsec, le test de connectivité entre les réseaux et l’analyse des journaux.

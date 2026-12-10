@@ -1,7 +1,7 @@
 # Module 03 — Premières commandes
 
 !!! info "Cours enseigné en TP"
-    Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : la fiche ci-dessous, dans l’onglet « Cours Optimisé IA », est une synthèse tirée des corrections des travaux pratiques. Le détail complet reste dans l’énoncé et la correction du TP.
 
 ## Objectif
 
@@ -19,11 +19,11 @@ Prendre en main le terminal : gérer son mot de passe, identifier sa session et 
 | `id` | UID, GID et groupes d’appartenance |
 | `date +%X` | Heure seule |
 | `date "+%A %d %B %Y"` | Date au format jour, numéro, mois, année |
-| `cal 1 1900`, `cal 1900`, `cal 9 1752` | Calendriers d’un mois ou d’une année ; `man cal` explique la particularité de septembre 1752 |
+| `cal 1 "$(date +%Y)"`, `cal 1 1900`, `cal 1900`, `cal 9 1752` | Janvier de l’année courante, puis calendriers d’un mois ou d’une année ; `man cal` explique la particularité de septembre 1752 |
 
 ## Pièges relevés dans les corrections
 
-- Les commandes sont sensibles à la casse : `date`, pas `Date`.
+- Dans le TP, la commande s’écrit `date` en minuscules, pas `Date`.
 - Ne jamais noter son mot de passe dans le compte rendu, seulement le succès de la reconnexion.
 - La langue des noms de jours et de mois dépend du système.
 

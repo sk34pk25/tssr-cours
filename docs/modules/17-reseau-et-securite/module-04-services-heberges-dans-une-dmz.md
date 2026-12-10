@@ -7,7 +7,7 @@ Semaine **1/2**.
 [Travaux pratiques](../../tp/17-reseau-et-securite/module-04/index.md)
 
 === "Cours Original"
-    Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
+    **Support de cours original : Inexistant.** Il n’existe pas de support de cours distinct pour ce module : le cours se fait en travaux pratiques. L’énoncé et la correction sont dans les TP ci-dessus.
 
     [Travaux pratiques](../../tp/17-reseau-et-securite/module-04/index.md)
 
@@ -16,7 +16,7 @@ Semaine **1/2**.
 
     ## Objectif
 
-    Héberger un service web dans la DMZ et le rendre accessible depuis l’intérieur comme depuis l’extérieur, sans exposer les réseaux internes.
+    Héberger un service web dans la DMZ et le rendre accessible depuis l’intérieur comme depuis l’extérieur.
 
     ## Notions clés des corrections
 
@@ -29,5 +29,5 @@ Semaine **1/2**.
 
     ## Pièges relevés dans les corrections
 
-    - Attention aux règles de pare-feu : la DMZ ne doit pas ouvrir les réseaux internes.
-    - Tester les deux chemins, interne (FQDN) et externe (IP WAN), avant de conclure.
+    - Attention aux règles de pare-feu.
+    - Le TP teste les deux chemins : interne avec le FQDN, externe avec l’IP du WAN.
