@@ -12,7 +12,7 @@ Code de formation **TSSR0170**. Le cours se place dans le parcours juste après 
 | Semaine | Dates | Formateur | Travaux |
 |---|---|---|---|
 | 1/2 | du 2 au 6 novembre 2026 | non renseigné | TP1 à TP5, modules 1 à 5 |
-| 2/2 | du 9 au 13 novembre 2026 | CHAUSSIER Alexandre | TP6 à TP9, modules 6 à 8 |
+| 2/2 | du 9 au 13 novembre 2026 | A. C. | TP6 à TP9, modules 6 à 8 |
 
 - [Semaine 1/2 dans le parcours](../../parcours-tssr/index.md#p-6cfd57a154eb0e02)
 - [Semaine 2/2 dans le parcours](../../parcours-tssr/index.md#p-e582d18855dde446)

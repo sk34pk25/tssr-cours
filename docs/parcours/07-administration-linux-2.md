@@ -5,7 +5,7 @@ hide:
 
 # Administration d’une distribution GNU/Linux (2/2)
 
-<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 07 / 09</span><p>Administrer le stockage, LVM, les systèmes de fichiers, les identités, les permissions et la maintenance de production.</p><dl><div><dt>Période</dt><dd>20 → 24 juillet 2026</dd></div><div><dt>Formateur</dt><dd>GRELIER François</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
+<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 07 / 09</span><p>Administrer le stockage, LVM, les systèmes de fichiers, les identités, les permissions et la maintenance de production.</p><dl><div><dt>Période</dt><dd>20 → 24 juillet 2026</dd></div><div><dt>Formateur</dt><dd>F. G.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
 
 ## Modules de la seconde semaine
 

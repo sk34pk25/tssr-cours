@@ -5,7 +5,7 @@ hide:
 
 # Systèmes clients Microsoft (2/2)
 
-<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 04 / 09</span><p>Sécuriser, connecter, partager, maintenir et industrialiser un poste client Windows.</p><dl><div><dt>Période</dt><dd>29 juin → 3 juillet 2026</dd></div><div><dt>Formateur</dt><dd>KURTULUS Hasan</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
+<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 04 / 09</span><p>Sécuriser, connecter, partager, maintenir et industrialiser un poste client Windows.</p><dl><div><dt>Période</dt><dd>29 juin → 3 juillet 2026</dd></div><div><dt>Formateur</dt><dd>H. K.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
 
 ## Modules rattachés à la seconde semaine
 

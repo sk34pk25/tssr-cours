@@ -9,7 +9,7 @@ Comprendre Microsoft 365 et exploiter Word, Excel, Outlook, Teams, SharePoint et
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
-<div class="tssr-index-meta"><span>Étape 01 / 09</span><strong>8 → 12 juin 2026</strong><span>KURTULUS Hasan</span><a href="../../parcours/01-microsoft-365/">Voir dans le parcours →</a></div>
+<div class="tssr-index-meta"><span>Étape 01 / 09</span><strong>8 → 12 juin 2026</strong><span>H. K.</span><a href="../../parcours/01-microsoft-365/">Voir dans le parcours →</a></div>
 
 !!! info "Complément externe au cours — versions"
     Les interfaces et les licences évoluent. « Office 365 ProPlus », nom utilisé par le support, correspond aujourd’hui à « Microsoft 365 Apps ». Les chemins d’écran se rapprochent de la version du tenant. Référence externe : [Cycle de vie Microsoft 365 Apps](https://learn.microsoft.com/en-us/lifecycle/products/microsoft-365-apps).

@@ -5,7 +5,7 @@ hide:
 
 # Administration d’une distribution GNU/Linux (1/2)
 
-<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 06 / 09</span><p>Installer, démarrer, réparer et connecter Debian, puis gérer les paquets logiciels.</p><dl><div><dt>Période</dt><dd>13 → 17 juillet 2026</dd></div><div><dt>Formateur</dt><dd>CHAUSSIER Alexandre</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
+<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 06 / 09</span><p>Installer, démarrer, réparer et connecter Debian, puis gérer les paquets logiciels.</p><dl><div><dt>Période</dt><dd>13 → 17 juillet 2026</dd></div><div><dt>Formateur</dt><dd>A. C.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
 
 ## Modules de la première semaine
 

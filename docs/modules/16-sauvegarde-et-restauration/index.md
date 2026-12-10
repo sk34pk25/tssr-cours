@@ -1,6 +1,6 @@
 # Sauvegarde et Restauration
 
-Formation du 26 au 30 octobre 2026, formateur CHAUSSIER Alexandre. [Voir la période dans le parcours TSSR](../../parcours-tssr/index.md#p-9ed38a65dd1c1952)
+Formation du 26 au 30 octobre 2026, formateur A. C.. [Voir la période dans le parcours TSSR](../../parcours-tssr/index.md#p-9ed38a65dd1c1952)
 
 <div class="tssr-hero__actions" markdown>
 [Cours](#modules){ .md-button .md-button--primary }

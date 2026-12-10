@@ -5,7 +5,7 @@ hide:
 
 # Bases des réseaux
 
-<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 02 / 09</span><p>Comprendre les modèles, l’adressage et la communication avant de diagnostiquer un réseau.</p><dl><div><dt>Période</dt><dd>15 → 19 juin 2026</dd></div><div><dt>Formateur</dt><dd>GUYADER Thélo</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
+<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 02 / 09</span><p>Comprendre les modèles, l’adressage et la communication avant de diagnostiquer un réseau.</p><dl><div><dt>Période</dt><dd>15 → 19 juin 2026</dd></div><div><dt>Formateur</dt><dd>T. G.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
 
 ## Modules de la semaine
 

@@ -9,7 +9,7 @@ Comprendre les modèles, l’adressage, la communication et les premiers outils 
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
-<div class="tssr-index-meta"><span>Étape 02 / 09</span><strong>15 → 19 juin 2026</strong><span>GUYADER Thélo</span><a href="../../parcours/02-bases-reseaux/">Voir dans le parcours →</a></div>
+<div class="tssr-index-meta"><span>Étape 02 / 09</span><strong>15 → 19 juin 2026</strong><span>T. G.</span><a href="../../parcours/02-bases-reseaux/">Voir dans le parcours →</a></div>
 
 !!! warning "Périmètre et versions"
     Ce dossier ne contient pas de support de cours PDF. Les modules 1, 2, 5 et 6 reprennent les notes de cours dans l’onglet Cours Original. Les modules 3 et 4 y ajoutent ces notes à la suite des énoncés de TP. Les activités Packet Tracer ne sont pas publiées. Les synthèses Windows 10 de ce dossier sont rattachées au cours [Systèmes clients](../02-systemes-clients-microsoft/index.md).

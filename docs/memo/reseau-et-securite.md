@@ -7,7 +7,7 @@ Les valeurs viennent des énoncés et des corrections. Quand elles divergent, le
 | Semaine | Travaux |
 |---|---|
 | 1/2, 2 au 6 novembre 2026 | TP1 à TP5 |
-| 2/2, 9 au 13 novembre 2026, CHAUSSIER Alexandre | TP6 à TP9 |
+| 2/2, 9 au 13 novembre 2026, A. C. | TP6 à TP9 |
 
 Support de cours : **Inexistant**.
 

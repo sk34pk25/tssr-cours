@@ -8,7 +8,7 @@ hide:
 <div class="tssr-course-hero">
   <span class="tssr-course-hero__step">Étape 01 / 09</span>
   <p>Découvrir l’environnement Microsoft 365 et exploiter les principaux outils bureautiques et collaboratifs.</p>
-  <dl><div><dt>Période</dt><dd>8 → 12 juin 2026</dd></div><div><dt>Formateur</dt><dd>KURTULUS Hasan</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl>
+  <dl><div><dt>Période</dt><dd>8 → 12 juin 2026</dd></div><div><dt>Formateur</dt><dd>H. K.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl>
 </div>
 
 ## Modules de la semaine

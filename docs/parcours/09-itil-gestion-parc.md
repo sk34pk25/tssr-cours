@@ -5,7 +5,7 @@ hide:
 
 # Sensibilisation ITIL et Gestion de Parc (1/2)
 
-<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 09 / 09</span><p>Comprendre la gestion des services, le cycle de vie ITIL étudié, les activités du support et leur mise en pratique avec GLPI.</p><dl><div><dt>Période</dt><dd>3 → 7 août 2026</dd></div><div><dt>Formateur</dt><dd>CHAUSSIER Alexandre</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
+<div class="tssr-course-hero"><span class="tssr-course-hero__step">Étape 09 / 09</span><p>Comprendre la gestion des services, le cycle de vie ITIL étudié, les activités du support et leur mise en pratique avec GLPI.</p><dl><div><dt>Période</dt><dd>3 → 7 août 2026</dd></div><div><dt>Formateur</dt><dd>A. C.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl></div>
 
 ## Modules de la semaine
 
