@@ -6,6 +6,7 @@ Code de formation **TSSR0170**. Le cours se place dans le parcours juste après 
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/17-reseau-et-securite/index.md){ .md-button }
 [Révisions](../../revision/17-reseau-et-securite/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 | Semaine | Dates | Formateur | Travaux |
@@ -49,6 +50,17 @@ Le dossier du module 6 contient le TP6 et le TP7. Ils restent deux travaux du mo
 | 06 | Certificats autosignés et PKI privée ADCS | [Cours](module-06-certificats-autosignes-et-pki.md) · [TP6 et TP7](../../tp/17-reseau-et-securite/module-06/index.md) |
 | 07 | Télétravail, OpenVPN et WireGuard | [Cours](module-07-teletravail-openvpn-wireguard.md) · [TP8](../../tp/17-reseau-et-securite/module-07/index.md) |
 | 08 | VPN IPsec site à site | [Cours](module-08-vpn-ipsec-site-a-site.md) · [TP9](../../tp/17-reseau-et-securite/module-08/index.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/17-reseau-et-securite/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/17-reseau-et-securite/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/17-reseau-et-securite-module-01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/17-reseau-et-securite/index.md) |
 
 ## Accès complémentaires
 

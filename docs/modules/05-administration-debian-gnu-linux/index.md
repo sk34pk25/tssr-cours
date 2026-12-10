@@ -6,6 +6,7 @@ Installer, démarrer, maintenir et administrer un système Debian, du réseau au
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/administration-linux/index.md){ .md-button }
 [Révisions](../../revision/administration-linux/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 <div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/#p-97a5760ccb8400b7"><span>Parcours TSSR</span><strong>13 → 17 juillet 2026</strong><small>CHAUSSIER Alexandre · Première partie</small></a><a href="../../parcours-tssr/#p-5752295afb89dc42"><span>Parcours TSSR</span><strong>20 → 24 juillet 2026</strong><small>GRELIER François · Seconde partie</small></a></div>
@@ -29,6 +30,17 @@ Installer, démarrer, maintenir et administrer un système Debian, du réseau au
 | Module 10 | Gestion des utilisateurs et groupes | [Cours](module-10-gestion-des-utilisateurs-et-groupes.md) |
 | Module 11 | Droits sur les fichiers et répertoires | [Cours](module-11-droits-sur-les-fichiers-et-repertoires.md) |
 | Module 12 | Maintenance d’un système en production | [Cours](module-12-maintenance-d-un-systeme-en-production.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/administration-linux/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/administration-linux/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/05-administration-debian-gnu-linux-module-01-presentation-de-debian-gnu-linux.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/administration-linux/index.md) |
 
 ## Accès complémentaires
 

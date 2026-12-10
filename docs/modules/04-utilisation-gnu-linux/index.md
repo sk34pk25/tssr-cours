@@ -6,6 +6,7 @@ Pratiquer les commandes et les mécanismes du shell à partir des onze ateliers 
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/utilisation-linux/index.md){ .md-button }
 [Révisions](../../revision/utilisation-linux/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 <div class="tssr-index-meta"><span>Planning TSSR</span><strong>6 → 10 juillet 2026</strong><span>Formateur</span><a href="../../parcours-tssr/#p-abb81b3446a662d6">Voir la période dans le parcours</a></div>
@@ -40,6 +41,17 @@ Le module additionnel Workstation est un doublon du support déjà rattaché à 
 | 4 | [Fiches de révision](../../revision/utilisation-linux/index.md) | Refaire les contrôles et répondre aux questions avant d’ouvrir les réponses. |
 
 Le TP Métacaractères est rangé dans Module 4 / TP2. Sa première page l’attribue au module 06, sous le titre *Spécificités du shell Bash*. Le lien figure donc dans le module 06.
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/utilisation-linux/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/utilisation-linux/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/04-utilisation-gnu-linux-module-03-premieres-commandes.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/utilisation-linux/index.md) |
 
 ## Accès complémentaires
 

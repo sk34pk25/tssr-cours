@@ -6,6 +6,7 @@ Comprendre la gestion des services, le cycle de vie ITIL étudié et son applica
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/itil/index.md){ .md-button }
 [Révisions](../../revision/itil/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 <div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/#p-64564ea0aa1fbc61"><span>Première période</span><strong>3 → 7 août 2026</strong><small>Planning TSSR</small></a><a href="../../parcours-tssr/#p-2ec833e88735c434"><span>Seconde période</span><strong>10 → 14 août 2026</strong><small>Planning TSSR</small></a></div>
@@ -35,6 +36,17 @@ Comprendre la gestion des services, le cycle de vie ITIL étudié et son applica
 | 2 | **Cours Optimisé IA** | Relier les repères historiques aux situations, schémas et exercices. |
 | 3 | [Travaux pratiques](../../tp/itil/index.md) | Suivre le cas d’arrivée du salarié dans les quatre ateliers. Comparer les livrables à la correction. |
 | 4 | [Fiches de révision](../../revision/itil/index.md) | Répondre aux questions avant d’ouvrir les explications. |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/itil/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/itil/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/06-sensibilisation-itil-gestion-parc-01-presentation-d-itil-et-historique.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/itil/index.md) |
 
 ## Accès complémentaires
 

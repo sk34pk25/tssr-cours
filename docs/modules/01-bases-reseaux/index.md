@@ -6,6 +6,7 @@ Comprendre les modèles, l’adressage, la communication et les premiers outils 
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/reseaux/index.md){ .md-button }
 [Révisions](../../revision/reseaux/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 <div class="tssr-index-meta"><span>Étape 02 / 09</span><strong>15 → 19 juin 2026</strong><span>GUYADER Thélo</span><a href="../../parcours/02-bases-reseaux/">Voir dans le parcours →</a></div>
@@ -23,6 +24,17 @@ Comprendre les modèles, l’adressage, la communication et les premiers outils 
 | Module 04 | La communication dans un réseau | [Cours](module-04-la-communication-dans-un-reseau.md) |
 | Module 05 | Les premières commandes réseau | [Cours](module-05-les-premieres-commandes-reseau.md) |
 | Module 06 | L’adressage IPv6 | [Cours](module-06-l-adressage-ipv6.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/reseaux/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/reseaux/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/bases-reseaux-m01-modele-osi.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/reseaux/index.md) |
 
 ## Accès complémentaires
 

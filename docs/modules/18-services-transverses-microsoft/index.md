@@ -6,6 +6,7 @@ Le cours tient sur une seule semaine du parcours, du 16 au 20 novembre 2026. For
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/18-services-transverses-microsoft/index.md){ .md-button }
 [Révisions](../../revision/18-services-transverses-microsoft/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 - [Période dans le parcours](../../parcours-tssr/index.md#p-921de965ef1176eb)
@@ -30,6 +31,17 @@ Le cours tient sur une seule semaine du parcours, du 16 au 20 novembre 2026. For
 | 04 | Déploiement d’un système d’exploitation | [Cours](module-04-deploiement-dun-systeme-dexploitation.md) · [TP](../../tp/18-services-transverses-microsoft/module-04/index.md) |
 | 05 | Windows Deployment Services | [Cours](module-05-windows-deployment-services.md) · [TP](../../tp/18-services-transverses-microsoft/module-05/index.md) |
 | 06 | Microsoft Deployment Toolkit | [Cours](module-06-microsoft-deployment-toolkit.md) · [TP](../../tp/18-services-transverses-microsoft/module-06/index.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/18-services-transverses-microsoft/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/18-services-transverses-microsoft/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/18-services-transverses-microsoft-module-01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/18-services-transverses-microsoft/index.md) |
 
 ## Accès complémentaires
 

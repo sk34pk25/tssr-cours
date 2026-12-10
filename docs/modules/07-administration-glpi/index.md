@@ -6,6 +6,7 @@ Installer le serveur, relier AD, organiser l’inventaire, traiter les tickets p
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/glpi/index.md){ .md-button }
 [Révisions](../../revision/glpi/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 ## Périmètre du laboratoire
@@ -33,6 +34,17 @@ Les supports utilisent Debian 10, GLPI 9.5 et FusionInventory, avec PHP 7.3 dans
 | 4 | [Fiches de révision](../../revision/glpi/index.md) | Répondre aux questions et retrouver les contrôles. |
 
 Ce cours complète [Sensibilisation ITIL et gestion de parc](../06-sensibilisation-itil-gestion-parc/index.md). Le TP 03 donne accès à la transcription du manuel Aruba pour vérifier les caractéristiques du matériel.
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/glpi/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/glpi/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/07-administration-glpi-01-presentation-de-l-environnement-installation-de-glpi.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/glpi/index.md) |
 
 ## Accès complémentaires
 

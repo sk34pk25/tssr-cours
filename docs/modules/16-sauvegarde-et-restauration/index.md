@@ -6,6 +6,7 @@ Formation du 26 au 30 octobre 2026, formateur CHAUSSIER Alexandre. [Voir la pér
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/16-sauvegarde-et-restauration/index.md){ .md-button }
 [Révisions](../../revision/16-sauvegarde-et-restauration/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 Le cours suit quatre supports et cinq énoncés de travaux pratiques. Chaque module sépare la transcription des documents et une fiche pédagogique. Aucune correction n’accompagne ces énoncés : la page de corrigé indique **Inexistant**.
@@ -21,6 +22,17 @@ Le cours suit quatre supports et cinq énoncés de travaux pratiques. Chaque mod
 | 02 | Types de sauvegarde | [Cours](module-02-types-de-sauvegarde.md) · [TP Backup Exec](../../tp/16-sauvegarde-et-restauration/module-02/index.md) |
 | 03 | Gestion du stockage | [Cours](module-03-gestion-du-stockage.md) · [TP Veeam](../../tp/16-sauvegarde-et-restauration/module-03/index.md) |
 | 04 | La redondance de données — RAID | [Cours](module-04-redondance-de-donnees-raid.md) · [TP RAID](../../tp/16-sauvegarde-et-restauration/module-04/index.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/16-sauvegarde-et-restauration/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/16-sauvegarde-et-restauration/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/16-sauvegarde-et-restauration-module-01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/16-sauvegarde-et-restauration/index.md) |
 
 ## Accès complémentaires
 

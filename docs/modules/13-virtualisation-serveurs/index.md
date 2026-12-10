@@ -6,6 +6,7 @@ Le parcours va des types d’hyperviseurs à la gestion d’un datacenter vSpher
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/13-virtualisation-serveurs/index.md){ .md-button }
 [Révisions](../../revision/13-virtualisation-serveurs/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 ## Modules
@@ -20,6 +21,17 @@ Le parcours va des types d’hyperviseurs à la gestion d’un datacenter vSpher
 | [06 · Réseau vSphere](module-06.md) | Séparer gestion, trafic invité et trafic VMkernel, puis vérifier l’accès sur les deux ESXi. | [Accéder aux ateliers](../../tp/13-virtualisation-serveurs/module-06/index.md) | [Réviser](../../revision/13-virtualisation-serveurs/module-06.md) |
 | [07 · Stockage vSphere](module-07.md) | Identifier le chemin bloc ou fichier, monter les banques partagées et vérifier leur accès depuis les deux hôtes. | [Accéder aux ateliers](../../tp/13-virtualisation-serveurs/module-07/index.md) | [Réviser](../../revision/13-virtualisation-serveurs/module-07.md) |
 | [08 · Gestion du datacenter](module-08.md) | Gérer ressources, modèles et permissions, puis distinguer les migrations de calcul et de stockage. | [Accéder aux ateliers](../../tp/13-virtualisation-serveurs/module-08/index.md) | [Réviser](../../revision/13-virtualisation-serveurs/module-08.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/13-virtualisation-serveurs/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/13-virtualisation-serveurs/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/virtual-m01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/13-virtualisation-serveurs/index.md) |
 
 ## Accès complémentaires
 

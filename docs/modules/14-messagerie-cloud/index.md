@@ -6,6 +6,7 @@ Formation du 19 au 23 octobre 2026. [Voir la période dans le parcours TSSR](../
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/14-messagerie-cloud/index.md){ .md-button }
 [Révisions](../../revision/14-messagerie-cloud/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 ## Modules
@@ -14,6 +15,17 @@ Formation du 19 au 23 octobre 2026. [Voir la période dans le parcours TSSR](../
 2. [Administration Microsoft 365](module-02.md)
 3. [Administration Microsoft 365 — reprise documentaire du module 2](module-03.md)
 4. [Services complémentaires](module-04.md)
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/14-messagerie-cloud/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/14-messagerie-cloud/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/14-messagerie-cloud-module-01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/14-messagerie-cloud/index.md) |
 
 ## Accès complémentaires
 

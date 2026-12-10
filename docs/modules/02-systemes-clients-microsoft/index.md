@@ -6,6 +6,7 @@ Installer, administrer, sécuriser, maintenir et industrialiser un poste client 
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/systemes-clients/index.md){ .md-button }
 [Révisions](../../revision/systemes-clients/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 <div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours/03-systemes-clients-microsoft-1/"><span>Étape 03 / 09</span><strong>22 → 26 juin 2026</strong><small>Formateur · Première partie</small></a><a href="../../parcours/04-systemes-clients-microsoft-2/"><span>Étape 04 / 09</span><strong>29 juin → 3 juillet 2026</strong><small>KURTULUS Hasan · Seconde partie</small></a></div>
@@ -31,6 +32,17 @@ Installer, administrer, sécuriser, maintenir et industrialiser un poste client 
 | Module 12 | Introduction à la capture et au déploiement d’image | [Cours](module-12-introduction-a-la-capture-et-au-deploiement-d-image.md) |
 | Module 13 | Les stratégies de groupe local | [Cours](module-13-les-strategies-de-groupe-local.md) |
 | Module additionnel | Workstation | [Cours](module-additionnel-workstation.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/systemes-clients/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/systemes-clients/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/02-systemes-clients-microsoft-01-les-systemes-d-exploitation-et-microsoft-windows-10.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/systemes-clients/index.md) |
 
 ## Accès complémentaires
 

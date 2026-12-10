@@ -6,6 +6,7 @@ Le parcours va de l’analyse du besoin au script Bash qui appelle des fonctions
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/11-initiation-scripting-bash/index.md){ .md-button }
 [Révisions](../../revision/11-initiation-scripting-bash/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 Préparez un dossier de laboratoire pour les essais. Utilisez une machine virtuelle dédiée pour le TP de gestion de comptes.
@@ -20,6 +21,17 @@ Préparez un dossier de laboratoire pour les essais. Utilisez une machine virtue
 6. [Module 06 — Exécution conditionnelle](module-06-execution-conditionnelle.md)
 7. [Module 07 — Les structures de boucle](module-07-les-structures-de-boucle.md)
 8. [Module 08 — Les fonctions](module-08-les-fonctions.md)
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/11-initiation-scripting-bash/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/11-initiation-scripting-bash/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/bash-m01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/11-initiation-scripting-bash/index.md) |
 
 ## Accès complémentaires
 

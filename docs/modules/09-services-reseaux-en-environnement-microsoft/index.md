@@ -6,6 +6,7 @@ Construire et contrôler une infrastructure de laboratoire sous Windows Server, 
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/services-reseaux-microsoft/index.md){ .md-button }
 [Révisions](../../revision/services-reseaux-microsoft/index.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 ## Modules
@@ -18,6 +19,17 @@ Construire et contrôler une infrastructure de laboratoire sous Windows Server, 
 | 04 | Le routage | [Cours](module-04-module-04.md) · [TP](../../tp/services-reseaux-microsoft/module-04/index.md) |
 | 05 | Le service DHCP | [Cours](module-05-module-05.md) · [TP](../../tp/services-reseaux-microsoft/module-05/index.md) |
 | 06 | Le service DNS | [Cours](module-06-module-06.md) · [TP](../../tp/services-reseaux-microsoft/module-06/index.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/services-reseaux-microsoft/index.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/services-reseaux-microsoft/index.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/09-services-reseaux-microsoft-module-01-module-01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/services-reseaux-microsoft/index.md) |
 
 ## Accès complémentaires
 

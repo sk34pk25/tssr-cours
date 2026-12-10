@@ -6,6 +6,7 @@ Maquetter et vérifier une infrastructure avec pfSense, DHCP, DNS, Active Direct
 [Cours](#modules){ .md-button .md-button--primary }
 [Travaux pratiques](../../tp/10-msp-services-reseau/module-01/index.md){ .md-button }
 [Révisions](../../revision/10-msp-services-reseau/module-01-mise-en-situation-professionnelle-services-reseau.md){ .md-button }
+[Réviser](#revision-guidee){ .md-button }
 </div>
 
 Le dossier de formation contient un énoncé complet de **18 pages**. **Correction fournie : Inexistant.** Le cours et le TP distinguent cette source de la proposition de correction du portail.
@@ -15,6 +16,17 @@ Le dossier de formation contient un énoncé complet de **18 pages**. **Correcti
 | Module | Intitulé | Accès |
 |---|---|---|
 | 01 | Mise en situation professionnelle : services réseau | [Cours](module-01-mise-en-situation-professionnelle-services-reseau.md) · [TP](../../tp/10-msp-services-reseau/module-01/index.md) · [Révision](../../revision/10-msp-services-reseau/module-01-mise-en-situation-professionnelle-services-reseau.md) |
+
+## Révision guidée
+
+Un parcours en 4 étapes, dans l'ordre, avec les ressources déjà présentes sur le site. Tous les accès directs du cours restent disponibles ci-dessous, dans « Accès complémentaires ».
+
+| Étape | Quoi faire | Accès |
+|---|---|---|
+| 1 | Lire la fiche de révision du cours | [Fiches de révision](../../revision/10-msp-services-reseau/module-01-mise-en-situation-professionnelle-services-reseau.md) |
+| 2 | Répondre aux questions de révision (questions flash des fiches) | [Questions des fiches](../../revision/10-msp-services-reseau/module-01-mise-en-situation-professionnelle-services-reseau.md) |
+| 3 | Tester avec un Kahoot du cours | [Premier Kahoot du cours](../../kahoot/mspnetwork-m01.md) · [Tous les Kahoots](../../kahoot/bibliotheque.md) |
+| 4 | Vérifier en pratique avec un TP | [Travaux pratiques](../../tp/10-msp-services-reseau/module-01/index.md) |
 
 ## Accès complémentaires
 
