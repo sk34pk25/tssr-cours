@@ -72,6 +72,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 .tssr-glossary-field select:focus-visible,
 .tssr-glossary-letter:focus-visible,
 .tssr-glossary-reset:focus-visible,
+.tssr-glossary-more__button:focus-visible,
 .tssr-glossary-card__anchor:focus-visible,
 .tssr-glossary-card__context:focus-visible {
   border-color: var(--tssr-primary);
@@ -312,6 +313,43 @@ body[data-tssr-section="glossaire"] .md-content__inner {
   background: color-mix(in srgb, var(--tssr-primary-soft) 78%, var(--tssr-surface-raised));
 }
 
+/* Petit plus : bouton « Afficher plus » (affichage par paquets). */
+.tssr-glossary-more {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  margin-top: var(--tssr-space-5);
+}
+
+.tssr-glossary-more__button {
+  min-height: 2.8rem;
+  margin: 0;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--tssr-primary);
+  border-radius: var(--tssr-radius-md);
+  background: var(--tssr-primary-soft);
+  color: var(--tssr-primary);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 750;
+  line-height: 1.2;
+  box-shadow: var(--tssr-shadow-sm);
+  transition: background-color var(--tssr-transition), transform var(--tssr-transition);
+}
+
+.tssr-glossary-more__button:hover {
+  background: var(--tssr-primary);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.md-typeset .tssr-glossary-more__progress {
+  margin: 0;
+  color: var(--tssr-text-muted);
+  font-size: 0.69rem;
+}
+
 @media (max-width: 70em) {
   .tssr-glossary-controls__primary {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -347,6 +385,31 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 
   .tssr-glossary-list {
     grid-template-columns: 1fr;
+  }
+
+  /* Petit plus : recherche épinglée et plus grande sur téléphone. */
+  .tssr-glossary-searchbar {
+    position: sticky;
+    top: 4.3rem;
+    z-index: 2;
+    margin: 0 0 var(--tssr-space-4, 1rem);
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--tssr-border);
+    border-radius: var(--tssr-radius-lg);
+    background: var(--tssr-surface-raised);
+    box-shadow: var(--tssr-shadow-md);
+  }
+
+  .tssr-glossary-searchbar .tssr-glossary-field input {
+    min-height: 3.1rem;
+    padding: 0.7rem 0.85rem;
+    font-size: 1rem;
+  }
+
+  .tssr-glossary-more__button {
+    width: 100%;
+    min-height: 3.1rem;
+    font-size: 0.85rem;
   }
 }
 
@@ -391,6 +454,8 @@ body[data-tssr-section="glossaire"] .md-content__inner {
   }
 
   .tssr-glossary-controls,
+  .tssr-glossary-searchbar,
+  .tssr-glossary-more,
   .tssr-glossary-noscript {
     display: none !important;
   }
