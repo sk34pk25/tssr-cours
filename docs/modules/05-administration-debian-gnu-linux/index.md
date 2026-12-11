@@ -1,4 +1,4 @@
-# Administration d’une distribution GNU/Linux
+# Administration Debian GNU/Linux
 
 Installer, démarrer, maintenir et administrer un système Debian, du réseau au stockage et aux permissions.
 

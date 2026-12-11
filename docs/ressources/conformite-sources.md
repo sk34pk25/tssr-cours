@@ -47,18 +47,18 @@ Les onglets Original indiquent « Inexistant » lorsque le dossier de formation 
 | [Utilisation d’une distribution GNU/Linux — Module 06 — Recherches et expressions régulières](../modules/04-utilisation-gnu-linux/module-06-recherches-et-expressions-regulieres.md) | 4 | 11 |
 | [Utilisation d’une distribution GNU/Linux — Module 07 — Utilisation de Vi](../modules/04-utilisation-gnu-linux/module-07-utilisation-de-vi.md) | 2 | 20 |
 | [Utilisation d’une distribution GNU/Linux — Module 08 — Mécanismes Linux et Bash avancé](../modules/04-utilisation-gnu-linux/module-08-mecanismes-linux-et-bash-avance.md) | 8 | 19 |
-| [Administration d’une distribution GNU/Linux — Module 01 — Présentation de Debian GNU/Linux](../modules/05-administration-debian-gnu-linux/module-01-presentation-de-debian-gnu-linux.md) | 1 | 14 |
-| [Administration d’une distribution GNU/Linux — Module 02 — Installation d’une distribution Debian](../modules/05-administration-debian-gnu-linux/module-02-installation-d-une-distribution-debian.md) | 7 | 47 |
-| [Administration d’une distribution GNU/Linux — Module 03 — Démarrage d’une distribution Debian](../modules/05-administration-debian-gnu-linux/module-03-demarrage-d-une-distribution-debian.md) | 5 | 35 |
-| [Administration d’une distribution GNU/Linux — Module 04 — Debian en mode maintenance](../modules/05-administration-debian-gnu-linux/module-04-debian-en-mode-maintenance.md) | 3 | 26 |
-| [Administration d’une distribution GNU/Linux — Module 05 — Gestion du réseau](../modules/05-administration-debian-gnu-linux/module-05-gestion-du-reseau.md) | 3 | 27 |
-| [Administration d’une distribution GNU/Linux — Module 06 — Gestion des paquets logiciels](../modules/05-administration-debian-gnu-linux/module-06-gestion-des-paquets-logiciels.md) | 3 | 37 |
-| [Administration d’une distribution GNU/Linux — Module 07 — Gestion des espaces de stockage](../modules/05-administration-debian-gnu-linux/module-07-gestion-des-espaces-de-stockage.md) | 1 | 17 |
-| [Administration d’une distribution GNU/Linux — Module 08 — Gestion des espaces de stockage avancée — LVM](../modules/05-administration-debian-gnu-linux/module-08-gestion-des-espaces-de-stockage-avancee-lvm.md) | 3 | 31 |
-| [Administration d’une distribution GNU/Linux — Module 09 — Gestion des espaces de stockage — File System](../modules/05-administration-debian-gnu-linux/module-09-gestion-des-espaces-de-stockage-file-system.md) | 3 | 49 |
-| [Administration d’une distribution GNU/Linux — Module 10 — Gestion des utilisateurs et groupes](../modules/05-administration-debian-gnu-linux/module-10-gestion-des-utilisateurs-et-groupes.md) | 3 | 47 |
-| [Administration d’une distribution GNU/Linux — Module 11 — Droits sur les fichiers et répertoires](../modules/05-administration-debian-gnu-linux/module-11-droits-sur-les-fichiers-et-repertoires.md) | 3 | 24 |
-| [Administration d’une distribution GNU/Linux — Module 12 — Maintenance d’un système en production](../modules/05-administration-debian-gnu-linux/module-12-maintenance-d-un-systeme-en-production.md) | 7 | 65 |
+| [Administration Debian GNU/Linux — Module 01 — Présentation de Debian GNU/Linux](../modules/05-administration-debian-gnu-linux/module-01-presentation-de-debian-gnu-linux.md) | 1 | 14 |
+| [Administration Debian GNU/Linux — Module 02 — Installation d’une distribution Debian](../modules/05-administration-debian-gnu-linux/module-02-installation-d-une-distribution-debian.md) | 7 | 47 |
+| [Administration Debian GNU/Linux — Module 03 — Démarrage d’une distribution Debian](../modules/05-administration-debian-gnu-linux/module-03-demarrage-d-une-distribution-debian.md) | 5 | 35 |
+| [Administration Debian GNU/Linux — Module 04 — Debian en mode maintenance](../modules/05-administration-debian-gnu-linux/module-04-debian-en-mode-maintenance.md) | 3 | 26 |
+| [Administration Debian GNU/Linux — Module 05 — Gestion du réseau](../modules/05-administration-debian-gnu-linux/module-05-gestion-du-reseau.md) | 3 | 27 |
+| [Administration Debian GNU/Linux — Module 06 — Gestion des paquets logiciels](../modules/05-administration-debian-gnu-linux/module-06-gestion-des-paquets-logiciels.md) | 3 | 37 |
+| [Administration Debian GNU/Linux — Module 07 — Gestion des espaces de stockage](../modules/05-administration-debian-gnu-linux/module-07-gestion-des-espaces-de-stockage.md) | 1 | 17 |
+| [Administration Debian GNU/Linux — Module 08 — Gestion des espaces de stockage avancée — LVM](../modules/05-administration-debian-gnu-linux/module-08-gestion-des-espaces-de-stockage-avancee-lvm.md) | 3 | 31 |
+| [Administration Debian GNU/Linux — Module 09 — Gestion des espaces de stockage — File System](../modules/05-administration-debian-gnu-linux/module-09-gestion-des-espaces-de-stockage-file-system.md) | 3 | 49 |
+| [Administration Debian GNU/Linux — Module 10 — Gestion des utilisateurs et groupes](../modules/05-administration-debian-gnu-linux/module-10-gestion-des-utilisateurs-et-groupes.md) | 3 | 47 |
+| [Administration Debian GNU/Linux — Module 11 — Droits sur les fichiers et répertoires](../modules/05-administration-debian-gnu-linux/module-11-droits-sur-les-fichiers-et-repertoires.md) | 3 | 24 |
+| [Administration Debian GNU/Linux — Module 12 — Maintenance d’un système en production](../modules/05-administration-debian-gnu-linux/module-12-maintenance-d-un-systeme-en-production.md) | 7 | 65 |
 | [MSP Systèmes clients — Module 01 — MSP Systèmes clients](../modules/08-msp-systemes-clients/module-01-msp-systemes-clients.md) | 24 | 195 |
 | [Sensibilisation ITIL et gestion de parc — Module 01 — Présentation d’ITIL et historique](../modules/06-sensibilisation-itil-gestion-parc/module-01-presentation-d-itil-et-historique.md) | 1 | 5 |
 | [Sensibilisation ITIL et gestion de parc — Module 02 — La gestion des services](../modules/06-sensibilisation-itil-gestion-parc/module-02-la-gestion-des-services.md) | 1 | 10 |

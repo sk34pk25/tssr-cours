@@ -1,4 +1,4 @@
-# Travaux pratiques — Utilisation GNU/Linux
+# Travaux pratiques — Utilisation d’une distribution GNU/Linux
 
 Le cours réunit onze ateliers documentés. Lire l’énoncé, faire les manipulations et relever les résultats avant d’ouvrir la correction.
 

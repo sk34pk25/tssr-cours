@@ -1,4 +1,4 @@
-# Fiches de révision — Utilisation GNU/Linux
+# Fiches de révision — Utilisation d’une distribution GNU/Linux
 
 Chaque fiche rassemble les commandes, les contrôles attendus et les écarts de lecture du support. Répondre aux questions avant d’ouvrir les explications.
 

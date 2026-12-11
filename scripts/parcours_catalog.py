@@ -3,7 +3,7 @@ import json
 from pathlib import PurePosixPath
 import re
 
-from parcours import ROOT, PlanningError, canonical_title, load_planning, text
+from parcours import ROOT, PlanningError, canonical_title, display_title, load_planning, text
 
 SECTION_NAMES = {"presentation", "contexte", "situation", "objectifs", "competences", "prerequis", "missions", "livrables", "criteres", "tests", "depannage", "synthese", "correction"}
 
@@ -63,7 +63,7 @@ def load_msp(root=ROOT):
 
 
 def resolve(period, courses, probable, msps):
-    title = canonical_title(period["cours"])
+    title = canonical_title(display_title(period["cours"]))
     if period["kind"] not in {"MSP", "COURSE"}:
         return {"state": "NON_COURSE", "path": None, "candidates": []}
     if period["kind"] == "MSP":

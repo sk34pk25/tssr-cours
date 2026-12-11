@@ -11,7 +11,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from parcours import PlanningError, canonical_title, load_planning, period_kind, status_at
+from parcours import PlanningError, canonical_title, display_title, load_planning, period_kind, status_at
 from parcours_catalog import catalog, model, load_msp, resolve, reorder_courses, doc_path
 from parcours_render import render_parcours, render_msp
 
@@ -82,6 +82,16 @@ class PlanningTests(unittest.TestCase):
         p = load_planning()[0]
         for day, expected in [("2026-06-07", "a_venir"), ("2026-06-08", "en_cours"), ("2026-06-12", "en_cours"), ("2026-06-13", "passe")]:
             self.assertEqual(status_at(p, day), expected)
+
+    def test_display_titles_harmonized_snapshot_untouched(self):
+        self.assertEqual(display_title("Initiation à Powershell"), "Initiation à PowerShell")
+        self.assertEqual(display_title("Administration d'une distribution GNU/Linux (1/2)"), "Administration Debian GNU/Linux (1/2)")
+        self.assertEqual(display_title("Sensibilisation ITIL et Gestion de Parc (2/2)"), "Sensibilisation ITIL et gestion de parc (2/2)")
+        self.assertEqual(display_title("Bases des réseaux"), "Bases des réseaux")
+        rendered = render_parcours()
+        self.assertIn("Initiation à PowerShell", rendered)
+        self.assertNotIn("Initiation à Powershell", rendered)
+        self.assertIn("Administration Debian GNU/Linux (1/2)", rendered)
 
     def test_types(self):
         for title, expected in [("Mise en situation professionnelle : services réseau", "MSP"), ("Stage en entreprise", "STAGE"), ("Interruption", "INTERRUPTION"), ("Evaluations Finales RENNES", "EVALUATION"), ("Bases des réseaux", "COURSE")]:

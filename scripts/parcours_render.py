@@ -1,7 +1,7 @@
 """Build-time HTML rendering; no writes to source documents and no network."""
 from html import escape
 
-from parcours import canonical_title
+from parcours import canonical_title, display_title
 from parcours_catalog import ROOT, catalog, load_msp, model
 
 LABELS = {"COURSE": "Cours", "MSP": "MSP", "STAGE": "Stage", "INTERRUPTION": "Interruption", "EVALUATION": "Évaluation finale"}
@@ -28,7 +28,7 @@ def render_parcours(root=ROOT):
 <span class="tssr-timeline__number">{index:02d}</span>
 <div class="tssr-timeline__body">
 <p class="tssr-timeline__date">{LABELS[p['kind']]} · <time datetime="{p['date_debut']}">{p['date_debut']}</time> → <time datetime="{p['date_fin']}">{p['date_fin']}</time></p>
-<h2>{escape(p['cours'])}</h2>
+<h2>{escape(display_title(p['cours']))}</h2>
 <dl><div><dt>Formateur(s)</dt><dd>{escape(', '.join(p['formateurs']))}</dd></div><div><dt>Modalité / lieu</dt><dd>{escape(p['modalite_lieu'])}</dd></div></dl>
 <p class="tssr-period-status" data-period-start="{p['date_debut']}" data-period-end="{p['date_fin']}">État calculé à l’ouverture avec JavaScript</p>
 <p>{access}</p></div></article>''')

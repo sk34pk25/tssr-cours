@@ -78,7 +78,7 @@ La progression ci-dessous suit les dates réelles de la formation. Elle constitu
     <span class="tssr-timeline__number">06</span>
     <div class="tssr-timeline__body">
       <span class="tssr-timeline__date">13 → 17 juillet 2026</span>
-      <h2>Administration d’une distribution GNU/Linux (1/2)</h2>
+      <h2>Administration Debian GNU/Linux (1/2)</h2>
       <p>Première semaine : Debian, installation, démarrage, maintenance, réseau et gestion des paquets.</p>
       <dl><div><dt>Formateur</dt><dd>A. C.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl>
       <a href="06-administration-linux-1/">Ouvrir l’étape 06 <span aria-hidden="true">→</span></a>
@@ -88,7 +88,7 @@ La progression ci-dessous suit les dates réelles de la formation. Elle constitu
     <span class="tssr-timeline__number">07</span>
     <div class="tssr-timeline__body">
       <span class="tssr-timeline__date">20 → 24 juillet 2026</span>
-      <h2>Administration d’une distribution GNU/Linux (2/2)</h2>
+      <h2>Administration Debian GNU/Linux (2/2)</h2>
       <p>Seconde semaine : stockage, LVM, systèmes de fichiers, utilisateurs, permissions et maintenance de production.</p>
       <dl><div><dt>Formateur</dt><dd>F. G.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl>
       <a href="07-administration-linux-2/">Ouvrir l’étape 07 <span aria-hidden="true">→</span></a>
@@ -108,7 +108,7 @@ La progression ci-dessous suit les dates réelles de la formation. Elle constitu
     <span class="tssr-timeline__number">09</span>
     <div class="tssr-timeline__body">
       <span class="tssr-timeline__date">3 → 7 août 2026</span>
-      <h2>Sensibilisation ITIL et Gestion de Parc (1/2)</h2>
+      <h2>Sensibilisation ITIL et gestion de parc (1/2)</h2>
       <p>Comprendre la gestion des services, le support, le cycle de vie ITIL étudié et l’assistance avec GLPI.</p>
       <dl><div><dt>Formateur</dt><dd>A. C.</dd></div><div><dt>Modalité</dt><dd>En ligne · Campus en ligne</dd></div></dl>
       <a href="09-itil-gestion-parc/">Ouvrir l’étape 09 <span aria-hidden="true">→</span></a>

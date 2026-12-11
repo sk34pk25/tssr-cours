@@ -50,6 +50,21 @@ def canonical_title(title):
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in title if not unicodedata.combining(c))).strip()
 
 
+# Display-only harmonization: the planning snapshot stays byte-faithful to
+# the Drive source; only the rendered course names are uniformized.
+DISPLAY_TITLES = {
+    "Initiation à Powershell": "Initiation à PowerShell",
+    "Administration d'une distribution GNU/Linux": "Administration Debian GNU/Linux",
+    "Sensibilisation ITIL et Gestion de Parc": "Sensibilisation ITIL et gestion de parc",
+}
+
+
+def display_title(title):
+    match = re.fullmatch(r"(.+?)(\s*\(\d+/\d+\))?", title)
+    base, suffix = match[1], match[2] or ""
+    return DISPLAY_TITLES.get(base, base) + suffix
+
+
 def period_kind(title):
     value = canonical_title(title)
     if value.startswith("mise en situation professionnelle"):

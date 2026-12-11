@@ -135,11 +135,11 @@ nav:
           - 02 — Bases des réseaux: parcours/02-bases-reseaux.md
           - 03 — Systèmes clients Microsoft (1/2): parcours/03-systemes-clients-microsoft-1.md
           - 04 — Systèmes clients Microsoft (2/2): parcours/04-systemes-clients-microsoft-2.md
-          - 05 — Utilisation GNU/Linux: parcours/05-utilisation-linux.md
-          - 06 — Administration GNU/Linux (1/2): parcours/06-administration-linux-1.md
-          - 07 — Administration GNU/Linux (2/2): parcours/07-administration-linux-2.md
+          - 05 — Utilisation d’une distribution GNU/Linux: parcours/05-utilisation-linux.md
+          - 06 — Administration Debian GNU/Linux (1/2): parcours/06-administration-linux-1.md
+          - 07 — Administration Debian GNU/Linux (2/2): parcours/07-administration-linux-2.md
           - 08 — MSP Systèmes clients: parcours/08-msp-systemes-clients.md
-          - 09 — ITIL et gestion de parc: parcours/09-itil-gestion-parc.md
+          - 09 — Sensibilisation ITIL et gestion de parc: parcours/09-itil-gestion-parc.md
   - MSP:
       - Mises en Situation Professionnelle: msp/index.md
   - Cours:
