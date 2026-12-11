@@ -1,6 +1,7 @@
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import tempfile
 import unittest
@@ -22,15 +23,32 @@ class PlanningTests(unittest.TestCase):
             path.write_text(value, encoding="utf-8")
             return load_planning(path)
 
-    def test_snapshot_is_only_authorized_syntax_repair(self):
+    def test_snapshot_is_only_authorized_syntax_repair_and_anonymization(self):
         raw = (ROOT / "tests/fixtures/planning-drive-original.txt").read_bytes()
         self.assertEqual(hashlib.sha256(raw).hexdigest(), "0b8ad75dbb9a7155d7990b512d8ddff2c607713503946b1523080fdb6a7b6324")
         lines = raw.decode().splitlines(keepends=True)
-        fixed = "".join(
+        repaired = [
             "- " + json.dumps(line[2:].rstrip("\n"), ensure_ascii=False) + "\n"
             if line.startswith('- "non renseigné" signifie') else
             line.replace("    cours:", "  - cours:", 1) if line.startswith("    cours:") else line
-            for line in lines)
+            for line in lines]
+        # Trainer names are published as initials only (first name, surname);
+        # the source fixture lists them as "SURNAME Firstname".
+        fixed_lines = []
+        in_formateurs = False
+        for line in repaired:
+            if re.match(r"\s*formateurs:", line):
+                in_formateurs = True
+            elif in_formateurs:
+                match = re.match(r'(\s*- )"([^"]+)"(\s*)$', line.rstrip("\n"))
+                if match and match[2] != "non renseigné":
+                    parts = match[2].replace("-", " ").split()
+                    initials = f"{parts[-1][0]}. {parts[0][0]}."
+                    line = f'{match[1]}"{initials}"{match[3]}\n'
+                elif line.strip():
+                    in_formateurs = False
+            fixed_lines.append(line)
+        fixed = "".join(fixed_lines)
         self.assertEqual((ROOT / "data/parcours_tssr.yaml").read_text(), fixed)
         # Fixed count is a fidelity assertion for this immutable fixture, not a portal limit.
         self.assertEqual(len(load_planning()), 28)

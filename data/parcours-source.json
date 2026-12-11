@@ -6,7 +6,7 @@
   "filename": "planning_formation_TSSR.yaml",
   "modifiedTime": "2026-09-21T09:18:57.712Z",
   "originalSha256": "0b8ad75dbb9a7155d7990b512d8ddff2c607713503946b1523080fdb6a7b6324",
-  "snapshotSha256": "caa3f80b55ed2dc39e1e1101131c4c9db3f6377d186ad1d461b22dc93772e02d",
-  "syntaxRepair": "Quote the non renseigne context item; insert sequence markers before the 28 cours keys. All other bytes preserved.",
+  "snapshotSha256": "8507195161745cfd68be26af98627c15e53c9710facb70a80f80ef5b4087e758",
+  "syntaxRepair": "Quote the non renseigne context item; insert sequence markers before the 28 cours keys. Trainer names anonymized to initials (first-name initial, surname initial); all other bytes preserved.",
   "timezone": "Europe/Paris"
 }

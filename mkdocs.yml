@@ -131,15 +131,15 @@ nav:
       - Parcours TSSR: parcours-tssr/index.md
       - Ancien parcours:
           - Présentation: parcours/index.md
-          - 01 — Microsoft 365: parcours/01-microsoft-365/index.md
-          - 02 — Bases des réseaux: parcours/02-bases-reseaux/index.md
-          - 03 — Systèmes clients Microsoft (1/2): parcours/03-systemes-clients-microsoft-1/index.md
-          - 04 — Systèmes clients Microsoft (2/2): parcours/04-systemes-clients-microsoft-2/index.md
-          - 05 — Utilisation GNU/Linux: parcours/05-utilisation-linux/index.md
-          - 06 — Administration GNU/Linux (1/2): parcours/06-administration-linux-1/index.md
-          - 07 — Administration GNU/Linux (2/2): parcours/07-administration-linux-2/index.md
-          - 08 — MSP Systèmes clients: parcours/08-msp-systemes-clients/index.md
-          - 09 — ITIL et gestion de parc: parcours/09-itil-gestion-parc/index.md
+          - 01 — Microsoft 365: parcours/01-microsoft-365.md
+          - 02 — Bases des réseaux: parcours/02-bases-reseaux.md
+          - 03 — Systèmes clients Microsoft (1/2): parcours/03-systemes-clients-microsoft-1.md
+          - 04 — Systèmes clients Microsoft (2/2): parcours/04-systemes-clients-microsoft-2.md
+          - 05 — Utilisation GNU/Linux: parcours/05-utilisation-linux.md
+          - 06 — Administration GNU/Linux (1/2): parcours/06-administration-linux-1.md
+          - 07 — Administration GNU/Linux (2/2): parcours/07-administration-linux-2.md
+          - 08 — MSP Systèmes clients: parcours/08-msp-systemes-clients.md
+          - 09 — ITIL et gestion de parc: parcours/09-itil-gestion-parc.md
   - MSP:
       - Mises en Situation Professionnelle: msp/index.md
   - Cours:
@@ -744,7 +744,7 @@ nav:
               - Énoncés: tp/16-sauvegarde-et-restauration/module-04/enonces.md
               - Corrections: tp/16-sauvegarde-et-restauration/module-04/corrections.md
               - Proposition de correction: tp/16-sauvegarde-et-restauration/module-04/proposition-correction.md
-          - Propositions: tp/16-sauvegarde-et-restauration/propositions.md
+          - Propositions: tp/16-sauvegarde-et-restauration/propositions/index.md
       - Réseau et Sécurité:
           - Présentation: tp/17-reseau-et-securite/index.md
           - Module 01 — Flux de sorties vers Internet:
