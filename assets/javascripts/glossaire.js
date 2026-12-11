@@ -171,6 +171,32 @@
     const state = { query: "", letter: "", course: "", module: "", sort: "az" };
     let frame = 0;
 
+    /* Petit plus : affichage par paquets, les filtres restent inchangés. */
+    const BATCH_SIZE = 8;
+    let shownCount = BATCH_SIZE;
+    let lastVisible = [];
+    const moreWrap = document.createElement("div");
+    moreWrap.className = "tssr-glossary-more";
+    moreWrap.hidden = true;
+    const moreButton = document.createElement("button");
+    moreButton.type = "button";
+    moreButton.className = "tssr-glossary-more__button";
+    const moreProgress = document.createElement("p");
+    moreProgress.className = "tssr-glossary-more__progress";
+    moreProgress.setAttribute("aria-live", "polite");
+    moreWrap.append(moreButton, moreProgress);
+    list.after(moreWrap);
+
+    /* Petit plus : sur téléphone, la recherche reste épinglée et plus grande. */
+    const searchField = search.closest(".tssr-glossary-field");
+    if (searchField && global.matchMedia && global.matchMedia("(max-width: 48em)").matches) {
+      const searchBar = document.createElement("div");
+      searchBar.className = "tssr-glossary-searchbar";
+      root.insertBefore(searchBar, controls);
+      searchBar.appendChild(searchField);
+      root.classList.add("has-sticky-search");
+    }
+
     function selectedLabel(select) {
       return select.selectedOptions[0] ? select.selectedOptions[0].textContent.trim() : "";
     }
@@ -224,18 +250,31 @@
       summary.textContent = filters.length ? `· ${filters.join(" · ")}` : "· Tous les termes";
     }
 
-    function apply() {
+    function revealHashTarget(visible) {
+      if (!global.location || !global.location.hash) return;
+      let id = global.location.hash.slice(1);
+      try { id = decodeURIComponent(id); } catch (error) { /* garder l'id brut */ }
+      const index = visible.findIndex((entry) => entry.element.id === id);
+      if (index >= shownCount) {
+        shownCount = Math.ceil((index + 1) / BATCH_SIZE) * BATCH_SIZE;
+      }
+    }
+
+    function apply(keepBatch) {
       frame = 0;
+      if (!keepBatch) shownCount = BATCH_SIZE;
       syncState();
       updateModuleOptions();
       const visible = filterAndSort(entries, state);
+      lastVisible = visible;
+      revealHashTarget(visible);
       const visibleSet = new Set(visible);
       const fragment = document.createDocumentFragment();
 
-      for (const entry of visible) {
-        entry.element.hidden = false;
+      visible.forEach((entry, index) => {
+        entry.element.hidden = index >= shownCount;
         fragment.appendChild(entry.element);
-      }
+      });
       for (const entry of entries) {
         if (visibleSet.has(entry)) continue;
         entry.element.hidden = true;
@@ -244,13 +283,21 @@
       list.appendChild(fragment);
       empty.hidden = visible.length !== 0;
       root.dataset.visible = String(visible.length);
+      const shown = Math.min(shownCount, visible.length);
+      root.dataset.shown = String(shown);
+      moreWrap.hidden = visible.length <= shownCount;
+      if (!moreWrap.hidden) {
+        const remaining = visible.length - shown;
+        moreButton.textContent = `Afficher plus de termes (${remaining} restant${remaining > 1 ? "s" : ""})`;
+        moreProgress.textContent = `${shown} sur ${visible.length} termes affichés`;
+      }
       updateLetters();
       updateSummary(visible.length);
     }
 
     function scheduleApply() {
       if (frame) cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(apply);
+      frame = requestAnimationFrame(() => apply(false));
     }
 
     search.addEventListener("input", scheduleApply);
@@ -260,12 +307,33 @@
     letterButtons.forEach((button) => {
       button.addEventListener("click", function () {
         state.letter = button.dataset.glossaryLetter;
-        apply();
+        apply(false);
       });
     });
+    const initialValues = { course: course.value, module: moduleSelect.value, sort: sort.value };
     controls.addEventListener("reset", function () {
       state.letter = "";
-      requestAnimationFrame(apply);
+      search.value = "";
+      course.value = initialValues.course;
+      moduleSelect.value = initialValues.module;
+      sort.value = initialValues.sort;
+      requestAnimationFrame(() => apply(false));
+    });
+    moreButton.addEventListener("click", function () {
+      shownCount += BATCH_SIZE;
+      apply(true);
+    });
+    global.addEventListener("hashchange", function () {
+      apply(true);
+      const target = global.location.hash && document.getElementById(decodeURIComponent(global.location.hash.slice(1)));
+      if (target && !target.hidden) target.scrollIntoView();
+    });
+    global.addEventListener("beforeprint", function () {
+      lastVisible.forEach((entry) => { entry.element.hidden = false; });
+      moreWrap.hidden = true;
+    });
+    global.addEventListener("afterprint", function () {
+      apply(true);
     });
 
     apply();
