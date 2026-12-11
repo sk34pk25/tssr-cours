@@ -11,10 +11,12 @@ Formation du 19 au 23 octobre 2026. [Voir la période dans le parcours TSSR](../
 
 ## Modules
 
-1. [Les composantes du Cloud et de Microsoft 365](module-01.md)
-2. [Administration Microsoft 365](module-02.md)
-3. [Administration Microsoft 365 — reprise documentaire du module 2](module-03.md)
-4. [Services complémentaires](module-04.md)
+| Module | Intitulé | Accès |
+|---|---|---|
+| M01 | Les composantes du Cloud et de Microsoft 365 | [Cours](module-01.md) |
+| M02 | Administration Microsoft 365 | [Cours](module-02.md) |
+| M03 | Administration Microsoft 365 — reprise documentaire du module 2 | [Cours](module-03.md) |
+| M04 | Services complémentaires | [Cours](module-04.md) |
 
 ## Révision guidée
 

@@ -132,7 +132,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 .tssr-glossary-letter.is-active {
   border-color: var(--tssr-primary);
   background: var(--tssr-primary);
-  color: #fff;
+  color: var(--tssr-on-primary);
 }
 
 .tssr-glossary-letter:disabled {
@@ -340,7 +340,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 
 .tssr-glossary-more__button:hover {
   background: var(--tssr-primary);
-  color: #fff;
+  color: var(--tssr-on-primary);
   transform: translateY(-1px);
 }
 

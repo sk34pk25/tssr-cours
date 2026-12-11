@@ -24,13 +24,13 @@
 .md-typeset .md-button--primary {
   border-color: var(--tssr-primary);
   background: var(--tssr-primary);
-  color: #f8f9ff;
+  color: var(--tssr-on-primary);
 }
 
 .md-typeset .md-button--primary:hover {
   border-color: var(--tssr-primary-hover);
   background: var(--tssr-primary-hover);
-  color: #fff;
+  color: var(--tssr-on-primary);
 }
 
 /* Native Material card grids */

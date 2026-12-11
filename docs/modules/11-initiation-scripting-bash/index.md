@@ -13,14 +13,16 @@ Préparez un dossier de laboratoire pour les essais. Utilisez une machine virtue
 
 ## Modules
 
-1. [Module 01 — Analyse](module-01-analyse.md)
-2. [Module 02 — Écriture des scripts](module-02-ecriture-des-scripts.md)
-3. [Module 03 — Premières commandes utiles aux scripts shell](module-03-premieres-commandes-utiles-aux-scripts-shell.md)
-4. [Module 04 — Les variables dans les scripts](module-04-les-variables-dans-les-scripts.md)
-5. [Module 05 — Les caractères spéciaux du script](module-05-les-caracteres-speciaux-du-script.md)
-6. [Module 06 — Exécution conditionnelle](module-06-execution-conditionnelle.md)
-7. [Module 07 — Les structures de boucle](module-07-les-structures-de-boucle.md)
-8. [Module 08 — Les fonctions](module-08-les-fonctions.md)
+| Module | Intitulé | Accès |
+|---|---|---|
+| M01 | Analyse | [Cours](module-01-analyse.md) |
+| M02 | Écriture des scripts | [Cours](module-02-ecriture-des-scripts.md) |
+| M03 | Premières commandes utiles aux scripts shell | [Cours](module-03-premieres-commandes-utiles-aux-scripts-shell.md) |
+| M04 | Les variables dans les scripts | [Cours](module-04-les-variables-dans-les-scripts.md) |
+| M05 | Les caractères spéciaux du script | [Cours](module-05-les-caracteres-speciaux-du-script.md) |
+| M06 | Exécution conditionnelle | [Cours](module-06-execution-conditionnelle.md) |
+| M07 | Les structures de boucle | [Cours](module-07-les-structures-de-boucle.md) |
+| M08 | Les fonctions | [Cours](module-08-les-fonctions.md) |
 
 ## Révision guidée
 

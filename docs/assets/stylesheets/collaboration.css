@@ -429,14 +429,14 @@
 .tssr-collab-dialog .md-button--primary {
   border-color: var(--tssr-primary);
   background: var(--tssr-primary);
-  color: #f8f9ff;
+  color: var(--tssr-on-primary);
 }
 
 .tssr-collab-dialog .md-button:hover,
 .tssr-collab-dialog .md-button:focus-visible {
   border-color: var(--tssr-primary-hover);
   background: var(--tssr-primary-hover);
-  color: #fff;
+  color: var(--tssr-on-primary);
 }
 
 .tssr-collab-dialog .md-button:disabled,
