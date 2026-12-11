@@ -36,8 +36,8 @@
 
   --tssr-diagram-info: #4355d7;
   --tssr-diagram-success: #198754;
-  --tssr-diagram-warning: #c56a13;
-  --tssr-diagram-danger: #c65361;
+  --tssr-diagram-warning: #a85a0e;
+  --tssr-diagram-danger: #b03a49;
 }
 
 [data-md-color-scheme="default"] {
