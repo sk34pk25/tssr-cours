@@ -54,7 +54,7 @@ body[data-tssr-page="home"] .md-content__inner > h1:first-child {
   border-radius: 2rem;
   background: var(--tssr-primary-soft);
   color: var(--tssr-primary);
-  font-size: 0.57rem;
+  font-size: 0.65rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   line-height: 1.4;
@@ -118,7 +118,7 @@ body[data-tssr-page="home"] .md-content__inner > h1:first-child {
 
 .tssr-hero__metric span {
   color: var(--tssr-text-muted);
-  font-size: 0.56rem;
+  font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.045em;
   text-transform: uppercase;
@@ -160,7 +160,7 @@ body[data-tssr-page="home"] .md-content__inner > h1:first-child {
   border-top: 1px solid color-mix(in srgb, var(--tssr-code-fg) 10%, transparent);
   color: color-mix(in srgb, var(--tssr-code-fg) 78%, transparent);
   font-family: var(--md-code-font, "JetBrains Mono", monospace);
-  font-size: 0.63rem;
+  font-size: 0.65rem;
 }
 
 .tssr-terminal__line span {
@@ -242,7 +242,7 @@ body[data-tssr-page="home"] .md-content__inner > h1:first-child {
 
 .tssr-module-card__meta {
   color: var(--tssr-text-muted);
-  font-size: 0.54rem;
+  font-size: 0.65rem;
   font-weight: 750;
   letter-spacing: 0.07em;
   text-transform: uppercase;

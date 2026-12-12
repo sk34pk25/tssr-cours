@@ -163,7 +163,7 @@
   color: color-mix(in srgb, var(--tssr-code-fg) 62%, transparent);
   content: attr(data-tssr-language);
   font-family: var(--md-text-font, "Inter", sans-serif);
-  font-size: 0.55rem;
+  font-size: 0.65rem;
   font-weight: 750;
   letter-spacing: 0.08em;
   line-height: 1;
@@ -299,7 +299,7 @@ body[data-tssr-page="track-index"] .tssr-module-table td:first-child {
   grid-row: 1 / span 2;
   min-width: 4.2rem;
   color: var(--tssr-primary);
-  font-size: 0.62rem;
+  font-size: 0.65rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -493,7 +493,7 @@ body[data-tssr-page="track-index"] .tssr-flow {
   background: var(--tssr-primary-soft);
   color: var(--tssr-primary);
   content: counter(tssr-step, decimal-leading-zero);
-  font-size: 0.58rem;
+  font-size: 0.65rem;
   font-weight: 800;
 }
 
