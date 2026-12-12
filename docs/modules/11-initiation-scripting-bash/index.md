@@ -9,6 +9,9 @@ Le parcours va de l’analyse du besoin au script Bash qui appelle des fonctions
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>28 septembre → 2 octobre 2026</strong><span>C. R.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 Préparez un dossier de laboratoire pour les essais. Utilisez une machine virtuelle dédiée pour le TP de gestion de comptes.
 
 ## Modules

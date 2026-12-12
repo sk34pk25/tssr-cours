@@ -9,6 +9,9 @@ Construire une maquette Debian et pfSense, puis mettre en place l’adressage, l
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>14 → 18 septembre 2026</strong><span>C. R.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 ## Modules
 
 | Module | Intitulé | Accès |

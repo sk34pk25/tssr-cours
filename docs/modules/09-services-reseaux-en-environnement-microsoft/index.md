@@ -9,6 +9,9 @@ Construire et contrôler une infrastructure de laboratoire sous Windows Server, 
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/"><span>Parcours TSSR</span><strong>31 août → 4 septembre 2026</strong><small>C. R. · Première partie</small></a><a href="../../parcours-tssr/"><span>Parcours TSSR</span><strong>7 → 11 septembre 2026</strong><small>F. G. · Seconde partie</small></a></div>
+
+
 ## Modules
 
 | Module | Intitulé | Accès |

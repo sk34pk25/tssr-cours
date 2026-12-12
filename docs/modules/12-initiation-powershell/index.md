@@ -9,6 +9,9 @@ Le cours progresse des premières commandes vers l’écriture de scripts Window
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>5 → 9 octobre 2026</strong><span>C. R.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 ## Modules
 
 | Module | Intitulé | Accès |

@@ -9,6 +9,9 @@ Code de formation **TSSR0170**. Le cours se place dans le parcours juste après 
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta tssr-index-meta--split"><a href="../../parcours-tssr/"><span>Parcours TSSR</span><strong>2 → 6 novembre 2026</strong><small>Formateur non renseigné · Première partie</small></a><a href="../../parcours-tssr/"><span>Parcours TSSR</span><strong>9 → 13 novembre 2026</strong><small>A. C. · Seconde partie</small></a></div>
+
+
 | Semaine | Dates | Formateur | Travaux |
 |---|---|---|---|
 | 1/2 | du 2 au 6 novembre 2026 | non renseigné | TP1 à TP5, modules 1 à 5 |

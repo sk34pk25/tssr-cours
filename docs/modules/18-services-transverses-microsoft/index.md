@@ -9,6 +9,9 @@ Le cours tient sur une seule semaine du parcours, du 16 au 20 novembre 2026. For
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>16 → 20 novembre 2026</strong><span>Formateur non renseigné</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 - [Période dans le parcours](../../parcours-tssr/index.md#p-921de965ef1176eb)
 
 ## Choix de présentation

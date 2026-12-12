@@ -9,6 +9,9 @@ Formation du 19 au 23 octobre 2026. [Voir la période dans le parcours TSSR](../
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>19 → 23 octobre 2026</strong><span>C. R.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 ## Modules
 
 | Module | Intitulé | Accès |

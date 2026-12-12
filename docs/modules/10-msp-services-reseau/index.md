@@ -9,6 +9,9 @@ Maquetter et vérifier une infrastructure avec pfSense, DHCP, DNS, Active Direct
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>21 → 25 septembre 2026</strong><span>C. R.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 Le dossier de formation contient un énoncé complet de **18 pages**. **Correction fournie : Inexistant.** Le cours et le TP distinguent cette source de la proposition de correction du portail.
 
 ## Modules

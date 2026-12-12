@@ -9,6 +9,9 @@ Installer le serveur, relier AD, organiser l’inventaire, traiter les tickets p
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>Hors planning</strong><span>Aucune date ni formateur dans le parcours</span></div>
+
+
 ## Périmètre du laboratoire
 
 Les supports utilisent Debian 10, GLPI 9.5 et FusionInventory, avec PHP 7.3 dans le TP et 7.4 dans le cours. Les versions et incohérences historiques restent visibles dans Original ; Optimisé explique les commandes et choix à adapter. Pour un déploiement récent, consulter la [documentation GLPI](https://help.glpi-project.org/documentation) et son [inventaire natif](https://www.glpi-project.org/en/discover-native-glpi-inventory/).

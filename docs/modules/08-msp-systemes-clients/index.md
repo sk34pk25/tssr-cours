@@ -1,6 +1,6 @@
 # MSP Systèmes clients
 
-<div class="tssr-index-meta"><span>Planning TSSR</span><strong>27 → 31 juillet 2026</strong><a href="../../parcours-tssr/#p-d9b3e37dbd8caffb">Voir la période dans le parcours</a></div>
+<div class="tssr-index-meta"><span>Planning TSSR</span><strong>27 → 31 juillet 2026</strong><span>A. C.</span><a href="../../parcours-tssr/#p-d9b3e37dbd8caffb">Voir la période dans le parcours</a></div>
 
 Mettre en place et documenter une maquette Windows et Debian : réseau, identités, stockage, permissions, impression, accès distant, sauvegardes et tableur.
 

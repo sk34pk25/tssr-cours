@@ -39,7 +39,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 .tssr-glossary-field > span,
 .tssr-glossary-alphabet legend {
   color: var(--tssr-text-soft);
-  font-size: 0.62rem;
+  font-size: 0.65rem;
   font-weight: 750;
   letter-spacing: 0.025em;
 }
@@ -255,7 +255,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 .md-typeset .tssr-glossary-card__full-name {
   margin: 0;
   color: var(--tssr-primary);
-  font-size: 0.63rem;
+  font-size: 0.65rem;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -270,7 +270,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
 .md-typeset .tssr-glossary-card__aliases {
   margin: 0.5rem 0 0;
   color: var(--tssr-text-muted);
-  font-size: 0.62rem;
+  font-size: 0.65rem;
   line-height: 1.45;
 }
 
@@ -301,7 +301,7 @@ body[data-tssr-section="glossaire"] .md-content__inner {
   border-radius: 2rem;
   background: var(--tssr-primary-soft);
   color: var(--tssr-primary) !important;
-  font-size: 0.55rem;
+  font-size: 0.65rem;
   font-weight: 720;
   line-height: 1.35;
   overflow-wrap: anywhere;

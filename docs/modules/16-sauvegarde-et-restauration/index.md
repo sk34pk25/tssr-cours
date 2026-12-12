@@ -9,6 +9,9 @@ Formation du 26 au 30 octobre 2026, formateur A. C.. [Voir la période dans le p
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>26 → 30 octobre 2026</strong><span>A. C.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 Le cours suit quatre supports et cinq énoncés de travaux pratiques. Chaque module sépare la transcription des documents et une fiche pédagogique. Aucune correction n’accompagne ces énoncés : la page de corrigé indique **Inexistant**.
 
 !!! info "Lecture des documents"

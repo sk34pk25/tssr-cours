@@ -9,6 +9,9 @@ Le parcours va des types d’hyperviseurs à la gestion d’un datacenter vSpher
 [Réviser](#revision-guidee){ .md-button }
 </div>
 
+<div class="tssr-index-meta"><span>Parcours TSSR</span><strong>12 → 16 octobre 2026</strong><span>H. K.</span><a href="../../parcours-tssr/">Voir dans le parcours →</a></div>
+
+
 ## Modules
 
 | Module | Objectif | TP | Révision |
