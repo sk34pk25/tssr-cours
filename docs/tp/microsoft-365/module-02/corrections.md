@@ -82,25 +82,16 @@ Créez l’ensemble des styles listés précédemment (il n’est pas nécessair
 
 #### Vous pouvez maintenant commencer à paramétrer les différents styles :
 
-#### Nom : ❑ Titre 1
-
-#### Style basé sur : ❑ Aucun style
-
-#### Style du paragraphe suivant ❑ T1-Paragraphe
-
-#### Police : ❑ Comic Sans Ms
-
-Taille : ❑ 14 pts - Gras.
-
-#### Espacement : ❑ 12 points avant
-
-#### ❑ 6 points après
-
-#### Numérotation : ❑ I, II, III …
-
-#### ❑ Numéro suivi d’un espace
-
-#### Retrait gauche : ❑ 0,5 cm
+| Paramètre | Valeur |
+| --- | --- |
+| Nom | ❑ Titre 1 |
+| Style basé sur | ❑ Aucun style |
+| Style du paragraphe suivant | ❑ T1-Paragraphe |
+| Police | ❑ Comic Sans Ms |
+| Taille | ❑ 14 pts - Gras. |
+| Espacement | ❑ 12 points avant ; ❑ 6 points après |
+| Numérotation | ❑ I, II, III … ; ❑ Numéro suivi d’un espace |
+| Retrait gauche | ❑ 0,5 cm |
 
 #### Liste de titres à plusieurs niveaux
 
@@ -110,65 +101,38 @@ numérotations pour les titres suivants :
 
 #### Configuration des autres styles
 
-#### Nom : ❑ Titre 2
+| Paramètre | Valeur |
+| --- | --- |
+| Nom | ❑ Titre 2 |
+| Style basé sur | ❑ Aucun style |
+| Style du paragraphe suivant | ❑ T2-Paragraphe |
+| Police | ❑ Comic sans ms |
+| Taille | ❑ 13 pts - Gras. |
+| Espacement | ❑ 6 points avant ; ❑ 3 points après |
+| Numérotation | ❑ A., B., C. … ; ❑ Numéro suivi d’un espace |
+| Retrait gauche | ❑ 0,5 cm |
 
-#### Style basé sur : ❑ Aucun style
+| Paramètre | Valeur |
+| --- | --- |
+| Nom | ❑ Titre 3 |
+| Style basé sur | ❑ Aucun style |
+| Style du paragraphe suivant | ❑ T3-Paragraphe |
+| Police | ❑ Comic sans ms |
+| Taille | ❑ 12 pts - Gras/Italique |
+| Espacement | ❑ 6 points avant ; ❑ 3 points après |
+| Numérotation | ❑ 1., 2., 3… ; ❑ Numéro suivi d’un espace |
+| Aligner à gauche | ❑ 1 cm |
 
-#### Style du paragraphe suivant ❑ T2-Paragraphe
-
-#### Police : ❑ Comic sans ms
-
-Taille : ❑ 13 pts - Gras.
-
-#### Espacement : ❑ 6 points avant
-
-#### ❑ 3 points après
-
-#### Numérotation : ❑ A., B., C. …
-
-#### ❑ Numéro suivi d’un espace
-
-#### Retrait gauche : ❑ 0,5 cm
-
-#### Nom : ❑ Titre 3
-
-#### Style basé sur : ❑ Aucun style
-
-#### Style du paragraphe suivant ❑ T3-Paragraphe
-
-#### Police : ❑ Comic sans ms
-
-#### Taille : ❑ 12 pts - Gras/Italique
-
-#### Espacement : ❑ 6 points avant
-
-#### ❑ 3 points après
-
-#### Numérotation : ❑ 1., 2., 3…
-
-#### ❑ Numéro suivi d’un espace
-
-#### Aligner à gauche : ❑ 1 cm
-
-#### Nom : ❑ Titre 4
-
-#### Style basé sur : ❑ Aucun style
-
-#### Style du paragraphe suivant ❑ T4-Puces
-
-#### Police : ❑ Comic sans ms
-
-#### Taille : ❑ 11 pts - Italique
-
-#### Espacement : ❑ 4 points avant
-
-#### ❑ 0 point après
-
-#### Numérotation : ❑ a), b), c)…
-
-#### ❑ Numéro suivi d’un espace
-
-#### Aligner à gauche : ❑ 1,5 cm
+| Paramètre | Valeur |
+| --- | --- |
+| Nom | ❑ Titre 4 |
+| Style basé sur | ❑ Aucun style |
+| Style du paragraphe suivant | ❑ T4-Puces |
+| Police | ❑ Comic sans ms |
+| Taille | ❑ 11 pts - Italique |
+| Espacement | ❑ 4 points avant ; ❑ 0 point après |
+| Numérotation | ❑ a), b), c)… ; ❑ Numéro suivi d’un espace |
+| Aligner à gauche | ❑ 1,5 cm |
 
 #### Nom : ❑ P0_Paragraphe
 
@@ -184,29 +148,15 @@ Taille : ❑ 13 pts - Gras.
 
 #### Aligner ❑ Justifier
 
-#### Nom : ❑ T1-Paragraphe
-
-#### Style basé sur : ❑ Aucun style
-
-#### Style du paragraphe suivant ❑ T1-Paragraphe
-
-#### Police : ❑ Cambria
-
-#### Taille : ❑ 13 pts
-
-#### Espacement :
-
-#### ❑ 0 point avant
-
-#### ❑ 6 points après
-
-❑ Ajouter de l’espacement entre les
-
-paragraphes de même style
-
-#### Aligner : ❑ Retrait gauche 0,75 cm
-
-#### ❑ Justifier
+| Paramètre | Valeur |
+| --- | --- |
+| Nom | ❑ T1-Paragraphe |
+| Style basé sur | ❑ Aucun style |
+| Style du paragraphe suivant | ❑ T1-Paragraphe |
+| Police | ❑ Cambria |
+| Taille | ❑ 13 pts |
+| Espacement | ❑ 0 point avant ; ❑ 6 points après ; ❑ Ajouter de l’espacement entre les paragraphes de même style |
+| Aligner | ❑ Retrait gauche 0,75 cm ; ❑ Justifier |
 
 #### Nom : ❑ T2-Paragraphe
 

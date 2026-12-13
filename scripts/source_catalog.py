@@ -334,7 +334,7 @@ def project_page(markdown, page, data):
 
 
 def label_auxiliary(markdown, page):
-    if not page.startswith(('revision/', 'memo/', 'commandes/', 'exercices/', 'tutoriels/', 'troubleshooting/', 'glossaire/')):
+    if not page.startswith(('revision/', 'memo/', 'commandes/', 'exercices/', 'tutoriels/', 'troubleshooting/', 'glossaire/', 'revision-express/')):
         return markdown
     match = re.match(r'^(# [^\n]+)\n', markdown)
     if not match:

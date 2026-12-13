@@ -2,7 +2,7 @@
 
 ## Repères essentiels
 
-- Un **classeur** contient des feuilles. Le support limite le classeur à 255 feuilles, une feuille à 10 148 576 lignes et 16 384 colonnes, de A1 à XFD10148576.
+- Un **classeur** contient des feuilles. D’après Microsoft, une feuille d’Excel moderne va de `A1` à `XFD1048576` : **1 048 576 lignes et 16 384 colonnes**. Le nombre de feuilles dépend de la mémoire. L’ancienne valeur du support est conservée dans la transcription, pas dans les repères à apprendre. [Spécifications et limites Microsoft Excel](https://support.microsoft.com/fr-fr/excel/excel-specifications-and-limits).
 - Une cellule est repérée par sa colonne et sa ligne. La touche F4 passe une référence en absolu (`$A$1`).
 - Une référence peut être remplacée par un **nom** dans le gestionnaire de noms.
 - Les parenthèses rendent un ordre de calcul explicite.

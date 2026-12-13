@@ -205,10 +205,10 @@ mysql>SHOW tables;
 
 | ID | Prénom | Nom | Ville | Age |
 | --- | --- | --- | --- | --- |
-| Fred | Enlefrigau | Stockholm |  |  |
-| François | Belététoi | Pyongyang |  |  |
-| Gilles | Edenotre | Rennes |  |  |
-| Yann | Apourtous | Caen |  |  |
+| 1 | Fred | Enlefrigau | Stockholm | 45 |
+| 2 | François | Belététoi | Pyongyang | 26 |
+| 3 | Gilles | Edenotre | Rennes | 32 |
+| 4 | Yann | Apourtous | Caen |  |
 
 #### La commande SELECT
 

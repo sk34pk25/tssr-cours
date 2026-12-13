@@ -27,7 +27,7 @@ flowchart TB
 - Un titre qui « ressemble » à un titre sans style n’entre pas dans le sommaire.
 - Pas de paragraphes vides pour créer de l’espace.
 - Tester la formule sur une ligne avant de la recopier.
-- Le support Excel écrit « 10 148 576 lignes » : à vérifier (une feuille Excel en compte 1 048 576).
+- **Erratum externe vérifié par IA :** une feuille d’Excel moderne contient 1 048 576 lignes et 16 384 colonnes. La dernière cellule est `XFD1048576`. [Spécifications et limites Microsoft Excel](https://support.microsoft.com/fr-fr/excel/excel-specifications-and-limits).
 
 ## ❓ 5 questions flash
 

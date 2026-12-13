@@ -47,13 +47,20 @@ Get-EventLog System | Format-List TimeWritten,Index,Message    # message entier
 
 ## Exporter et importer
 
+!!! info "Complément IA · correction vérifiée sur des objets fictifs"
+    Exporter les utilisateurs et les ordinateurs dans deux fichiers différents. Avec `-Append -Force`, PowerShell conserve les colonnes du premier CSV et perd celles propres aux ordinateurs. Un export d'inventaire ne doit pas servir de fichier de création de comptes.
+
 ```powershell
 Get-ADUser -Filter * | Export-Csv \\CD01\Partage\Exports\CSV\Users.csv -Delimiter ";" -NoTypeInformation
 Get-ADUser -Filter * | ConvertTo-Html | Set-Content \\CD01\Partage\Exports\CSV\Users.html
-Get-ADComputer -Filter * | Export-Csv \\CD01\Partage\Exports\CSV\Users.csv -Delimiter ";" -Append -Force
-# après avoir renommé la colonne Name en Nom :
-Import-Csv \\CD01\Partage\Exports\CSV\Users.csv -Delimiter ";" |
-  Select-Object @{n="Name";e={$_.Nom}} | New-ADUser
+Get-ADComputer -Filter * -Properties DNSHostName,IPv4Address |
+  Select-Object Name,DNSHostName,IPv4Address |
+  Export-Csv \\CD01\Partage\Exports\CSV\Computers.csv -Delimiter ";" -NoTypeInformation
+
+# Prévisualisation en lecture seule d'un CSV préparé à part pour la maquette.
+# En-tête attendu : Nom;SamAccountName
+Import-Csv .\Utilisateurs-a-creer-labo.csv -Delimiter ";" |
+  Select-Object Nom,SamAccountName | Format-Table
 Get-ChildItem \\CD01\Partage -File -Recurse |
   Select-Object @{n="Nom";e={$_.Name}}, @{n="Taille (Ko)";e={'{0:N2}' -f ($_.Length/1KB)}} | Format-List
 ```

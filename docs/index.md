@@ -9,10 +9,10 @@ hide:
 
 # Apprendre. Pratiquer. Diagnostiquer.
 
-<p class="tssr-hero__lead">Tout le parcours en un coup d’œil : les 18 cours dans l’ordre, les TP pour manipuler, les révisions et les quiz pour consolider avant les évaluations.</p>
+<p class="tssr-hero__lead">Retrouve les 18 cours du catalogue, le planning de la formation, les TP pour manipuler et les révisions et quiz pour te préparer aux évaluations.</p>
 
 <div class="tssr-hero__actions" markdown>
-[Suivre le parcours](parcours-tssr/index.md){ .md-button .md-button--primary }
+[Voir le planning](parcours-tssr/index.md){ .md-button .md-button--primary }
 [Réviser maintenant](revision/index.md){ .md-button }
 [Faire un TP](tp/index.md){ .md-button }
 </div>
@@ -62,7 +62,7 @@ hide:
 
     ---
 
-    Énoncés et corrections des TP de tous les cours, dépliés dans le menu.
+    Énoncés de TP et corrigés lorsqu’ils sont disponibles. Les propositions pédagogiques sont distinguées des corrigés ENI.
 
     [Réaliser les TP](tp/index.md)
 
@@ -92,9 +92,12 @@ hide:
 
 </div>
 
-<div class="tssr-section-heading">
-  <h2>Les 18 cours</h2>
-  <p>Dans l’ordre du site, qui suit le parcours de formation. Le [parcours chronologique](parcours-tssr/index.md) donne les dates période par période.</p>
+<div class="tssr-section-heading" markdown>
+
+## Les 18 cours
+
+Ce catalogue est organisé par cours, pas par date. Le [planning de la formation](parcours-tssr/index.md) présente les périodes dans l’ordre chronologique.
+
 </div>
 
 <div class="tssr-module-grid tssr-course-grid">

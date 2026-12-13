@@ -127,8 +127,8 @@ extra:
   generator: false
 nav:
   - Accueil: index.md
-  - Parcours TSSR:
-      - Parcours TSSR: parcours-tssr/index.md
+  - Planning TSSR:
+      - Planning de la formation: parcours-tssr/index.md
       - Ancien parcours:
           - Présentation: parcours/index.md
           - 01 — Microsoft 365: parcours/01-microsoft-365.md
@@ -986,7 +986,7 @@ nav:
       - Sauvegarde et Restauration: revision-express/sauvegarde-restauration.md
       - Réseau et Sécurité: revision-express/reseau-securite.md
       - Services transverses Microsoft: revision-express/services-transverses.md
-  - Révisions:
+  - Révisions détaillées:
       - Présentation: revision/index.md
       - Bases des réseaux:
           - Présentation: revision/reseaux/index.md

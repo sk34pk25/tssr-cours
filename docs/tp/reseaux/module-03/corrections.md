@@ -91,3 +91,29 @@
 | 6e (classe C) | un /28, un /27, deux /26 |
 
 [Énoncé](enonces.md) · [Cours du module](../../../modules/01-bases-reseaux/module-03-l-adressage-ipv4.md)
+
+## Complément IA — tableau de travail du deuxième réseau
+
+Reconstitution accessible d’après le corrigé du TP de sous-réseaux, p. 9, et vérification par calcul CIDR. Les cellules « partiel » indiquent qu’un bloc recouvre des zones libres et occupées ; un tiret signifie que l’adresse de début n’est pas alignée sur ce préfixe. La ligne des hôtes correspond aux adresses utilisables hors adresse de réseau et de diffusion.
+
+| Début du bloc | /24 | /25 | /26 | /27 | /28 |
+|---|---|---|---|---|---|
+| `192.168.10.0` | partiel | occupé | occupé | occupé | occupé |
+| `192.168.10.16` | — | — | — | — | occupé |
+| `192.168.10.32` | — | — | — | occupé | occupé |
+| `192.168.10.48` | — | — | — | — | occupé |
+| `192.168.10.64` | — | — | occupé | occupé | occupé |
+| `192.168.10.80` | — | — | — | — | occupé |
+| `192.168.10.96` | — | — | — | occupé | occupé |
+| `192.168.10.112` | — | — | — | — | occupé |
+| `192.168.10.128` | — | partiel | partiel | occupé | occupé |
+| `192.168.10.144` | — | — | — | — | occupé |
+| `192.168.10.160` | — | — | — | occupé | occupé |
+| `192.168.10.176` | — | — | — | — | occupé |
+| `192.168.10.192` | — | — | partiel | libre | libre |
+| `192.168.10.208` | — | — | — | — | libre |
+| `192.168.10.224` | — | — | — | partiel | occupé |
+| `192.168.10.240` | — | — | — | — | libre |
+| Hôtes utilisables | 254 | 126 | 62 | 30 | 14 |
+
+Les blocs libres maximaux sont `192.168.10.192/27` et `192.168.10.240/28`. Un `/28` libre à l’intérieur du premier est déjà inclus dans le `/27` : ne pas le compter deux fois.

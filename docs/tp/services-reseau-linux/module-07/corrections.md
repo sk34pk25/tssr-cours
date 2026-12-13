@@ -4,7 +4,7 @@ La démarche suit les objectifs des énoncés. Les écarts du corrigé source et
 
 ## TP 1 — Zone directe et zones inverses
 
-Sur DEB-S2, déclarer `tssr.example` dans `named.conf.local` et utiliser un fichier de zone dont le chemin correspond à la déclaration. Choisir le même `X` partout. Le cours fournit une configuration complète pour `X=30`. Renseigner le SOA, le NS, les deux serveurs, les deux adresses LAN de RouTux, le LAN de pfSense, `ns1` et `test`. L’énoncé place `ns1` sur DEB-S2 à `.12`. La valeur `.11` imprimée dans la solution désigne DEB-S1. Le nom canonique de l’alias est `ns1.tssr.example.`.
+Sur DEB-S2, déclarer `tssr.example` dans `named.conf.local` et utiliser un fichier de zone dont le chemin correspond à la déclaration. Choisir le même `X` partout. Pour retrouver les fragments de configuration, consulte le cours lié ; les exemples ne constituent pas une configuration complète pour `X=30`. Les valeurs ci-dessous suivent la maquette du TP. Renseigner le SOA, le NS, les deux serveurs, les deux adresses LAN de RouTux, le LAN de pfSense, `ns1` et `test`. L’énoncé place `ns1` sur DEB-S2 à `.12`. La valeur `.11` imprimée dans la solution désigne DEB-S1. Le nom canonique de l’alias est `ns1.tssr.example.`.
 
 Exécuter `named-checkzone` et `named-checkconf -z`, puis `rndc reload`. Interroger directement DEB-S2 pour SOA, NS, A et CNAME. Pour l’accès par nom court, distribuer le suffixe avec DHCP et vérifier la prise en compte après renouvellement du bail. Le point final des noms absolus évite d’ajouter une deuxième fois le suffixe de zone.
 

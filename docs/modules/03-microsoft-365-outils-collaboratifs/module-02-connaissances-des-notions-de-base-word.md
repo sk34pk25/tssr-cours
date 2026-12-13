@@ -291,23 +291,12 @@ Visuel du support.
 - Hiérarchiser la numérotation des titres
 - Gérer grâce à la liste à plusieurs niveaux
 
-①
-
-②
-
-- À chaque niveau
-
-| • Appuyer sur le bouton Plus en bas à gauche | ① |  |
-| --- | --- | --- |
-| • Choisir le style | ② |  |
-| • Choisir la mise en forme si nécessaire | ③ | ③ |
-| • Choisir la position du texte | ④ |  |
-
-- La mise en forme des titres peut être
-
-④
-
-refaite titre par titre
+- À chaque niveau :
+- ① Appuyer sur le bouton Plus en bas à gauche.
+- ② Choisir le style.
+- ③ Choisir la mise en forme si nécessaire.
+- ④ Choisir la position du texte.
+- La mise en forme des titres peut être refaite titre par titre.
 
 ![Visuel du support](../../assets/course-sources/isolated/m365-7677971f0370-p09-1.webp)
 
@@ -396,38 +385,10 @@ Visuel du support.
 
 ### Page 13
 
-- Espacement des titres et des paragraphes
-- Ne pas utiliser de paragraphes vides
-- Paragraphes ne contenant pas de texte
-
-| • Symboliser par le caractère non affichable | ④ |
-| --- | --- |
-
-- Utiliser l’espacement de paragraphe
-
-| • Utiliser l’outil « Interligne et espacement de paragraphe » | ① |
-| --- | --- |
-| Choisir l’interligne du paragraphe | ② |
-
-| • | Ajouter ou supprimer l’espace | ③ |
-| --- | --- | --- |
-| • Paramétrer les options d’interligne | ④ |  |
-
-①
-
-| • | L’alignement |  |
-| --- | --- | --- |
-| • | Gauche |  |
-| • | Centrer |  |
-| • | Droite |  |
-| • | Justifier |  |
-| • | Le retrait | ② |
-| • | L’espacement |  |
-| • | Avant |  |
-| • | Après |  |
-| • | L’interlignage |  |
-
-③
+- Espacement des titres et des paragraphes : ne pas utiliser de paragraphes vides (paragraphes ne contenant pas de texte, repérables avec le caractère non affichable).
+- Utiliser l’espacement de paragraphe et l’outil « Interligne et espacement de paragraphe ».
+- Choisir l’interligne du paragraphe ; ajouter ou supprimer l’espace.
+- Paramétrer les options d’interligne : alignement (gauche, centrer, droite, justifier), retrait, espacement (avant, après et interlignage).
 
 - À partir de l’accès rapide des styles
 - Clic droit sur un style

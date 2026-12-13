@@ -1,5 +1,8 @@
 # Module 03 — Connaissances des notions de base d’Excel
 
+!!! warning "Erratum externe au support, vérifié par IA"
+    Le support d’origine est conservé tel quel. Pour Excel moderne : 1 048 576 lignes, 16 384 colonnes et dernière cellule `XFD1048576`. Le nombre de feuilles dépend de la mémoire disponible. Source : [Spécifications et limites Microsoft Excel](https://support.microsoft.com/fr-fr/excel/excel-specifications-and-limits).
+
 [Travaux pratiques](../../tp/microsoft-365/module-03/index.md)
 
 Les parties ci-dessous reprennent le cours original, dans le même ordre. Les encadrés et les schémas répètent ses formulations.
@@ -110,10 +113,10 @@ flowchart LR
     N2["À l’ordinateur"]
     N3["Au système d’exploitation"]
     N4["Limitation d’un classeur :"]
-    N5["Nombre de feuilles : 255"]
+    N5["Nombre de feuilles d’un classeur : selon la mémoire disponible"]
     N6["Les limitations d’une feuille sont :"]
-    N7["Nombre de feuilles : 255"]
-    N8["Nombre de lignes maximum : 10 148 576"]
+    N7["Nombre de feuilles d’un classeur : selon la mémoire disponible"]
+    N8["Nombre de lignes maximum : 1 048 576"]
     N1 --> N2
     N2 --> N3
     N3 --> N4
@@ -127,12 +130,11 @@ flowchart LR
 - À l’ordinateur
 - Au système d’exploitation
 - Limitation d’un classeur :
-- Nombre de feuilles : 255
+- Nombre de feuilles d’un classeur : selon la mémoire disponible
 - Les limitations d’une feuille sont :
-- Nombre de feuilles : 255
-- Nombre de lignes maximum : 10 148 576
+- Nombre de lignes maximum : 1 048 576
 - Nombre de colonnes maximum : 16 384
-- Nom des cellules va de A1 à XFD10148576
+- Nom des cellules va de A1 à XFD1048576
 - Nom d’une feuille : 31 caractères maximum
 - Nombre de caractères dans une cellule
 - Texte : 32767 caractères
@@ -205,7 +207,7 @@ Visuel du support.
 - Les cellules
 - Référencées par une ou plusieurs lettres (colonne) et un nombre (ligne)
 - La première cellule : A1
-- La dernière cellule : XFD10148576
+- La dernière cellule : XFD1048576
 - Modification des références
 - La référence peut-être remplacée par un nom
 - La zone « référence » est modifiable
@@ -329,29 +331,17 @@ Visuel du support.
 - Quelques fonctions à connaître
 - Fonctions « Mathématiques »
 
-| alea() : Génère en nombre aléatoire entre 0 et 1 | Ex : = alea()*100 | Résultat : variable x 100 |  |
-| --- | --- | --- | --- |
-| arrondi() : Arrondit un nombre à X chiffre après la virgule | Ex : = arrondi(3,14159;2) | Résultat : 3,14 |  |
-| • | arrondi.inf() |  |  |
-| • | arronfi.sup() | Ex : = arrondi.inf(3,14159;3) | Résultat : 3,141 |
-| Ex : = arrondi.sup(3,14159;3) | Résultat : 3,142 |  |  |
-| ent() : Arrondit un nombre à l’entier inférieur | Ex : = ent(3,14159) | Résultat : 3 |  |
-| produit() : Multiplie tous les nombres | Ex : = produit(B2:B3;2) | Résultat : (B2 x B3) x 2 |  |
-
-##### Equivalent à *
-
-| somme() : Additionne tous les nombres | Ex : = somme(B2:B3) | Résultat : B2 + B3 |
+| Fonction | Exemple | Résultat |
 | --- | --- | --- |
-
-##### Equivalent à +
-
-| quotient() : Donne la partie entière du résultat d’une | Ex : = quotient(5;2) | Résultat : 5/2 = 2 |
-| --- | --- | --- |
-
-division
-
-| mod() : Renvoie le reste d’une division | Ex : = mod(5;2) | Résultat : 1 |
-| --- | --- | --- |
+| alea() : Génère en nombre aléatoire entre 0 et 1 | = alea()*100 | variable x 100 |
+| arrondi() : Arrondit un nombre à X chiffre après la virgule | = arrondi(3,14159;2) | 3,14 |
+| arrondi.inf() | = arrondi.inf(3,14159;3) | 3,141 |
+| arronfi.sup() [sic] | = arrondi.sup(3,14159;3) | 3,142 |
+| ent() : Arrondit un nombre à l’entier inférieur | = ent(3,14159) | 3 |
+| produit() : Multiplie tous les nombres (équivalent à *) | = produit(B2:B3;2) | (B2 x B3) x 2 |
+| somme() : Additionne tous les nombres (équivalent à +) | = somme(B2:B3) | B2 + B3 |
+| quotient() : Donne la partie entière du résultat d’une division | = quotient(5;2) | 5/2 = 2 |
+| mod() : Renvoie le reste d’une division | = mod(5;2) | 1 |
 
 ### Page 8
 
@@ -405,27 +395,14 @@ Visuel du support.
 - Quelques fonctions à connaître
 - Fonctions « Logique »
 
-| si() : Retourne une valeur après avoir vérifié une | Ex : = SI(B5="Yann";Vrai;Faux) | Résultat : "Vrai" |
+| Fonction | Exemple | Résultat |
 | --- | --- | --- |
-
-ou plusieurs conditions
-
-| et() : Permet d’effectuer un test avec plusieurs | Ex : = SI(ET(B4="Gilles";A4>2);"OK";"Anormal") Résultat : "Vrai" | Ex : = ET(A2<A5;A3<3) |
-| --- | --- | --- |
-| conditions à vérifier | Résultat : "OK" |  |
-
-##### Toutes les conditions doivent être validées
-
-| ou() : Permet d’effectuer un test avec plusieurs | Ex : = OU(B2="François";A3>=2) | Résultat : "Vrai" Résultat : |
-| --- | --- | --- |
-| conditions à vérifier. | Ex : = SI(OU(D3="Rennes";E1>50);"au moins une | "au moins une valeur est |
-
-valeur est ok";"Faux")
-
-| Une condition doit être validée | ok" |  |
-| --- | --- | --- |
-| sierreur() : Permet de gérer les erreurs | Ex : = SIERREUR(moy(E2:E5);"une valeur est | Résultat : "une valeur est NULL" |
-| retournées par une fonction | NULL") |  |
+| si() : Retourne une valeur après avoir vérifié une ou plusieurs conditions | = SI(B5="Yann";Vrai;Faux) | "Vrai" |
+| et() : Permet d’effectuer un test avec plusieurs conditions à vérifier. Toutes les conditions doivent être validées. | = ET(A2<A5;A3<3) | "Vrai" |
+| et() (autre exemple) | = SI(ET(B4="Gilles";A4>2);"OK";"Anormal") | "OK" |
+| ou() : Permet d’effectuer un test avec plusieurs conditions à vérifier. Une condition doit être validée. | = OU(B2="François";A3>=2) | "Vrai" |
+| ou() (autre exemple) | = SI(OU(D3="Rennes";E1>50);"au moins une valeur est ok";"Faux") | "au moins une valeur est ok" |
+| sierreur() : Permet de gérer les erreurs retournées par une fonction | = SIERREUR(moy(E2:E5);"une valeur est NULL") | "une valeur est NULL" |
 
 #### Connaissances des notions de base d’Excel
 

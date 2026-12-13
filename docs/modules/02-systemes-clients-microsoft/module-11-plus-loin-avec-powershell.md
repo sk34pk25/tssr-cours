@@ -166,7 +166,7 @@ Capture du support — Projection Name, Status et LinkSpeed.
 flowchart LR
     N1["Les objets fournis par le pipeline sont parfois nombreux."]
     N2["Mettre en place le filtrage pour ne garder que les propriétés nécessaires."]
-    N3["`Get-Help About_Comparison_Operator`."]
+    N3["Get-Help About_Comparison_Operator."]
     N1 --> N2
     N2 --> N3
 ```
@@ -221,9 +221,9 @@ Capture du support — Résultat du filtrage Status -like Up.
 ```mermaid
 flowchart LR
     N1["Pour filtrer plusieurs propriétés."]
-    N2["Nécessite aussi la cmdlet `Where-Object`."]
-    N3["Possibilité d’utiliser la variable `$PSITEM` ou `$_` pour être plus productif."]
-    N4["`$_` contient tous les objets transmis à `Where-Object`."]
+    N2["Nécessite aussi la cmdlet Where-Object."]
+    N3["Possibilité d’utiliser la variable $PSITEM ou $_ pour être plus productif."]
+    N4["$_ contient tous les objets transmis à Where-Object."]
     N1 --> N2
     N2 --> N3
     N3 --> N4

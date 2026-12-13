@@ -429,44 +429,7 @@ disque C : et D :.
 
 - Créez 12 Portables Alienware et affectez chaque ordinateur à un utilisateur d’Olympus.
 
-- Connectez chaque Portable à un port de switch disponible dans le lieu où ils se trouvent
-
-| ▪ | Nom « Port - » . |
-| --- | --- |
-| ▪ | Type de port« RJ45 » . |
-| ▪ | Vitesse 1 Gbit/s . |
-| ▪ | Carte réseau « RJ45 -Killer-E3000 » . |
-| o Créez1 portréseau WIFI pour ce gabarit . |  |
-| ▪ | Numéro0 . |
-| ▪ | Nom « Port - » . |
-| ▪ | Carte réseau « Killer-WIFI -6 -AX1650 » . |
-| ▪ | Mode WIFI « Géré » . |
-| ▪ | Version du protocole «a/b/g/n/y » . |
-| o Créez lesystème d’exploitation « Windows 10 »pour ce gabarit . |  |
-| ▪ | Architecture « 64 bits » . . |
-| ▪ | Noyau « Hybride » . |
-| ▪ | Version « 20 H2 » . |
-| ▪ | Edition « PRO » . |
-| o Créez un logiciel « Office365 -ProPlus » . |  |
-| ▪ | Éditeur «Microsoft » . |
-| ▪ | Catégorie« Bureautique » . |
-| ▪ | Version « ProPlus » . |
-| o Créez 60 licences « Office365 -Proplus » . |  |
-| ▪ | Éditeur «Microsoft » . |
-| ▪ | Statut « attribué » . |
-| ▪ | Type « volume» . |
-| ▪ | Version utilisée « ProPlus – en stock » . |
-| ▪ | Version d’achat « ProPlus – en stock » . |
-| ▪ | Autorisezle dépassement de quota « non » . |
-| o Installez le logiciel « Office365 -ProPlus » et affectez une licence sur ce gabarit . |  |
-| • | Créezautantde prise réseau que d’utilisateur dans chaque lieu . |
-| o Nom « Prise-1 » « Prise-2 » etc , , . |  |
-| o Quatre en « salle des trésors » . |  |
-| o Deux à « l’Hôtellerie » . |  |
-| o Quatre au « Temple d’Héra » . |  |
-| o Deux au « temple de Zeux » . |  |
-
-par les prises situées dans ces lieux.
+- Connectez chaque Portable à un port de switch disponible dans le lieu où ils se trouvent par les prises situées dans ces lieux.
 
 ### Réservation
 
