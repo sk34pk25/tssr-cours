@@ -336,7 +336,7 @@
   <span class="md-ellipsis">
     
   
-    Parcours TSSR
+    Planning TSSR
   
 
     
@@ -358,7 +358,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Parcours TSSR
+    Planning TSSR
   
 
           </label>
@@ -6448,6 +6448,17 @@
     <span class="md-ellipsis">
       
         F — Segments libres
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complement-ia-tableau-de-travail-du-deuxieme-reseau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complément IA — tableau de travail du deuxième réseau
       
     </span>
   </a>
@@ -28338,7 +28349,7 @@
   <span class="md-ellipsis">
     
   
-    Révisions
+    Révisions détaillées
   
 
     
@@ -28360,7 +28371,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Révisions
+    Révisions détaillées
   
 
           </label>
@@ -34676,6 +34687,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#complement-ia-tableau-de-travail-du-deuxieme-reseau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complément IA — tableau de travail du deuxième réseau
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -35460,6 +35482,159 @@
 </tbody>
 </table>
 <p><a href="../enonces/">Énoncé</a> · <a href="../../../../modules/01-bases-reseaux/module-03-l-adressage-ipv4/">Cours du module</a></p>
+<h2 id="complement-ia-tableau-de-travail-du-deuxieme-reseau">Complément IA — tableau de travail du deuxième réseau<a class="headerlink" href="#complement-ia-tableau-de-travail-du-deuxieme-reseau" title="Permanent link">¶</a></h2>
+<p>Reconstitution accessible d’après le corrigé du TP de sous-réseaux, p. 9, et vérification par calcul CIDR. Les cellules « partiel » indiquent qu’un bloc recouvre des zones libres et occupées ; un tiret signifie que l’adresse de début n’est pas alignée sur ce préfixe. La ligne des hôtes correspond aux adresses utilisables hors adresse de réseau et de diffusion.</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Début du bloc</th>
+<th scope="col">/24</th>
+<th scope="col">/25</th>
+<th scope="col">/26</th>
+<th scope="col">/27</th>
+<th scope="col">/28</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>192.168.10.0</code></td>
+<td>partiel</td>
+<td>occupé</td>
+<td>occupé</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.16</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.32</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.48</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.64</code></td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.80</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.96</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.112</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.128</code></td>
+<td>—</td>
+<td>partiel</td>
+<td>partiel</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.144</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.160</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.176</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.192</code></td>
+<td>—</td>
+<td>—</td>
+<td>partiel</td>
+<td>libre</td>
+<td>libre</td>
+</tr>
+<tr>
+<td><code>192.168.10.208</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>libre</td>
+</tr>
+<tr>
+<td><code>192.168.10.224</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>partiel</td>
+<td>occupé</td>
+</tr>
+<tr>
+<td><code>192.168.10.240</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>libre</td>
+</tr>
+<tr>
+<td>Hôtes utilisables</td>
+<td>254</td>
+<td>126</td>
+<td>62</td>
+<td>30</td>
+<td>14</td>
+</tr>
+</tbody>
+</table>
+<p>Les blocs libres maximaux sont <code>192.168.10.192/27</code> et <code>192.168.10.240/28</code>. Un <code>/28</code> libre à l’intérieur du premier est déjà inclus dans le <code>/27</code> : ne pas le compter deux fois.</p>
 </div>
 </div>
 </div>

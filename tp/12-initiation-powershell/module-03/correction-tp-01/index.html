@@ -336,7 +336,7 @@
   <span class="md-ellipsis">
     
   
-    Parcours TSSR
+    Planning TSSR
   
 
     
@@ -358,7 +358,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Parcours TSSR
+    Planning TSSR
   
 
           </label>
@@ -28316,7 +28316,7 @@
   <span class="md-ellipsis">
     
   
-    Révisions
+    Révisions détaillées
   
 
     
@@ -28338,7 +28338,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Révisions
+    Révisions détaillées
   
 
           </label>
@@ -34981,14 +34981,22 @@ KB'
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nb">Get-EventLog</span> <span class="n">System</span> <span class="p">|</span> <span class="nb">Format-List</span> <span class="n">TimeWritten</span><span class="p">,</span><span class="n">Index</span><span class="p">,</span><span class="n">Message</span>    <span class="c"># message entier</span>
 </span></code></pre></div>
 <h2 id="exporter-et-importer">Exporter et importer<a class="headerlink" href="#exporter-et-importer" title="Permanent link">¶</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Complément IA · correction vérifiée sur des objets fictifs</p>
+<p>Exporter les utilisateurs et les ordinateurs dans deux fichiers différents. Avec <code>-Append -Force</code>, PowerShell conserve les colonnes du premier CSV et perd celles propres aux ordinateurs. Un export d'inventaire ne doit pas servir de fichier de création de comptes.</p>
+</div>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">Get-ADUser</span> <span class="n">-Filter</span> <span class="p">*</span> <span class="p">|</span> <span class="nb">Export-Csv</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Exports</span><span class="p">\</span><span class="n">CSV</span><span class="p">\</span><span class="n">Users</span><span class="p">.</span><span class="n">csv</span> <span class="n">-Delimiter</span> <span class="s2">";"</span> <span class="n">-NoTypeInformation</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="nb">Get-ADUser</span> <span class="n">-Filter</span> <span class="p">*</span> <span class="p">|</span> <span class="nb">ConvertTo-Html</span> <span class="p">|</span> <span class="nb">Set-Content</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Exports</span><span class="p">\</span><span class="n">CSV</span><span class="p">\</span><span class="n">Users</span><span class="p">.</span><span class="n">html</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nb">Get-ADComputer</span> <span class="n">-Filter</span> <span class="p">*</span> <span class="p">|</span> <span class="nb">Export-Csv</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Exports</span><span class="p">\</span><span class="n">CSV</span><span class="p">\</span><span class="n">Users</span><span class="p">.</span><span class="n">csv</span> <span class="n">-Delimiter</span> <span class="s2">";"</span> <span class="n">-Append</span> <span class="n">-Force</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="c"># après avoir renommé la colonne Name en Nom :</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="nb">Import-Csv</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Exports</span><span class="p">\</span><span class="n">CSV</span><span class="p">\</span><span class="n">Users</span><span class="p">.</span><span class="n">csv</span> <span class="n">-Delimiter</span> <span class="s2">";"</span> <span class="p">|</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>  <span class="nb">Select-Object</span> <span class="p">@{</span><span class="n">n</span><span class="p">=</span><span class="s2">"Name"</span><span class="p">;</span><span class="n">e</span><span class="p">={</span><span class="nv">$_</span><span class="p">.</span><span class="n">Nom</span><span class="p">}}</span> <span class="p">|</span> <span class="nb">New-ADUser</span>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="nb">Get-ChildItem</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span> <span class="o">-File</span> <span class="n">-Recurse</span> <span class="p">|</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>  <span class="nb">Select-Object</span> <span class="p">@{</span><span class="n">n</span><span class="p">=</span><span class="s2">"Nom"</span><span class="p">;</span><span class="n">e</span><span class="p">={</span><span class="nv">$_</span><span class="p">.</span><span class="n">Name</span><span class="p">}},</span> <span class="p">@{</span><span class="n">n</span><span class="p">=</span><span class="s2">"Taille (Ko)"</span><span class="p">;</span><span class="n">e</span><span class="p">={</span><span class="s1">'{0:N2}'</span> <span class="o">-f</span> <span class="p">(</span><span class="nv">$_</span><span class="p">.</span><span class="n">Length</span><span class="p">/</span><span class="n">1KB</span><span class="p">)}}</span> <span class="p">|</span> <span class="nb">Format-List</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nb">Get-ADComputer</span> <span class="n">-Filter</span> <span class="p">*</span> <span class="n">-Properties</span> <span class="n">DNSHostName</span><span class="p">,</span><span class="n">IPv4Address</span> <span class="p">|</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>  <span class="nb">Select-Object</span> <span class="n">Name</span><span class="p">,</span><span class="n">DNSHostName</span><span class="p">,</span><span class="n">IPv4Address</span> <span class="p">|</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>  <span class="nb">Export-Csv</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span><span class="p">\</span><span class="n">Exports</span><span class="p">\</span><span class="n">CSV</span><span class="p">\</span><span class="n">Computers</span><span class="p">.</span><span class="n">csv</span> <span class="n">-Delimiter</span> <span class="s2">";"</span> <span class="n">-NoTypeInformation</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="c"># Prévisualisation en lecture seule d'un CSV préparé à part pour la maquette.</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="c"># En-tête attendu : Nom;SamAccountName</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="nb">Import-Csv</span> <span class="p">.\</span><span class="n">Utilisateurs-a-creer-labo</span><span class="p">.</span><span class="n">csv</span> <span class="n">-Delimiter</span> <span class="s2">";"</span> <span class="p">|</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>  <span class="nb">Select-Object</span> <span class="n">Nom</span><span class="p">,</span><span class="n">SamAccountName</span> <span class="p">|</span> <span class="nb">Format-Table</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="nb">Get-ChildItem</span> <span class="p">\\</span><span class="n">CD01</span><span class="p">\</span><span class="n">Partage</span> <span class="o">-File</span> <span class="n">-Recurse</span> <span class="p">|</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>  <span class="nb">Select-Object</span> <span class="p">@{</span><span class="n">n</span><span class="p">=</span><span class="s2">"Nom"</span><span class="p">;</span><span class="n">e</span><span class="p">={</span><span class="nv">$_</span><span class="p">.</span><span class="n">Name</span><span class="p">}},</span> <span class="p">@{</span><span class="n">n</span><span class="p">=</span><span class="s2">"Taille (Ko)"</span><span class="p">;</span><span class="n">e</span><span class="p">={</span><span class="s1">'{0:N2}'</span> <span class="o">-f</span> <span class="p">(</span><span class="nv">$_</span><span class="p">.</span><span class="n">Length</span><span class="p">/</span><span class="n">1KB</span><span class="p">)}}</span> <span class="p">|</span> <span class="nb">Format-List</span>
 </span></code></pre></div>
 <div class="admonition danger">
 <p class="admonition-title">Commande destructrice du support</p>

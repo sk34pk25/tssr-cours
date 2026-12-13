@@ -336,7 +336,7 @@
   <span class="md-ellipsis">
     
   
-    Parcours TSSR
+    Planning TSSR
   
 
     
@@ -358,7 +358,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Parcours TSSR
+    Planning TSSR
   
 
           </label>
@@ -28283,7 +28283,7 @@
   <span class="md-ellipsis">
     
   
-    Révisions
+    Révisions détaillées
   
 
     
@@ -28305,7 +28305,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Révisions
+    Révisions détaillées
   
 
           </label>
@@ -34837,7 +34837,7 @@ $ ping  deb-s2.tssr.example.</code></pre><p>Que se passe-t-il ?</p><h3>Etape 4 -
 </div>
 <p>La démarche suit les objectifs des énoncés. Les écarts du corrigé source et les adaptations sont signalés au moment de la manipulation. Les transcriptions complètes restent dans l’onglet Original.</p>
 <h2 id="tp-1-zone-directe-et-zones-inverses">TP 1 — Zone directe et zones inverses<a class="headerlink" href="#tp-1-zone-directe-et-zones-inverses" title="Permanent link">¶</a></h2>
-<p>Sur DEB-S2, déclarer <code>tssr.example</code> dans <code>named.conf.local</code> et utiliser un fichier de zone dont le chemin correspond à la déclaration. Choisir le même <code>X</code> partout. Le cours fournit une configuration complète pour <code>X=30</code>. Renseigner le SOA, le NS, les deux serveurs, les deux adresses LAN de RouTux, le LAN de pfSense, <code>ns1</code> et <code>test</code>. L’énoncé place <code>ns1</code> sur DEB-S2 à <code>.12</code>. La valeur <code>.11</code> imprimée dans la solution désigne DEB-S1. Le nom canonique de l’alias est <code>ns1.tssr.example.</code>.</p>
+<p>Sur DEB-S2, déclarer <code>tssr.example</code> dans <code>named.conf.local</code> et utiliser un fichier de zone dont le chemin correspond à la déclaration. Choisir le même <code>X</code> partout. Pour retrouver les fragments de configuration, consulte le cours lié ; les exemples ne constituent pas une configuration complète pour <code>X=30</code>. Les valeurs ci-dessous suivent la maquette du TP. Renseigner le SOA, le NS, les deux serveurs, les deux adresses LAN de RouTux, le LAN de pfSense, <code>ns1</code> et <code>test</code>. L’énoncé place <code>ns1</code> sur DEB-S2 à <code>.12</code>. La valeur <code>.11</code> imprimée dans la solution désigne DEB-S1. Le nom canonique de l’alias est <code>ns1.tssr.example.</code>.</p>
 <p>Exécuter <code>named-checkzone</code> et <code>named-checkconf -z</code>, puis <code>rndc reload</code>. Interroger directement DEB-S2 pour SOA, NS, A et CNAME. Pour l’accès par nom court, distribuer le suffixe avec DHCP et vérifier la prise en compte après renouvellement du bail. Le point final des noms absolus évite d’ajouter une deuxième fois le suffixe de zone.</p>
 <p>Créer les deux déclarations inverses, par exemple <code>30.18.172.in-addr.arpa</code> et <code>30.168.192.in-addr.arpa</code>. Utiliser un fichier distinct pour chaque zone, avec SOA et NS. Ajouter le PTR <code>254</code> de RouTux dans le LAN Clients, et les PTR <code>11</code>, <code>12</code> et <code>254</code> dans le LAN Serveurs. Relire la concordance des adresses et tester avec <code>dig -x</code>. Le corrigé alterne les préfixes avec <code>10</code> et <code>30</code>. Les tests doivent suivre la valeur de <code>X</code> retenue pour la maquette.</p>
 <h2 id="tp-2-copie-secondaire-et-redondance-dns">TP 2 — Copie secondaire et redondance DNS<a class="headerlink" href="#tp-2-copie-secondaire-et-redondance-dns" title="Permanent link">¶</a></h2>

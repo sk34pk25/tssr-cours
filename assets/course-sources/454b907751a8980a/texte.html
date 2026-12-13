@@ -192,27 +192,18 @@
 <li>Fonctions « Mathématiques »</li>
 </ul>
 <div class="tssr-source-table"><table>
-<tr><td>alea() : Génère en nombre aléatoire entre 0 et 1</td><td>Ex : = alea()*100</td><td>Résultat : variable x 100</td></tr>
-<tr><td>arrondi() : Arrondit un nombre à X chiffre après la virgule</td><td>Ex : = arrondi(3,14159;2)</td><td>Résultat : 3,14</td></tr>
-<tr><td>•</td><td>arrondi.inf()</td></tr>
-<tr><td>•</td><td>arronfi.sup()</td><td>Ex : = arrondi.inf(3,14159;3)</td><td>Résultat : 3,141</td></tr>
-<tr><td>Ex : = arrondi.sup(3,14159;3)</td><td>Résultat : 3,142</td></tr>
-<tr><td>ent() : Arrondit un nombre à l’entier inférieur</td><td>Ex : = ent(3,14159)</td><td>Résultat : 3</td></tr>
-<tr><td>produit() : Multiplie tous les nombres</td><td>Ex : = produit(B2:B3;2)</td><td>Résultat : (B2 x B3) x 2</td></tr>
-</table></div>
-<h5>Equivalent à *</h5>
-<div class="tssr-source-table"><table>
-<tr><td>somme() : Additionne tous les nombres</td><td>Ex : = somme(B2:B3)</td><td>Résultat : B2 + B3</td></tr>
-</table></div>
-<h5>Equivalent à +</h5>
-<div class="tssr-source-table"><table>
-<tr><td>quotient() : Donne la partie entière du résultat d’une</td><td>Ex : = quotient(5;2)</td><td>Résultat : 5/2 = 2</td></tr>
-</table></div>
-<p>division</p>
-<div class="tssr-source-table"><table>
-<tr><td>mod() : Renvoie le reste d’une division</td><td>Ex : = mod(5;2)</td><td>Résultat : 1</td></tr>
-</table></div>
-
+<thead><tr><th scope="col">Fonction</th><th scope="col">Exemple</th><th scope="col">Résultat</th></tr></thead>
+<tbody>
+<tr><td>alea() : Génère en nombre aléatoire entre 0 et 1</td><td>= alea()*100</td><td>variable x 100</td></tr>
+<tr><td>arrondi() : Arrondit un nombre à X chiffre après la virgule</td><td>= arrondi(3,14159;2)</td><td>3,14</td></tr>
+<tr><td>arrondi.inf()</td><td>= arrondi.inf(3,14159;3)</td><td>3,141</td></tr>
+<tr><td>arronfi.sup() [sic]</td><td>= arrondi.sup(3,14159;3)</td><td>3,142</td></tr>
+<tr><td>ent() : Arrondit un nombre à l’entier inférieur</td><td>= ent(3,14159)</td><td>3</td></tr>
+<tr><td>produit() : Multiplie tous les nombres (équivalent à *)</td><td>= produit(B2:B3;2)</td><td>(B2 x B3) x 2</td></tr>
+<tr><td>somme() : Additionne tous les nombres (équivalent à +)</td><td>= somme(B2:B3)</td><td>B2 + B3</td></tr>
+<tr><td>quotient() : Donne la partie entière du résultat d’une division</td><td>= quotient(5;2)</td><td>5/2 = 2</td></tr>
+<tr><td>mod() : Renvoie le reste d’une division</td><td>= mod(5;2)</td><td>1</td></tr>
+</tbody></table></div>
 </section>
 <section class="tssr-transcribed-page" id="page-8">
 <h3>Page 8</h3>
@@ -262,24 +253,15 @@
 <li>Fonctions « Logique »</li>
 </ul>
 <div class="tssr-source-table"><table>
-<tr><td>si() : Retourne une valeur après avoir vérifié une</td><td>Ex : = SI(B5="Yann";Vrai;Faux)</td><td>Résultat : "Vrai"</td></tr>
-</table></div>
-<p>ou plusieurs conditions</p>
-<div class="tssr-source-table"><table>
-<tr><td>et() : Permet d’effectuer un test avec plusieurs</td><td>Ex : = SI(ET(B4="Gilles";A4&gt;2);"OK";"Anormal") Résultat : "Vrai"</td><td>Ex : = ET(A2&lt;A5;A3&lt;3)</td></tr>
-<tr><td>conditions à vérifier</td><td>Résultat : "OK"</td></tr>
-</table></div>
-<h5>Toutes les conditions doivent être validées</h5>
-<div class="tssr-source-table"><table>
-<tr><td>ou() : Permet d’effectuer un test avec plusieurs</td><td>Ex : = OU(B2="François";A3&gt;=2)</td><td>Résultat : "Vrai" Résultat :</td></tr>
-<tr><td>conditions à vérifier.</td><td>Ex : = SI(OU(D3="Rennes";E1&gt;50);"au moins une</td><td>"au moins une valeur est</td></tr>
-</table></div>
-<p>valeur est ok";"Faux")</p>
-<div class="tssr-source-table"><table>
-<tr><td>Une condition doit être validée</td><td>ok"</td></tr>
-<tr><td>sierreur() : Permet de gérer les erreurs</td><td>Ex : = SIERREUR(moy(E2:E5);"une valeur est</td><td>Résultat : "une valeur est NULL"</td></tr>
-<tr><td>retournées par une fonction</td><td>NULL")</td></tr>
-</table></div>
+<thead><tr><th scope="col">Fonction</th><th scope="col">Exemple</th><th scope="col">Résultat</th></tr></thead>
+<tbody>
+<tr><td>si() : Retourne une valeur après avoir vérifié une ou plusieurs conditions</td><td>= SI(B5=&quot;Yann&quot;;Vrai;Faux)</td><td>&quot;Vrai&quot;</td></tr>
+<tr><td>et() : Permet d’effectuer un test avec plusieurs conditions à vérifier. Toutes les conditions doivent être validées.</td><td>= ET(A2&lt;A5;A3&lt;3)</td><td>&quot;Vrai&quot;</td></tr>
+<tr><td>et() (autre exemple)</td><td>= SI(ET(B4=&quot;Gilles&quot;;A4&gt;2);&quot;OK&quot;;&quot;Anormal&quot;)</td><td>&quot;OK&quot;</td></tr>
+<tr><td>ou() : Permet d’effectuer un test avec plusieurs conditions à vérifier. Une condition doit être validée.</td><td>= OU(B2=&quot;François&quot;;A3&gt;=2)</td><td>&quot;Vrai&quot;</td></tr>
+<tr><td>ou() (autre exemple)</td><td>= SI(OU(D3=&quot;Rennes&quot;;E1&gt;50);&quot;au moins une valeur est ok&quot;;&quot;Faux&quot;)</td><td>&quot;au moins une valeur est ok&quot;</td></tr>
+<tr><td>sierreur() : Permet de gérer les erreurs retournées par une fonction</td><td>= SIERREUR(moy(E2:E5);&quot;une valeur est NULL&quot;)</td><td>&quot;une valeur est NULL&quot;</td></tr>
+</tbody></table></div>
 <h4>Connaissances des notions de base d’Excel</h4>
 <h4>Utilisation des fonctions</h4>
 <figure class="tssr-original-figure"><img src="../isolated/m365-454b907751a8-p09-1.webp" alt="Visuel du support"><figcaption>Visuel du support.</figcaption></figure>

@@ -201,36 +201,20 @@
 <li>Jean-Pierre de Nantes écrit un courriel à Micheline de Rennes</li>
 <li>Jean-Pierre écrit un email sur son logiciel (Outlook, Thunderbird, etc.)</li>
 </ul>
-<h5>Internet</h5>
-<div class="tssr-source-table"><table>
-<tr><td>SMTP</td><td>SMTP</td></tr>
-</table></div>
-<p>Bonjour Micheline,</p>
-<div class="tssr-source-table"><table>
-<tr><td>réunion mercredi</td><td>Serveur de</td></tr>
-<tr><td>de 15h à 16h</td><td>Serveur de</td></tr>
-</table></div>
-<p>messagerie de</p>
-<p>messagerie de</p>
-<div class="tssr-source-table"><table>
-<tr><td>Jean-Pierre</td><td>Micheline</td></tr>
-</table></div>
+<ul>
+<li>Internet : serveurs de messagerie de Jean-Pierre et de Micheline, avec les liaisons SMTP indiquées.</li>
+<li>Courriel de Jean-Pierre : « Bonjour Micheline, réunion mercredi de 15 h à 16 h. »</li>
+</ul>
 <h4>Les étapes de cheminement d’un mail</h4>
 <ul>
 <li>Jean-Pierre de Nantes écrit un courriel à Micheline de Rennes</li>
 <li>Le serveur de messagerie de Jean-Pierre vient chercher l’email dans la boîte d’envoi du logiciel (protocole soumission SMTP) et fait une copie dans les éléments envoyés</li>
 </ul>
-<h5>Internet</h5>
-<div class="tssr-source-table"><table>
-<tr><td>SMTP</td><td>SMTP</td></tr>
-</table></div>
-<h5>Bonjour Micheline, réunion mercredi</h5>
-<div class="tssr-source-table"><table>
-<tr><td>de 15h à 16h</td><td>Serveur de</td><td>Serveur de</td></tr>
-<tr><td>messagerie de</td><td>messagerie</td></tr>
-<tr><td>Soumission SMTP</td><td>Jean-Pierre</td><td>de Micheline</td></tr>
-</table></div>
-
+<ul>
+<li>Internet : serveurs de messagerie de Jean-Pierre et de Micheline, avec les liaisons SMTP indiquées.</li>
+<li>Courriel de Jean-Pierre : « Bonjour Micheline, réunion mercredi de 15 h à 16 h. »</li>
+<li>Le schéma indique la soumission SMTP entre le logiciel de Jean-Pierre et son serveur de messagerie.</li>
+</ul>
 </section>
 <section class="tssr-transcribed-page" id="page-8">
 <h3>Page 8</h3>
@@ -281,17 +265,15 @@
 <li>Tous les ports nécessaires doivent être ouverts sur le pare-feu</li>
 </ul>
 <div class="tssr-source-table"><table>
-<tr><td>Protocole</td><td>Port non sécurisé</td><td>Port TLS/SSL</td></tr>
+<thead><tr><th scope="col">Protocole</th><th scope="col">Port non sécurisé</th><th scope="col">Port TLS/SSL</th></tr></thead>
+<tbody>
 <tr><td>HTTP Hypertext Transfer Protocol</td><td>80</td><td>443</td></tr>
 <tr><td>POP3 Post Office Protocol</td><td>110</td><td>995</td></tr>
-<tr><td>IMAP4 Interactive Message Access</td><td>143</td><td>993</td></tr>
-</table></div>
-<h5>Protocol</h5>
-<div class="tssr-source-table"><table>
-<tr><td>SMTP Simple Mail Transfer Protocol</td><td>25</td></tr>
-<tr><td>Soumission client SMTP</td><td>2525</td><td>587 ou 2525</td></tr>
-</table></div>
-<p>(465 déprécié)</p>
+<tr><td>IMAP4 Interactive Message Access Protocol</td><td>143</td><td>993</td></tr>
+<tr><td>SMTP Simple Mail Transfer Protocol</td><td>25</td><td></td></tr>
+<tr><td>Soumission client SMTP</td><td>2525</td><td>587 ou 2525 (465 déprécié, selon le support)</td></tr>
+</tbody></table></div>
+
 <figure class="tssr-original-figure"><img src="../isolated/m365-1e1b6f635d65-p09-1.webp" alt="Visuel du support"><figcaption>Visuel du support.</figcaption></figure>
 </section>
 <section class="tssr-transcribed-page" id="page-10">
